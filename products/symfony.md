@@ -27,6 +27,13 @@ auto:
 # - eoas(x) = releaseDate(x) + 8 months
 # - eol(x) = releaseDate(x) + 8 months
 releases:
+  - releaseCycle: "8.2"
+    releaseDate: 2026-11-28
+    eoas: 2027-07-31
+    eol: 2027-07-31
+    latest: "8.2.0"
+    latestReleaseDate: 2026-11-28
+
   - releaseCycle: "8.1"
     releaseDate: 2026-05-29
     eoas: 2027-01-31
