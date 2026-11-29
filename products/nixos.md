@@ -21,7 +21,7 @@ releases:
   - releaseCycle: "26.05"
     codename: "Yarara"
     releaseDate: 2026-05-30
-    eol: 2026-12-31
+    eol: 2027-01-11
 
   - releaseCycle: "25.11"
     codename: "Xantusia"
