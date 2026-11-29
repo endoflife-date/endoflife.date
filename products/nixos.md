@@ -18,6 +18,11 @@ identifiers:
   - cpe: cpe:2.3:o:nixos:nixos
 
 releases:
+  - releaseCycle: "26.11"
+    codename: "Zokor"
+    releaseDate: 2026-11-30
+    eol: 2027-07-11
+
   - releaseCycle: "26.05"
     codename: "Yarara"
     releaseDate: 2026-05-30
@@ -27,7 +32,7 @@ releases:
     codename: "Xantusia"
     releaseDate: 2025-11-30
     eol: 2026-06-30
-    
+
   - releaseCycle: "25.05"
     codename: "Warbler"
     releaseDate: 2025-05-23
