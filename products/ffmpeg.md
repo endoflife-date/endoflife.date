@@ -40,8 +40,8 @@ releases:
     codename: Lei
     releaseDate: 2026-08-04
     eol: false
-    latest: "9.0.2"
-    latestReleaseDate: 2026-09-18
+    latest: "9.0.3"
+    latestReleaseDate: 2026-11-28
 
   - releaseCycle: "8.1"
     codename: Hoare
