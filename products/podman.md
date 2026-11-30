@@ -15,7 +15,7 @@ identifiers:
 
 auto:
   methods:
-    - git: https://github.com/containers/podman.git
+    - git: https://github.com/podman-container-tools/podman.git
 
 # eol(x) = releaseDate(x+1)
 releases:
