@@ -7,6 +7,7 @@ iconSlug: podman
 permalink: /podman
 versionCommand: podman --remote version --format '{{.Server.Version}}'
 changelogTemplate: "https://github.com/podman-container-tools/podman/releases/tag/v__LATEST__"
+releasePolicyLink: https://github.com/podman-container-tools/community/blob/main/SUPPORT.md
 
 identifiers:
   - repology: podman
