@@ -18,11 +18,17 @@ identifiers:
   - purl: pkg:golang/github.com/dunglas/frankenphp
 
 releases:
+  - releaseCycle: "1.14"
+    releaseDate: 2026-11-21
+    eol: false
+    latest: "1.14.0"
+    latestReleaseDate: 2026-11-21
+
   - releaseCycle: "1.13"
     releaseDate: 2026-10-04
-    eol: false
-    latest: "1.13.4"
-    latestReleaseDate: 2026-10-26
+    eol: 2026-11-21
+    latest: "1.13.6"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "1.12"
     releaseDate: 2026-03-06
