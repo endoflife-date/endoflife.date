@@ -26,7 +26,7 @@ releases:
     lts: true
     releaseDate: 2012-11-23
     eol: 2023-06-30
-    eoes: 2028-12-01
+    eoes: 2029-12-31 # https://ckeditor.com/ckeditor-4-support/
     latest: 4.25.2
     latestReleaseDate: 2026-07-10
     link: https://github.com/ckeditor/ckeditor4/releases/tag/__LATEST__-lts
