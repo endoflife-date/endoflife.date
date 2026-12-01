@@ -204,9 +204,9 @@ releases:
   - releaseCycle: "5.15"
     lts: true
     releaseDate: 2021-10-31
-    eol: 2026-12-31 # Projected EOL from https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/content/releases.rst?id=eb581a36a89357c5d96257d59f42251b9628c3ab
-    latest: "5.15.226"
-    latestReleaseDate: 2026-11-23
+    eol: 2026-12-01 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=88ab2aae5c0a747cc7cc5277466a24a99368e3d1
+    latest: "5.15.227"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "5.14"
     releaseDate: 2021-08-29
@@ -235,9 +235,9 @@ releases:
   - releaseCycle: "5.10"
     lts: true
     releaseDate: 2020-12-13
-    eol: 2026-12-31 # Projected EOL from https://www.kernel.org/category/releases.html
-    latest: "5.10.275"
-    latestReleaseDate: 2026-11-23
+    eol: 2026-12-01 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=88ab2aae5c0a747cc7cc5277466a24a99368e3d1
+    latest: "5.10.276"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "5.4"
     lts: true
