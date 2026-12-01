@@ -11,7 +11,8 @@ versionCommand: kubectl version
 releasePolicyLink: https://docs.cloud.google.com/kubernetes-engine/docs/release-schedule
 changelogTemplate: https://docs.cloud.google.com/kubernetes-engine/docs/release-notes-nochannel
 eoasColumn: true
-eolColumn: Maintenance Support
+eolColumn: Standard Support
+eoesColumn: Extended Support
 
 auto:
   methods:
@@ -23,11 +24,13 @@ auto:
 # - releaseDate = availability date of the of the Regular release channel,
 # - eoas = last-date-in-month(eol - 2months)
 # - eol = End of standard support
+# - eoes = End of extended support
 releases:
   - releaseCycle: "1.37"
     releaseDate: 2026-10-22
     eoas: 2027-10-31
     eol: 2027-12-22
+    eoes: 2028-10-22
     latest: "1.37.2-gke.1606000"
     latestReleaseDate: 2026-11-23
 
@@ -35,6 +38,7 @@ releases:
     releaseDate: 2026-06-09
     eoas: 2027-06-30
     eol: 2027-08-09
+    eoes: 2028-06-09
     latest: "1.36.6-gke.1146000"
     latestReleaseDate: 2026-11-23
 
@@ -42,6 +46,7 @@ releases:
     releaseDate: 2026-02-11
     eoas: 2027-02-28
     eol: 2027-04-11
+    eoes: 2028-02-11
     latest: "1.35.10-gke.1122000"
     latestReleaseDate: 2026-11-23
 
@@ -49,6 +54,7 @@ releases:
     releaseDate: 2025-11-26
     eoas: 2026-11-30
     eol: 2027-01-25
+    eoes: 2027-11-25
     latest: "1.34.13-gke.1051000"
     latestReleaseDate: 2026-11-23
 
@@ -56,6 +62,7 @@ releases:
     releaseDate: 2025-06-04
     eoas: 2026-06-30
     eol: 2026-08-12
+    eoes: 2027-06-12
     latest: "1.33.13-gke.2480000"
     latestReleaseDate: 2026-11-23
 
@@ -63,6 +70,7 @@ releases:
     releaseDate: 2025-02-11
     eoas: 2026-02-28
     eol: 2026-04-27
+    eoes: 2027-02-11
     latest: "1.32.13-gke.3169000"
     latestReleaseDate: 2026-11-23
 
@@ -70,6 +78,7 @@ releases:
     releaseDate: 2024-10-22
     eoas: 2025-11-30
     eol: 2026-01-16
+    eoes: 2026-10-22
     latest: "1.31.14-gke.3042000"
     latestReleaseDate: 2026-10-26
 
@@ -191,7 +200,7 @@ GKE offers [two modes of operations](https://docs.cloud.google.com/kubernetes-en
 GKE performs automatic upgrades of your cluster control plane, regardless of whether your cluster is enrolled in a release channel or not.
 Control plane upgrades cannot be disabled.
 
-[GKE provides a total of 14 months of support](https://docs.cloud.google.com/kubernetes-engine/versioning) for each Kubernetes minor version
+[GKE provides about 14 months of standard support](https://docs.cloud.google.com/kubernetes-engine/versioning) for each Kubernetes minor version
 once the version has been made available in the Regular channel.
 Nodes and node pool versions can be up to two minor versions older than the control plane
 as per the [Kubernetes version skew policy](https://kubernetes.io/releases/version-skew-policy/).
@@ -202,10 +211,14 @@ Autopilot clusters are enrolled in a release channel (defaults to standard) inst
 
 ## Release Channels
 
-GKE offers [3 release channels](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/release-channels): Rapid, Regular (default), and Stable.
+GKE offers [four release channels](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/release-channels):
+Rapid, Regular (default), Stable, and Extended.
 GKE automatically manages the version and upgrade cadence for a cluster and its node pools if it is enrolled in a release channel.
 All channels offer supported releases of GKE and are considered generally available (GA).
-The End-of-life dates for a specific release will match the above, regardless.
+Clusters enrolled in the Extended channel can stay on a minor version beyond the end of standard
+support. They continue to receive security patches during the extended support period, for up to
+24 months of total support from availability in the Regular channel. Google publishes both dates in
+the [GKE release schedule](https://docs.cloud.google.com/kubernetes-engine/docs/release-schedule).
 
 ## No Channel (Static)
 
