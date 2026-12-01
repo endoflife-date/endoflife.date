@@ -61,7 +61,7 @@ releases:
   - releaseCycle: "7.1"
     supportedJavaVersions: "17 - 27"
     supportedJakartaEEVersions: "11 - 12"
-    releaseDate: 2026-11-20
+    releaseDate: 2026-11-30
     eol: 2027-12-31
     eoes: 2028-12-31
     latest: "7.1.0"

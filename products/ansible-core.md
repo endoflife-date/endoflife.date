@@ -54,7 +54,7 @@ releases:
     pythonVersionsControlNode: "3.13 - 3.15"
     pythonVersionsManagedNode: "3.9 - 3.15"
     powershellVersionsManagedNode: "5.1 - 7"
-    releaseDate: 2026-11-02
+    releaseDate: 2026-11-30
     eol: 2028-05-31
     latest: "2.22.0"
     latestReleaseDate: 2026-11-02
