@@ -26,7 +26,7 @@ releases:
     lts: true
     releaseDate: 2012-11-23
     eol: 2023-06-30
-    eoes: 2028-12-01
+    eoes: 2029-12-01 # December 2029; the vendor does not specify a day
     latest: 4.25.2
     latestReleaseDate: 2026-07-10
     link: https://github.com/ckeditor/ckeditor4/releases/tag/__LATEST__-lts
@@ -35,4 +35,4 @@ releases:
 > [CKEditor](https://ckeditor.com/) is an open-source WYSIWYG rich text editor written in JavaScript.
 
 The open source version of CKEditor 4 is not maintained anymore.
-[CKEditor 4 LTS](https://ckeditor.com/ckeditor-4-support/) is a commercial offering to maintain CKE 4 past its EOL date.
+[CKEditor 4 LTS](https://ckeditor.com/ckeditor-4/) is a commercial offering to maintain CKE 4 past its EOL date.
