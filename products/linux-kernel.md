@@ -204,7 +204,7 @@ releases:
   - releaseCycle: "5.15"
     lts: true
     releaseDate: 2021-10-31
-    eol: 2026-12-01 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=88ab2aae5c0a747cc7cc5277466a24a99368e3d1
+    eol: 2026-12-01 # announced https://lore.kernel.org/lkml/2026120106-voter-shed-269f@gregkh/
     latest: "5.15.227"
     latestReleaseDate: 2026-12-01
 
@@ -235,7 +235,7 @@ releases:
   - releaseCycle: "5.10"
     lts: true
     releaseDate: 2020-12-13
-    eol: 2026-12-01 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=88ab2aae5c0a747cc7cc5277466a24a99368e3d1
+    eol: 2026-12-01 # announced https://lore.kernel.org/lkml/2026120143-straw-chef-ed1e@gregkh/
     latest: "5.10.276"
     latestReleaseDate: 2026-12-01
 
