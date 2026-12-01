@@ -82,19 +82,19 @@ releases:
     latestReleaseDate: 2021-12-17
     link: https://github.com/Mbed-TLS/mbedtls/releases/tag/v__LATEST__
 
-  - releaseCycle: "3.0"
-    releaseDate: 2021-07-07
-    eol: 2021-12-17
-    latest: "3.0.0"
-    latestReleaseDate: 2021-07-07
-    link: https://github.com/Mbed-TLS/mbedtls/releases/tag/v__LATEST__
-
   - releaseCycle: "2.28"
     lts: true
     releaseDate: 2021-12-17
     eol: 2025-03-24 # final LTS release
     latest: "2.28.10"
     latestReleaseDate: 2025-03-24
+
+  - releaseCycle: "3.0"
+    releaseDate: 2021-07-07
+    eol: 2021-12-17
+    latest: "3.0.0"
+    latestReleaseDate: 2021-07-07
+    link: https://github.com/Mbed-TLS/mbedtls/releases/tag/v__LATEST__
 ---
 
 > [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) is a C library that provides TLS and DTLS
