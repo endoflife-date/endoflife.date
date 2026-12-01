@@ -37,10 +37,17 @@ releases:
     latest: "2.592"
     latestReleaseDate: 2026-11-24
 
+  - releaseCycle: "2.580"
+    releaseDate: 2026-09-02
+    lts: 2026-09-30
+    eol: false
+    latest: "2.580.3"
+    latestReleaseDate: 2026-11-25
+
   - releaseCycle: "2.568"
     releaseDate: 2026-06-10
     lts: 2026-07-09
-    eol: false
+    eol: 2026-09-30
     latest: "2.568.3"
     latestReleaseDate: 2026-08-31
 
