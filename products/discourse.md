@@ -23,9 +23,15 @@ auto:
 
 # EOL documented on https://releases.discourse.org/
 releases:
+  - releaseCycle: "2026.11"
+    releaseDate: 2026-11-24
+    eol: 2027-01-26
+    latest: "2026.11.0"
+    latestReleaseDate: 2026-11-24
+
   - releaseCycle: "2026.10"
     releaseDate: 2026-10-27
-    eol: 2026-12-29
+    eol: 2026-12-22
     latest: "2026.10.3"
     latestReleaseDate: 2026-11-24
 
