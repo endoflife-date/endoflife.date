@@ -19,8 +19,8 @@ releases:
   - releaseCycle: "2026.3"
     releaseDate: 2026-11-24
     eol: false
-    latest: "2026.3.20641"
-    latestReleaseDate: 2026-11-24
+    latest: "2026.3.21046"
+    latestReleaseDate: 2026-11-30
 
   - releaseCycle: "2026.2"
     releaseDate: 2026-06-23
