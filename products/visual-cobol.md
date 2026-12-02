@@ -3,7 +3,7 @@ title: Visual COBOL
 addedAt: 2022-12-05
 category: lang
 permalink: /visual-cobol
-releasePolicyLink: "https://www.microfocus.com/lifecycle/"
+releasePolicyLink: "https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html"
 changelogTemplate: "https://www.microfocus.com/documentation/visual-cobol/vc{{'__RELEASE_CYCLE__' | replace: '.','''}}/"
 latestColumn: false
 eolColumn: Support Status
@@ -23,8 +23,16 @@ auto:
         releaseDate: "Release Date"
         eol: "Current Maintenance Ends"
 
-# Release and EOL dates can be found are those of Visual COBOL for Visual Studio on https://www.microfocus.com/productlifecycle/.
+# Release and EOL dates are those of Visual COBOL for Visual Studio on https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html.
 releases:
+  - releaseCycle: "12.0"
+    releaseDate: 2026-10-02 # https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html
+    eol: 2030-10-31
+
+  - releaseCycle: "11.0"
+    releaseDate: 2025-09-16 # https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html
+    eol: 2029-09-30
+
   - releaseCycle: "10.0"
     releaseDate: 2024-07-19
     eol: 2028-07-31
@@ -32,7 +40,7 @@ releases:
 
   - releaseCycle: "9.0"
     releaseDate: 2023-06-29
-    eol: 2027-07-31
+    eol: 2027-06-30 # https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html
 
   - releaseCycle: "8.0"
     releaseDate: 2022-07-13
