@@ -6,7 +6,7 @@ tags: hashicorp
 iconSlug: hashicorp
 permalink: /boundary
 versionCommand: boundary --version
-releasePolicyLink: https://support.hashicorp.com/hc/en-us/articles/360021185113-Support-Period-and-End-of-Life-EOL-Policy
+releasePolicyLink: https://www.ibm.com/support/pages/node/7258053
 changelogTemplate: https://github.com/hashicorp/boundary/blob/release/__RELEASE_CYCLE__.x/CHANGELOG.md
 
 identifiers:
@@ -18,23 +18,24 @@ auto:
     - github_releases: hashicorp/boundary
       regex: '^v(?P<major>\d+)\.(?P<minor>\d+)\.(?P<patch>\d+)$'
 
-# eol(x) = releaseDate(x+3)
+# For 0.19 - 0.21, use IBM's published end of mod/fix support for Boundary Self-Managed.
+# For earlier cycles, eol(x) = releaseDate(x+3).
 releases:
   - releaseCycle: "0.21"
     releaseDate: 2025-12-11
-    eol: false
+    eol: 2027-12-31
     latest: "0.21.3"
     latestReleaseDate: 2026-04-30
 
   - releaseCycle: "0.20"
     releaseDate: 2025-09-25
-    eol: false
+    eol: 2027-09-30
     latest: "0.20.3"
     latestReleaseDate: 2026-04-30
 
   - releaseCycle: "0.19"
     releaseDate: 2025-02-10
-    eol: false
+    eol: 2027-07-31
     latest: "0.19.5"
     latestReleaseDate: 2026-04-30
 
@@ -61,10 +62,7 @@ releases:
 > [Hashicorp Boundary](https://www.hashicorp.com/products/boundary) is an identity-aware proxy
 > aimed at simplifying and securing least-privileged access to cloud infrastructure.
 
-Generally Available (GA) releases of active products are supported for up to two (2) years.
-Eligible code-fixes and hot-fixes are provided via a new minor release (Z) on top of the latest "major release" branch,
-for up to two (2) releases from the most current major release.
-
-A major release is identified by a change in the first (X) or second (Y) digit in the following versioning nomenclature: `Version X.Y.Z.`
-
-Hashicorp uses the same support period and EoL Policy for all its products.
+IBM publishes the [end of mod/fix support](https://www.ibm.com/support/pages/node/7258053) for
+Boundary Self-Managed 0.19, 0.20 and 0.21. These dates apply to the self-managed Enterprise product.
+The dates shown for earlier releases follow HashiCorp's previous policy of maintaining the three
+most recent release lines.
