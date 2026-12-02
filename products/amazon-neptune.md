@@ -39,6 +39,13 @@ auto:
         upgradeVersion: "Upgrade to:"
 
 releases:
+  - releaseCycle: "1.5.0.1"
+    releaseDate: 2026-11-12
+    upgradeVersion: "N/A"
+    eol: false # not announced yet at https://docs.aws.amazon.com/neptune/latest/userguide/engine-releases.html
+    latest: "1.5.0.1"
+    latestReleaseDate: 2026-11-12
+
   - releaseCycle: "1.5.0.0"
     releaseDate: 2026-10-13
     upgradeVersion: "1.5.0.1"
