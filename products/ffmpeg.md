@@ -47,8 +47,8 @@ releases:
     codename: Hoare
     releaseDate: 2026-03-16
     eol: false
-    latest: "8.1.3"
-    latestReleaseDate: 2026-09-21
+    latest: "8.1.4"
+    latestReleaseDate: 2026-11-30
 
   - releaseCycle: "8.0"
     codename: Huffman

@@ -56,8 +56,8 @@ releases:
     powershellVersionsManagedNode: "5.1 - 7"
     releaseDate: 2026-11-30
     eol: 2028-05-31
-    latest: "2.22.0"
-    latestReleaseDate: 2026-11-02
+    latest: "2.22.1"
+    latestReleaseDate: 2026-11-30
 
   - releaseCycle: "2.21"
     pythonVersionsControlNode: "3.12 - 3.14"
@@ -65,8 +65,8 @@ releases:
     powershellVersionsManagedNode: "5.1 - 7"
     releaseDate: 2026-05-31
     eol: 2027-11-30
-    latest: "2.21.6"
-    latestReleaseDate: 2026-11-02
+    latest: "2.21.7"
+    latestReleaseDate: 2026-11-30
 
   - releaseCycle: "2.20"
     pythonVersionsControlNode: "3.12 - 3.14"
@@ -74,8 +74,8 @@ releases:
     powershellVersionsManagedNode: "5.1"
     releaseDate: 2025-11-03
     eol: 2027-05-31
-    latest: "2.20.11"
-    latestReleaseDate: 2026-11-02
+    latest: "2.20.12"
+    latestReleaseDate: 2026-11-30
 
   - releaseCycle: "2.19"
     pythonVersionsControlNode: "3.11 - 3.13"
