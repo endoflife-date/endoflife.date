@@ -88,7 +88,7 @@ releases:
     releaseDate: 2025-04-03 # https://news.samsung.com/global/galaxy-tab-s10-fe-series-brings-intelligent-experiences-to-the-forefront-with-premium-versatile-design
     eoas: 2032-04-03 # https://samlover.com/2025/04/07/samsung-support-seven-years-of-support-for-galaxy-tab-s10-fe/
     eol: false      # https://samlover.com/2025/04/07/samsung-support-seven-years-of-support-for-galaxy-tab-s10-fe/
-    link: https://doc.samsungmobile.com/SM-X520/EUX/doc.html
+    link: https://doc.samsungmobile.com/SM-X620/EUX/doc.html
 
   - releaseCycle: "galaxy-tab-s10-fe"
     releaseLabel: "Galaxy Tab S10 FE"
