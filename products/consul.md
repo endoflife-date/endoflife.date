@@ -8,6 +8,8 @@ permalink: /consul
 versionCommand: consul --version
 releasePolicyLink: https://developer.hashicorp.com/consul/docs/enterprise/support
 changelogTemplate: https://github.com/hashicorp/consul/blob/v__LATEST__/CHANGELOG.md
+eolColumn: Enterprise Base Support
+eoesColumn: Enterprise Extended Support
 
 identifiers:
   - repology: consul
@@ -26,13 +28,15 @@ auto:
 releases:
   - releaseCycle: "2.1"
     releaseDate: 2026-10-21
-    eol: false
+    eol: 2028-04-30
+    eoes: 2029-04-30
     latest: "2.1.0"
     latestReleaseDate: 2026-10-21
 
   - releaseCycle: "2.0"
     releaseDate: 2026-05-24
     eol: 2028-04-30
+    eoes: 2029-04-30
     latest: "2.0.4"
     latestReleaseDate: 2026-09-09
 
@@ -146,11 +150,9 @@ releases:
 > [Hashicorp Consul](https://developer.hashicorp.com/consul) automates networking for simple and secure application
 > delivery.
 
-Generally Available (GA) releases of active products are supported for up to two (2) years. Eligible
-code-fixes and hot-fixes are provided via a new minor release (Z) on top of the latest "major
-release" branch, for up to two (2) releases from the most current major release.
+Starting with 2.0, [Consul Enterprise](https://developer.hashicorp.com/consul/docs/enterprise/support)
+follows IBM Support Cycle-2. The April version starts two years of base support. October modifications
+share that lifecycle. An optional year of extended support includes limited security patches. The
+following three years of sustained support cover technical assistance without new fixes.
 
-A major release is identified by a change in the first (X) or second (Y) digit in the following
-versioning nomenclature: `Version X.Y.Z.`
-
-Hashicorp uses the same support period and EoL Policy for all its products.
+Earlier Enterprise LTS releases keep their original support dates.
