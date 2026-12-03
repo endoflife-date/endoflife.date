@@ -402,12 +402,20 @@ releases:
 > implementation of the Enterprise Integration Patterns using an application programming interface
 > (or declarative Java domain-specific language) to configure routing and mediation rules.
 
-{: .warning }
-**Java 17 compatibility:** Apache Camel 4.23.x is the last release line supporting Java 17. Starting with Camel 4.24.0, Java 21 is the minimum required version.
+{: .note-title }
+> Java 17 compatibility
+>
+> Apache Camel 4.23.x is the last release line supporting Java 17. Starting with Camel 4.24.0, Java 21 is the minimum required version.
 
-**Java 11 compatibility:** Apache Camel 3.22.x is the last release line supporting Java 11. Starting with Camel 4.0.0, Java 17 is the minimum required version.
+{: .note-title }
+> Java 11 compatibility
+>
+> Apache Camel 3.22.x is the last release line supporting Java 11. Starting with Camel 4.0.0, Java 17 is the minimum required version.
 
-**Java 8 compatibility:** Apache Camel 3.14.x is the last release line supporting Java 8. Starting with Camel 3.15.0, Java 11 is the minimum required version.
+{: .note-title }
+> Java 8 compatibility
+> 
+> Apache Camel 3.14.x is the last release line supporting Java 8. Starting with Camel 3.15.0, Java 11 is the minimum required version.
 
 Apache Camel follows [Semantic Versioning](https://semver.org/). There are two LTS releases per year,
 and they are supported for one year with security and important/critical bug fixes.
