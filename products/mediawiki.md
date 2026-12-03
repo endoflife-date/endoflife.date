@@ -27,6 +27,13 @@ auto:
         eol: "End-of-life"
 
 releases:
+  - releaseCycle: "1.47"
+    lts: true
+    releaseDate: 2026-11-30
+    eol: 2029-11-30
+    latest: "1.47.0"
+    latestReleaseDate: 2026-11-30
+
   - releaseCycle: "1.46"
     releaseDate: 2026-06-30
     eol: 2027-07-31
