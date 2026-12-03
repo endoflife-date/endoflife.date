@@ -26,8 +26,8 @@ releases:
     eoas: 2028-11-30
     eol: 2028-11-30
     link: https://www.veeam.com/kb4738
-    latest: "13.1.2.57"
-    latestReleaseDate: 2026-10-27
+    latest: "13.2.0.193"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "12"
     releaseDate: 2023-01-30

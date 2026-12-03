@@ -93,15 +93,15 @@ releases:
     lts: true
     releaseDate: 2020-07-20 # The first official release is 11.0.7.2.
     eol: 2027-09-30
-    latest: "11.0.32.28"
-    latestReleaseDate: 2026-09-18
+    latest: "11.0.33.1.29+1"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "8"
     lts: true
     releaseDate: 2019-06-24
     eol: 2026-06-30
-    latest: "8.30.29"
-    latestReleaseDate: 2026-09-18
+    latest: "8.31.30"
+    latestReleaseDate: 2026-12-01
     link: https://github.com/dragonwell-project/dragonwell8/wiki/Alibaba-Dragonwell8-Standard-Edition-Release-Notes
 
 ---

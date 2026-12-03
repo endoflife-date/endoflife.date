@@ -54,16 +54,16 @@ releases:
     codename: Huffman
     releaseDate: 2025-08-22
     eol: false
-    latest: "8.0.3"
-    latestReleaseDate: 2026-06-18
+    latest: "8.0.4"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "7.1"
     codename: Péter
     lts: true
     releaseDate: 2024-09-30
     eol: false
-    latest: "7.1.5"
-    latestReleaseDate: 2026-06-20
+    latest: "7.1.6"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "7.0"
     codename: Dijkstra
@@ -105,8 +105,8 @@ releases:
     codename: Rao
     releaseDate: 2021-04-08
     eol: false
-    latest: "4.4.8"
-    latestReleaseDate: 2026-06-21
+    latest: "4.4.9"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "4.3"
     codename: "4:3"
