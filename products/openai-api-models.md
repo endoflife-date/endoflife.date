@@ -217,13 +217,13 @@ releases:
   - releaseCycle: "gpt-live-1"
     releaseLabel: "GPT-Live-1"
     aliases:
-      - gpt-live-1
+      - gpt-live-1.1
       - gpt-live-1
     releaseDate: 2026-07-08 # https://openai.com/index/introducing-gpt-live/
-    eoas: false
-    eol: false
+    eoas: 2026-12-01
+    eol: 2027-06-01
     link: "https://developers.openai.com/api/docs/models/gpt-live-1"
-    recommendedReplacement: N/A
+    recommendedReplacement: gpt-live-1.1
 
   - releaseCycle: "gpt-realtime-2.1"
     releaseLabel: "GPT-Realtime-2.1"
@@ -250,10 +250,10 @@ releases:
     aliases:
       - gpt-realtime-2
     releaseDate: 2026-05-07 # https://community.openai.com/t/new-realtime-voice-models-in-the-api/1380471
-    eoas: false
-    eol: false
+    eoas: 2026-12-01
+    eol: 2027-06-01
     link: "https://developers.openai.com/api/docs/models/gpt-realtime-2"
-    recommendedReplacement: N/A
+    recommendedReplacement: gpt-realtime-2.1
 
   - releaseCycle: "gpt-realtime-translate"
     releaseLabel: "GPT-Realtime-Translate"
@@ -393,7 +393,7 @@ releases:
     eoas: 2026-10-01
     eol: 2027-04-01
     link: "https://developers.openai.com/api/docs/models/gpt-5.3-codex"
-    recommendedReplacement: gpt-6-sol
+    recommendedReplacement: gpt-6.2-sol
 
   - releaseCycle: "gpt-audio"
     releaseLabel: "GPT-Audio"
@@ -493,7 +493,7 @@ releases:
     eoas: 2026-10-01
     eol: 2027-04-01
     link: "https://developers.openai.com/api/docs/models/gpt-5.1"
-    recommendedReplacement: gpt-6-sol
+    recommendedReplacement: gpt-6.2-sol
 
   - releaseCycle: "gpt-5.1-chat-latest"
     releaseLabel: "GPT-5.1 Chat"
@@ -598,7 +598,7 @@ releases:
     eoas: 2026-06-11
     eol: 2026-12-11
     link: "https://developers.openai.com/api/docs/models/gpt-5"
-    recommendedReplacement: gpt-6.1-sol
+    recommendedReplacement: gpt-6.2-sol
 
   - releaseCycle: "gpt-5-chat-latest"
     releaseLabel: "GPT-5 Chat"
@@ -638,7 +638,7 @@ releases:
     eoas: 2026-06-11
     eol: 2026-12-11
     link: "https://developers.openai.com/api/docs/models/gpt-5-pro"
-    recommendedReplacement: 'gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API'
+    recommendedReplacement: 'gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API'
 
   - releaseCycle: "gpt-oss-120b"
     releaseLabel: "gpt-oss-120b"
@@ -678,7 +678,7 @@ releases:
     eoas: 2026-06-11
     eol: 2026-12-11
     link: "https://developers.openai.com/api/docs/models/o3"
-    recommendedReplacement: gpt-6.1-sol
+    recommendedReplacement: gpt-6.2-sol
 
   - releaseCycle: "o3-pro"
     releaseLabel: "o3-pro"
@@ -688,7 +688,7 @@ releases:
     eoas: 2026-06-11
     eol: 2026-12-11
     link: "https://developers.openai.com/api/docs/models/o3-pro"
-    recommendedReplacement: 'gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API'
+    recommendedReplacement: 'gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API'
 
   - releaseCycle: "o4-mini"
     releaseLabel: "o4-mini"

@@ -58,8 +58,8 @@ releases:
     releaseDate: 2023-07-27
     eoas: 2025-01-13
     eol: false # still the latest LTS on https://github.com/openzfs/zfs/blob/master/RELEASES.md
-    latest: "2.2.11"
-    latestReleaseDate: 2026-08-21
+    latest: "2.2.12"
+    latestReleaseDate: 2026-12-01
     supportedLinux: "4.18 - 6.15"
     supportedFreeBSD: "13.3+, 14.0+"
 
@@ -89,6 +89,7 @@ releases:
     latestReleaseDate: 2020-12-14
     supportedLinux: "2.6.32 - 5.9"
     supportedFreeBSD: "N/A"
+
 
 ---
 

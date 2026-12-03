@@ -21,8 +21,8 @@ releases:
     releaseDate: 2024-09-03
     eoas: false # 9.0 GA date
     eol: 2026-09-03 # https://www.veeam.com/product-lifecycle.html
-    latest: "8.6.0.5021"
-    latestReleaseDate: 2026-11-18
+    latest: "8.7.2.7"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "7"
     releaseDate: 2023-02-28

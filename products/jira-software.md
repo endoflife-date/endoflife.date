@@ -94,8 +94,8 @@ releases:
     releaseDate: 2024-12-05
     eol: 2026-12-05
     lts: true
-    latest: "10.3.28"
-    latestReleaseDate: 2026-11-24
+    latest: "10.3.29"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "10.2"
     releaseDate: 2024-11-20

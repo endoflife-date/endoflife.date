@@ -752,7 +752,7 @@ releases:
     releaseLabel: "Galaxy A04"
     releaseDate: 2022-10-10
     eoas: false
-    eol: false
+    eol: 2026-12-02
     link: https://doc.samsungmobile.com/SM-A045F/XXV/doc.html
 
   - releaseCycle: "galaxy-a04s"
