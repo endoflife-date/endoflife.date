@@ -30,6 +30,13 @@ auto:
 
 # For EOL see https://alpinelinux.org/releases/, estimation eol(x) = releaseDate(x) + 2 years
 releases:
+  - releaseCycle: "3.25"
+    releaseDate: 2026-12-03
+    eol: 2028-11-01
+    latest: "3.25.0"
+    latestReleaseDate: 2026-12-03
+    link: https://alpinelinux.org/posts/alpine-3.25.0-released/
+
   - releaseCycle: "3.24"
     releaseDate: 2026-06-09
     eol: 2028-06-01
