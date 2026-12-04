@@ -101,7 +101,7 @@ releases:
     eol: 2008-08-21
     latest: "2.1"
     latestReleaseDate: 2005-11-02
-    link: null
+    link: https://www.netbsd.org/releases/formal-2.0/NetBSD-2.1.html
 
   - releaseCycle: "1"
     releaseDate: 1994-10-26
@@ -109,8 +109,7 @@ releases:
     eol: 2006-05-17
     latest: "1.6.2"
     latestReleaseDate: 2004-03-01
-    link: null
-
+    link: https://www.netbsd.org/releases/formal-1.6/NetBSD-1.6.2.html
 ---
 
 > [NetBSD](https://www.netbsd.org/) is a free, fast, secure, and extremely portable UNIX-like
