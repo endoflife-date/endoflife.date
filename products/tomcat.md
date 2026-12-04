@@ -32,8 +32,8 @@ releases:
     releaseDate: 2024-10-03
     eol: false
     minJavaVersion: "17"
-    latest: "11.0.29"
-    latestReleaseDate: 2026-11-09
+    latest: "11.0.30"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "10.1"
     releaseDate: 2022-09-23

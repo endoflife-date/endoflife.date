@@ -51,22 +51,22 @@ releases:
     releaseDate: 2026-11-09
     eol: 2027-06-30
     supportedKubernetesVersions: "1.33 - 1.37"
-    latest: "1.32.0"
-    latestReleaseDate: 2026-11-09
+    latest: "1.32.1"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "1.31"
     releaseDate: 2026-08-31
     eol: 2027-03-31
     supportedKubernetesVersions: "1.32 - 1.37"
-    latest: "1.31.4"
-    latestReleaseDate: 2026-11-06
+    latest: "1.31.5"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "1.30"
     releaseDate: 2026-05-18
     eol: 2026-12-16
     supportedKubernetesVersions: "1.32 - 1.36"
-    latest: "1.30.8"
-    latestReleaseDate: 2026-11-06
+    latest: "1.30.9"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "1.29"
     releaseDate: 2026-02-16

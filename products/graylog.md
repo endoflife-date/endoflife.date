@@ -35,14 +35,14 @@ releases:
   - releaseCycle: "7.2"
     releaseDate: 2026-10-13
     eol: 2027-10-13
-    latest: "7.2.2"
-    latestReleaseDate: 2026-11-04
+    latest: "7.2.3"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "7.1"
     releaseDate: 2026-05-04
     eol: 2027-05-04 # releaseDate(7.3)
-    latest: "7.1.12"
-    latestReleaseDate: 2026-11-04
+    latest: "7.1.13"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "7.0"
     releaseDate: 2025-11-03

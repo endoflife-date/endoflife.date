@@ -23,20 +23,20 @@ releases:
   - releaseCycle: "7.0"
     releaseDate: 2026-06-30
     eol: false
-    latest: "7.0.3"
-    latestReleaseDate: 2026-11-01
+    latest: "7.0.4"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "6.1"
     releaseDate: 2025-09-21
     eol: false
-    latest: "6.1.6"
-    latestReleaseDate: 2026-11-01
+    latest: "6.1.7"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "6.0"
     releaseDate: 2024-11-10
     eol: false
-    latest: "6.0.12"
-    latestReleaseDate: 2026-11-01
+    latest: "6.0.13"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "5.1"
     releaseDate: 2023-10-31

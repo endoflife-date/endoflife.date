@@ -31,8 +31,8 @@ releases:
   - releaseCycle: "161"
     releaseDate: 2026-11-24
     eol: 2026-12-08
-    latest: "161.0"
-    latestReleaseDate: 2026-11-24
+    latest: "161.0.1"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "160"
     releaseDate: 2026-11-10
