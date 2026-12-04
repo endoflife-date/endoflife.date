@@ -6,6 +6,7 @@ tags: progress ruby-runtime
 iconSlug: chef
 permalink: /chef-workstation
 versionCommand: chef --version
+releasePolicyLink: https://docs.chef.io/versions/
 changelogTemplate: "https://docs.chef.io/release_notes_workstation/#__LATEST__"
 eoasColumn: true
 
@@ -20,11 +21,19 @@ auto:
       repository: https://github.com/chef/chef-workstation.git
 
 releases:
+  - releaseCycle: "26"
+    releaseLabel: "2026"
+    releaseDate: 2026-04-13 # https://docs.chef.io/release_notes/workstation/
+    eoas: false
+    eol: false
+    latest: "26.2.0"
+    latestReleaseDate: 2026-11-19
+
   - releaseCycle: "25"
     releaseLabel: "2025"
     releaseDate: 2025-02-03
-    eoas: false
-    eol: false
+    eoas: 2026-04-13
+    eol: 2027-08-31 # https://docs.chef.io/versions/
     latest: "25.14.2"
     latestReleaseDate: 2026-05-18
 
