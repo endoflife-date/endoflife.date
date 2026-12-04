@@ -76,8 +76,8 @@ releases:
     codename: Heaviside
     releaseDate: 2023-11-11
     eol: false
-    latest: "6.1.6"
-    latestReleaseDate: 2026-06-20
+    latest: "6.1.7"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "6.0"
     codename: Von Neumann

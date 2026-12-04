@@ -36,8 +36,8 @@ releases:
     lts: true
     releaseDate: 2026-05-13
     eol: 2030-04-30
-    latest: "6.0.4"
-    latestReleaseDate: 2026-10-20
+    latest: "6.0.5"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "5.3"
     codename: "Whinlatter"
