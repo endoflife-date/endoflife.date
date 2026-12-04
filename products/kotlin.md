@@ -8,7 +8,7 @@ permalink: /kotlin
 alternate_urls:
   - /kotlinlang
 versionCommand: kotlinc-native -version
-releasePolicyLink: https://kotlinlang.org/docs/security.html
+releasePolicyLink: https://kotlinlang.org/docs/releases.html#standard-library-security-support
 changelogTemplate: "https://github.com/JetBrains/kotlin/releases/tag/v__LATEST__"
 
 identifiers:
@@ -21,11 +21,21 @@ auto:
   methods:
     - github_releases: JetBrains/kotlin
 
-# EOL(N) = MAX(latestReleaseDate(N), releaseDate(N+1))
+# Since Kotlin 2.4.0 there is an official security support policy: each release line (2.x)
+# receives security fixes for the JVM standard library for 18 months from its .0 release date
+# (https://kotlinlang.org/docs/releases.html#standard-library-security-support).
+# EOL(N) = releaseDate(N) + 18 months for lines >= 2.4 (official end-of-support date).
+# EOL(N) = MAX(latestReleaseDate(N), releaseDate(N+1)) for older lines.
 releases:
+  - releaseCycle: "2.5"
+    releaseDate: 2026-12-02
+    eol: 2028-06-02 # official end of support (2.5.0 + 18 months)
+    latest: "2.5.0"
+    latestReleaseDate: 2026-12-02
+
   - releaseCycle: "2.4"
     releaseDate: 2026-06-03
-    eol: false # releaseDate ( 2.5 )
+    eol: 2027-12-03 # official end of support (2.4.0 + 18 months)
     latest: "2.4.21"
     latestReleaseDate: 2026-10-08
 
@@ -104,8 +114,9 @@ releases:
 > JavaScript (e.g., for frontend web applications using React) or native code (via LLVM); e.g., for
 > native iOS apps sharing business logic with Android apps.
 
-Kotlin support policy [is not clearly defined](https://discuss.kotlinlang.org/t/kotlin-support-roadmap/11454).
-But usually only the latest version sees active development and [gets bug and security fixes](https://kotlinlang.org/docs/kotlin-evolution.html#dealing-with-compiler-bugs).
+Kotlin has an [official security support policy](https://kotlinlang.org/docs/releases.html#standard-library-security-support), introduced with Kotlin 2.4.0: each release line (2.x) receives security fixes for the JVM standard library for 18 months from the release date of its .0 version. Security fixes are backported to every still-supported line and published simultaneously. Release lines before 2.4.0 are not covered by this policy.
+
+Only the latest stable release sees active development and [gets bug fixes](https://kotlinlang.org/docs/kotlin-evolution.html#dealing-with-compiler-bugs): still-supported older lines receive only security backports.
 
 ## [API Compatibility](https://kotlinlang.org/docs/whatsnew16.html#supporting-previous-api-versions-for-a-longer-period)
 
