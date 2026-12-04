@@ -118,6 +118,8 @@ Kotlin has an [official security support policy](https://kotlinlang.org/docs/rel
 
 Only the latest stable release sees active development and [gets bug fixes](https://kotlinlang.org/docs/kotlin-evolution.html#dealing-with-compiler-bugs): still-supported older lines receive only security backports.
 
+Beyond the public policy, JetBrains offers [Kotlin Long-Term Security Support](https://kotlinlang.org/lts/), a paid subscription under which security fixes are backported to the components and versions agreed with the customer, including release lines before 2.4.0 and components beyond the JVM standard library (compiler and build plugins, kotlinx libraries, Ktor, Exposed, Compose Multiplatform). Patched builds are delivered from a subscriber-only repository, and the support window is agreed per subscription.
+
 ## [API Compatibility](https://kotlinlang.org/docs/whatsnew16.html#supporting-previous-api-versions-for-a-longer-period)
 
 Development is supported for three previous API versions, along with the current stable one.
