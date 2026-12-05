@@ -53,6 +53,5 @@ releases:
 > [BigBlueButton](https://bigbluebutton.org/) is an open-source web conferencing system.
 
 Supported versions are listed in the [BigBlueButton security policy](https://github.com/bigbluebutton/bigbluebutton/security/policy).
-When a new major release is published, the previous one keeps receiving important fixes for a few months,
-then only security fixes until its End-of-Life. For example, after 4.0 was released, 3.0 received important
-fixes until December 14, 2026, and security fixes until its End-of-Life on March 15, 2027.
+After 4.0 was released, 3.0 kept receiving important fixes until December 14, 2026, and security fixes
+until its End-of-Life on March 15, 2027.
