@@ -102,5 +102,8 @@ releases:
 > [Chef Infra Client](https://docs.chef.io/client/) is an open-source software provisioning, configuration
 > management and application-deployment tool enabling infrastructure as code.
 
-Chef Infra Client generally follows an N-1 support strategy
-(meaning that the two most recent major versions receive security and bug fixes).
+Chef Infra Client follows a [Long-Term Support (LTS) model](https://www.chef.io/blog/long-term-support-progress-chef-providing-stability).
+The current LTS major version is Generally Available and receives bug and security fixes. The
+previous major version is deprecated: it no longer gets scheduled releases, but Chef may still ship
+a release for a critical defect or security vulnerability until its end-of-life date. Support
+status and end-of-life dates are listed on the [Chef supported versions page](https://docs.chef.io/versions/#versions-and-status).
