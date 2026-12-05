@@ -54,7 +54,7 @@ releases:
     latestReleaseDate: 2023-12-04
 
   - releaseCycle: "22"
-    releaseLabel: "2021"
+    releaseLabel: "2022"
     releaseDate: 2022-01-06
     eoas: 2024-12-31
     eol: 2024-12-31
@@ -82,6 +82,8 @@ releases:
 > [Chef Workstation](https://docs.chef.io/workstation/) provides a single installation that includes tools for
 > writing, testing, and managing infrastructure code with the Chef Infra suite.
 
-Supported releases of Chef Workstation are documented on the [Chef Documentation website](https://docs.chef.io/versions/#supported-commercial-distributions).
-Looking at this document, it seems that Chef Workstation follows an N-1 support strategy,
-with the last two release supported with bug and security fixes.
+Chef Workstation major versions are named after the year they were first released. The latest major
+version is Generally Available and receives bug and security fixes. The previous major version is
+deprecated: it no longer gets scheduled releases, but Chef may still ship a release for a critical
+defect or security vulnerability until its end-of-life date. Support status and end-of-life dates
+are listed on the [Chef supported versions page](https://docs.chef.io/versions/#supported-commercial-distributions).
