@@ -42,7 +42,7 @@ auto:
 releases:
   - releaseCycle: "11.1"
     releaseDate: 2026-12-01
-    eol: 2028-12-01
+    eol: 2028-12-01 # tentative: releaseDate(x) + 2 years, not yet listed on the EOL policy page
     latest: "11.1.0"
     latestReleaseDate: 2026-12-01
 
