@@ -18,19 +18,19 @@ auto:
     - git: https://github.com/gravitational/teleport.git
 
 # eoas(x) = releaseDate(x+1)
-# eol(x) = releaseDate(x+2)
+# eol(x) = EOL month on https://goteleport.com/docs/upcoming-releases/#supported-releases (end of month)
 releases:
   - releaseCycle: "18"
     releaseDate: 2025-07-04
     eoas: false
-    eol: false
+    eol: 2027-08-31
     latest: "18.11.10"
     latestReleaseDate: 2026-11-13
 
   - releaseCycle: "17"
     releaseDate: 2024-11-15
     eoas: 2025-07-04
-    eol: false
+    eol: 2026-11-30
     latest: "17.7.34"
     latestReleaseDate: 2026-11-06
 
@@ -48,4 +48,5 @@ releases:
 
 Teleport adheres to [semantic versioning](https://goteleport.com/docs/upcoming-releases/#version-compatibility).
 Major releases occur annually.
+Each major version is supported for 24 months.
 Support for bug and security fixes covers the two most recent major versions, with new features exclusively added to the latest major release.
