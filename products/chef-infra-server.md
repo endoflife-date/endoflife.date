@@ -67,7 +67,6 @@ releases:
 > Chef Infra Client. It serves as a central hub for configuration data, providing scalable
 > infrastructure management.
 
-Supported releases of Chef Infra Server are documented on the [Chef Documentation website](https://docs.chef.io/versions/#supported-commercial-distributions).
-Looking at this document, it seems that Chef Infra Server follows an N-1 support strategy, with the
-latest release supported with bug and security fixes, and the previous release marked "deprecated"
-and only supported with security fixes.
+Chef Infra Server has reached end of life. Support for 14.x ended on December 31, 2025, and support
+for 15.x, the last release line, ended on November 30, 2026. The [Chef supported versions page](https://docs.chef.io/versions/#end-of-life-eol-products)
+lists [Chef 360 Platform](https://docs.chef.io/360/) as the replacement product.
