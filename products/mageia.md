@@ -29,12 +29,12 @@ auto:
 # EOL dates can be found on https://www.mageia.org/en/support/.
 releases:
   - releaseCycle: "10"
-    releaseDate: 2026-06-29
+    releaseDate: 2026-06-30
     eol: 2028-03-31
 
   - releaseCycle: "9"
     releaseDate: 2023-08-27
-    eol: 2026-09-29
+    eol: 2026-09-30
 
   - releaseCycle: "8"
     releaseDate: 2021-02-26
