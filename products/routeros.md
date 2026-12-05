@@ -30,15 +30,16 @@ releases:
     latestReleaseDate: 2026-12-09
 
   - releaseCycle: "7.24"
+    lts: true
     releaseDate: 2026-08-17
-    eol: 2026-10-23
+    eol: false # releaseDate( Next LTS cycle )
     latest: "7.24.8"
     latestReleaseDate: 2026-12-09
 
   - releaseCycle: "7.23"
     lts: true
     releaseDate: 2026-05-26
-    eol: false # releaseDate( Next LTS cycle )
+    eol: 2026-08-17 # releaseDate(7.24)
     latest: "7.23.8"
     latestReleaseDate: 2026-10-09
 
