@@ -37,7 +37,7 @@ releases:
   - releaseCycle: "18"
     releaseDate: 2022-09-28 # https://discourse.chef.io/t/chef-infra-client-18-0-169-released/21570
     eoas: 2026-02-05
-    eol: false
+    eol: 2027-08-31 # https://docs.chef.io/versions/
     latest: "18.11.11"
     latestReleaseDate: 2026-07-10
 
