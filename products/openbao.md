@@ -8,7 +8,7 @@ iconSlug: openbao
 alternate_urls:
   - /open-bao
   - /bao
-releasePolicyLink: https://openbao.org/docs/policies/support/
+releasePolicyLink: https://openbao.org/community/policies/support/
 changelogTemplate: https://github.com/openbao/openbao/releases/tag/v__LATEST__
 eolColumn: Standard Maintenance
 
