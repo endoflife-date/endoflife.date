@@ -34,6 +34,20 @@ auto:
 # - https://security.samsungmobile.com/workScope.smsb (eol status)
 # - https://doc.samsungmobile.com/ (link - search on Google with "<model> site:doc.samsungmobile.com")
 releases:
+  - releaseCycle: "galaxy-tab-s12-ultra"
+    releaseLabel: "Galaxy Tab S12 Ultra"
+    releaseDate: 2026-10-07 # https://news.samsung.com/us/productivity-powered-galaxy-tab-s12-series-now-available/
+    eoas: 2033-09-30 # 7 OS upgrades - https://www.samsung.com/ie/tablets/galaxy-tab-s/galaxy-tab-s12-ultra-grey-256gb-sm-x940nzareub/
+    eol: 2033-09-30 # https://www.samsung.com/ie/tablets/galaxy-tab-s/galaxy-tab-s12-ultra-grey-256gb-sm-x940nzareub/
+    link: https://doc.samsungmobile.com/SM-X940/EUX/doc.html
+
+  - releaseCycle: "galaxy-tab-s12+"
+    releaseLabel: "Galaxy Tab S12+"
+    releaseDate: 2026-10-07 # https://news.samsung.com/us/productivity-powered-galaxy-tab-s12-series-now-available/
+    eoas: 2033-09-30 # 7 OS upgrades - https://www.samsung.com/ie/tablets/galaxy-tab-s/galaxy-tab-s12-plus-grey-256gb-sm-x840nzareub/
+    eol: 2033-09-30 # https://www.samsung.com/ie/tablets/galaxy-tab-s/galaxy-tab-s12-plus-grey-256gb-sm-x840nzareub/
+    link: https://doc.samsungmobile.com/SM-X840/EUX/doc.html
+
   - releaseCycle: "galaxy-tab-a11+"
     releaseLabel: "Galaxy Tab A11+"
     releaseDate: 2025-12-30 # https://news.samsung.com/us/samsung-welcomes-galaxy-a17-5g-galaxy-tab-a11-galaxy-ecosystem/
