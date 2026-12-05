@@ -54,6 +54,14 @@ releases:
     latestReleaseDate: 2026-03-30
     link: https://github.com/akeneo/pim-community-dev/releases/tag/v2026.3
 
+  - releaseCycle: "2026.2"
+    releaseLabel: "2026.2"
+    releaseDate: 2026-02-10
+    eol: 2026-03-30
+    latest: "2026.2"
+    latestReleaseDate: 2026-02-10
+    link: https://github.com/akeneo/pim-community-dev/releases/tag/2026-2
+
   # 7.0 and below, use EOL date on https://help.akeneo.com/en_US/akeneo-pim/akeneo-pim-product-support-dates
 
   - releaseCycle: "7.0"
