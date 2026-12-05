@@ -34,8 +34,8 @@ releases:
 
   - releaseCycle: "pc.7.5"
     releaseDate: 2025-12-09
-    eoas: 2027-02-28
-    eol: 2027-11-30
+    eoas: 2027-09-30
+    eol: 2028-06-30
     latest: "pc.7.5.2"
     latestReleaseDate: 2026-10-13
 
@@ -68,7 +68,7 @@ releases:
     latestReleaseDate: 2024-08-05
 
   - releaseCycle: "pc.2023.4"
-    releaseDate: 2023-08-28
+    releaseDate: 2023-12-20
     eoas: 2024-10-31
     eol: 2025-06-30
     latest: "pc.2023.4.0.5"
