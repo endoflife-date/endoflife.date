@@ -154,8 +154,9 @@ releases:
 
 > [Karpenter](https://karpenter.sh) is an open-source node lifecycle management controller for Kubernetes.
 
-Karpenter follows [Semantic Versioning](https://semver.org/). [Regular releases](https://karpenter.sh/docs/upgrading/compatibility/#support-policy) are supported only
-until the next minor release is published.
+Karpenter follows [Semantic Versioning](https://semver.org/).
+[Regular releases](https://karpenter.sh/docs/upgrading/compatibility/#support-policy) are supported only until the
+next minor release is published.
 
 Every 6 months, a minor release is designated as a Long-Term Support (LTS) release. Each LTS release is supported
 for 12 months from its release date: 6 months of active support (security patches and availability fixes), then
