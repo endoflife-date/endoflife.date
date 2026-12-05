@@ -48,4 +48,5 @@ releases:
 
 Teleport adheres to [semantic versioning](https://goteleport.com/docs/upcoming-releases/#version-compatibility).
 Major releases occur annually.
-Each major version is supported for 24 months. Support for bug and security fixes covers the two most recent major versions, with new features exclusively added to the latest major release.
+Each major version is supported for 24 months.
+Support for bug and security fixes covers the two most recent major versions, with new features exclusively added to the latest major release.
