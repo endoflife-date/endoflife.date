@@ -37,7 +37,7 @@ releases:
     supportedPhpVersions: 8.2 - 8.5 # https://github.com/shopware/shopware/blob/v6.7.10.1/composer.json#L69
     releaseDate: 2025-06-17
     eoas: false
-    eol: 2028-02-28 # security_eol for 6.7.x
+    eol: 2031-06-01 # security_eol for 6.7.15.x
     latest: "6.7.16.2"
     latestReleaseDate: 2026-11-24
 
@@ -45,7 +45,7 @@ releases:
     supportedPhpVersions: 8.2 - 8.5
     releaseDate: 2024-03-21
     eoas: 2025-06-17
-    eol: 2028-02-28 # security_eol for 6.6.10.x
+    eol: 2029-06-01 # security_eol for 6.6.10.x
     latest: "6.6.10.32"
     latestReleaseDate: 2026-11-18
 
@@ -54,7 +54,7 @@ releases:
     releaseDate: 2023-05-03
     eoas: 2024-03-28
     staleReleaseThresholdDays: 500 # still listed on https://developer.shopware.com/release-notes/
-    eol: 2027-02-28 # security_eol for 6.5.8.x
+    eol: 2027-06-01 # security_eol for 6.5.8.x
     latest: "6.5.8.19"
     latestReleaseDate: 2026-06-02
 
