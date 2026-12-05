@@ -203,7 +203,6 @@ releases:
 > microservices easy.
 
 Traefik follows [semantic versioning](https://semver.org). Since v3.6, every minor release is supported for 6 months
-from its release date, so several minor releases can be supported at the same time. Active support for a minor ends
-when the next minor is released, but it can keep receiving security fixes after that.
+from its release date, so several minor releases can be supported at the same time.
 
 The last minor release after a new major release is supported for 2 years following the major release (starting with v3).
