@@ -43,7 +43,7 @@ releases:
     releaseDate: 2022-10-04
     eoas: 2024-10-31
     eol: 2026-04-30
-    eoes: 2029-04-30
+    eoes: 2030-04-30
     latest: "12.4.52"
     latestReleaseDate: 2026-11-17
 
@@ -52,7 +52,7 @@ releases:
     lts: 2021-10-05
     eoas: 2023-03-31
     eol: 2024-10-31
-    eoes: 2027-10-31
+    eoes: 2028-10-31
     latest: "11.5.57"
     latestReleaseDate: 2026-11-17
 
@@ -61,7 +61,7 @@ releases:
     lts: 2020-04-07
     eoas: 2021-10-31
     eol: 2023-04-30
-    eoes: 2026-04-30
+    eoes: 2027-04-30
     latest: "10.4.63"
     latestReleaseDate: 2026-11-17
 
@@ -69,7 +69,7 @@ releases:
     releaseDate: 2017-12-12
     eoas: 2020-04-30
     eol: 2021-09-30
-    eoes: 2024-09-30
+    eoes: 2025-09-30
     latest: "9.5.55"
     latestReleaseDate: 2025-09-09
 
@@ -108,5 +108,5 @@ releases:
 
 ## Extended Long Term Support (ELTS)
 
-[Extended Long-Term Support (ELTS)](https://typo3.com/products-services/extended-support-elts) is the
-commercial offer with three additional years of support.
+[Extended Long-Term Support (ELTS)](https://typo3.com/services/extended-support-elts) is the
+commercial offer with up to four additional years of support (the fourth year is reserved for TYPO3 Partners).
