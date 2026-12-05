@@ -40,6 +40,12 @@ auto:
 # Release dates from https://www.atlassian.com/software/confluence/download-archives.
 # LTS/EOL dates can be found on https://confluence.atlassian.com/support/atlassian-support-end-of-life-policy-201851003.html.
 releases:
+  - releaseCycle: "11.1"
+    releaseDate: 2026-12-01
+    eol: 2028-12-01
+    latest: "11.1.0"
+    latestReleaseDate: 2026-12-01
+
   - releaseCycle: "11.0"
     releaseDate: 2026-10-09
     eol: 2028-10-08
