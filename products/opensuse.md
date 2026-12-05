@@ -21,6 +21,11 @@ identifiers:
   - cpe: cpe:2.3:o:opensuse:leap
 
 releases:
+  - releaseCycle: "16.1"
+    releaseDate: 2026-11-03
+    eol: 2028-11-30
+    link: https://en.opensuse.org/Portal:16.1
+
   - releaseCycle: "16.0"
     releaseDate: 2025-10-01
     eol: 2027-10-31
