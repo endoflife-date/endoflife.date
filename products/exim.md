@@ -23,7 +23,6 @@ releases:
     eol: false
     latest: "4.100.3"
     latestReleaseDate: 2026-11-28
-    link: https://code.exim.org/exim/exim/releases/tag/exim-4.100.1
 
   - releaseCycle: "4.99"
     releaseDate: 2025-10-28
@@ -281,7 +280,7 @@ releases:
     eol: 2005-10-04
     latest: "4.53"
     latestReleaseDate: 2005-09-26
-    link: https://code.exim.org/exim/exim/releases/tag/exim-4_54
+    link: https://code.exim.org/exim/exim/releases/tag/exim-4_53
 
   - releaseCycle: "4.52"
     releaseDate: 2005-07-01
