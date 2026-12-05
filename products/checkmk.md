@@ -11,11 +11,13 @@ permalink: /checkmk
 versionCommand: omd version
 
 releasePolicyLink: https://docs.checkmk.com/latest/en/cmk_versions.html
-changelogTemplate: "https://checkmk.com/product/latest-version"
+changelogTemplate: "https://docs.checkmk.com/__RELEASE_CYCLE__.0/en/release_notes.html"
 
 auto:
   methods:
   -   git: https://github.com/Checkmk/checkmk.git
+      regex: ^v(?P<major>\d+)\.(?P<minor>\d+)\.(?P<patch>\d+)(?:p(?P<p>\d+))?$
+      template: "{{major}}.{{minor}}.{{patch}}{% if p %}p{{p}}{% endif %}"
 
 identifiers:
 -   purl: pkg:github/Checkmk/checkmk
@@ -26,11 +28,10 @@ releases:
     eol: 2028-04-28
     latest: "2.5"
     latestReleaseDate: 2026-04-28
-    link: https://checkmk.com/product/latest-version
 
 -   releaseCycle: "2.4"
     releaseDate: 2025-05-06
-    eol: 2027-11-06
+    eol: 2027-05-06
     latest: "2.4"
     latestReleaseDate: 2025-05-06
     link: https://checkmk.com/company/newsroom/checkmk-24-integrates-opentelemetry-and-synthetic-testing
@@ -47,7 +48,6 @@ releases:
     eol: 2025-11-23
     latest: "2.2"
     latestReleaseDate: 2023-05-23
-    link: https://checkmk.com/product/latest-version
 
 -   releaseCycle: "2.1"
     releaseDate: 2022-05-24
