@@ -4,7 +4,7 @@ addedAt: 2026-09-19
 category: server-app
 iconSlug: ceph
 permalink: /ceph
-releasePolicyLink: https://docs.ceph.com/en/latest/releases/general/
+releasePolicyLink: https://docs.ceph.com/en/latest/releases/
 changelogTemplate: https://github.com/ceph/ceph/releases/tag/v__LATEST__
 releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
 versionCommand: ceph --version
