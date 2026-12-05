@@ -64,16 +64,16 @@ releases:
   - releaseCycle: "25.10"
     codename: "Questing Quokka"
     releaseDate: 2025-10-09
-    eoas: 2026-07-01
-    eol: 2026-07-01
+    eoas: 2026-07-09
+    eol: 2026-07-09
     latest: "25.10"
     latestReleaseDate: 2025-10-09
 
   - releaseCycle: "25.04"
     codename: "Plucky Puffin"
     releaseDate: 2025-04-17
-    eoas: 2026-01-17
-    eol: 2026-01-17
+    eoas: 2026-01-15
+    eol: 2026-01-15
     latest: "25.04"
     latestReleaseDate: 2025-04-17
 
