@@ -16,7 +16,7 @@ auto:
   methods:
     - github_releases: bigbluebutton/bigbluebutton
 
-# eol(x) = releaseDate(x+2)
+# eol dates from https://github.com/bigbluebutton/bigbluebutton/security/policy
 releases:
   - releaseCycle: "4.0"
     releaseDate: 2026-10-14
@@ -26,7 +26,7 @@ releases:
 
   - releaseCycle: "3.0"
     releaseDate: 2025-02-28
-    eol: false
+    eol: 2027-03-15
     latest: "3.0.42"
     latestReleaseDate: 2026-11-24
 
@@ -52,5 +52,7 @@ releases:
 
 > [BigBlueButton](https://bigbluebutton.org/) is an open-source web conferencing system.
 
-It's not explicitly documented, but [it seems the two latest releases of BigBlueButton are supported](https://groups.google.com/g/bigbluebutton-dev/c/Nj1_U797q2c)
-with bug and security fixes.
+Supported versions are listed in the [BigBlueButton security policy](https://github.com/bigbluebutton/bigbluebutton/security/policy).
+When a new major release is published, the previous one keeps receiving important fixes for a few months,
+then only security fixes until its End-of-Life. For example, after 4.0 was released, 3.0 received important
+fixes until December 14, 2026, and security fixes until its End-of-Life on March 15, 2027.
