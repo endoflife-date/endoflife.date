@@ -27,8 +27,8 @@ releases:
   - releaseCycle: "3.11"
     releaseDate: 2023-05-23
     eol: 2025-05-30 # https://arango.ai/arangodb-product-support-end-of-life-announcements/
-    latest: "3.11.14.6"
-    latestReleaseDate: 2026-09-29
+    latest: "3.11.14.7"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "3.10"
     releaseDate: 2022-09-29

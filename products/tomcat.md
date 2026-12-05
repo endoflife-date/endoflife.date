@@ -39,8 +39,8 @@ releases:
     releaseDate: 2022-09-23
     eol: false
     minJavaVersion: "11"
-    latest: "10.1.62"
-    latestReleaseDate: 2026-11-10
+    latest: "10.1.63"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "10.0"
     releaseDate: 2020-12-03
@@ -53,8 +53,8 @@ releases:
     releaseDate: 2017-09-27
     eol: 2027-03-31 # https://tomcat.apache.org/tomcat-9.0.x-eos.html
     minJavaVersion: "8"
-    latest: "9.0.124"
-    latestReleaseDate: 2026-11-09
+    latest: "9.0.125"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "8.5"
     releaseDate: 2016-03-17

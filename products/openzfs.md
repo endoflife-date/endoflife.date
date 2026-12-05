@@ -40,8 +40,8 @@ releases:
     releaseDate: 2025-12-18
     eoas: false
     eol: false
-    latest: "2.4.4"
-    latestReleaseDate: 2026-08-21
+    latest: "2.4.5"
+    latestReleaseDate: 2026-12-03
     supportedLinux: "4.18 - 6.18"
     supportedFreeBSD: "14, 15, 16"
 
@@ -89,6 +89,7 @@ releases:
     latestReleaseDate: 2020-12-14
     supportedLinux: "2.6.32 - 5.9"
     supportedFreeBSD: "N/A"
+
 
 
 ---
