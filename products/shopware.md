@@ -62,7 +62,7 @@ releases:
     supportedPhpVersions: N/A
     releaseDate: 2021-05-26
     eoas: true
-    eol: 2024-07-31 # https://docs.shopware.com/en/shopware-5-en/end-of-life/shopware-5-end-of-life
+    eol: 2024-07-31 # https://www.shopware.com/en/news/shopware-5-how-it-continues/
     latest: "5.7.20"
     latestReleaseDate: 2025-06-05
     link: https://github.com/shopware5/shopware/releases/tag/v__LATEST__
@@ -178,7 +178,7 @@ only receive security fixes via the [Shopware Security Plugin](https://store.sho
 and not via direct patch update. Finally, the last minor version of a major cycle gets extended
 support with selective bug fixes and security updates.
 
-Shopware 5 [was discontinued at the end of July 2024](https://docs.shopware.com/en/shopware-5-en/end-of-life/shopware-5-end-of-life).
+Shopware 5 [was discontinued at the end of July 2024](https://www.shopware.com/en/news/shopware-5-how-it-continues/).
 Commercial Long-Term Support can be purchased through [the third-party vendor
 safefive](https://safefive.de/en/why-safefive/).
 
