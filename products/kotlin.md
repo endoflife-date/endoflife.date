@@ -23,9 +23,15 @@ auto:
 
 # EOL(N) = MAX(latestReleaseDate(N), releaseDate(N+1))
 releases:
+  - releaseCycle: "2.5"
+    releaseDate: 2026-12-02
+    eol: 2028-06-02 # official end of support (2.5.0 + 18 months)
+    latest: "2.5.0"
+    latestReleaseDate: 2026-12-02
+
   - releaseCycle: "2.4"
     releaseDate: 2026-06-03
-    eol: false # releaseDate ( 2.5 )
+    eol: 2027-12-03 # official end of support (2.4.0 + 18 months)
     latest: "2.4.21"
     latestReleaseDate: 2026-10-08
 
