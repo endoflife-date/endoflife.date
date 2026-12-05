@@ -26,10 +26,10 @@ releases:
   - releaseCycle: "26"
     codename: "Stephen Kapos" # Trixie
     releaseDate: 2026-03-21
-    latest: "26"
-    latestReleaseDate: 2026-03-21
+    latest: "26.1"
+    latestReleaseDate: 2026-09-29
     eoas: 2028-08-09
-    eol: 2030-07-30
+    eol: 2030-06-30
     link: https://antixlinux.com/antix-26-released/
 
   - releaseCycle: "23"
