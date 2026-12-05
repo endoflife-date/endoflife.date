@@ -7,7 +7,7 @@ iconSlug: vault
 permalink: /hashicorp-vault
 alternate_urls:
   - /vault
-releasePolicyLink: https://support.hashicorp.com/hc/en-us/articles/360021185113-Support-Period-and-End-of-Life-EOL-Policy
+releasePolicyLink: https://developer.hashicorp.com/vault/docs/enterprise/support
 changelogTemplate: https://github.com/hashicorp/vault/releases/tag/v__LATEST__
 eolColumn: Standard Maintenance
 eoesColumn: Extended Maintenance
@@ -23,7 +23,7 @@ auto:
     - git: https://github.com/hashicorp/vault.git
 
 # eol(x) = releaseDate(x+1)
-# eoes(x) = releaseDate(x+6) / https://developer.hashicorp.com/vault/docs/enterprise/support#coverage-for-existing-lts-versions
+# eoes(1.x) = Enterprise maintenance end on https://developer.hashicorp.com/vault/docs/enterprise/support
 releases:
   - releaseCycle: "2.2"
     releaseDate: 2026-10-14
@@ -46,6 +46,7 @@ releases:
   - releaseCycle: "1.21"
     releaseDate: 2025-10-21
     eol: 2026-04-13
+    eoes: 2027-04-30
     latest: "1.21.4"
     latestReleaseDate: 2026-03-04
 
@@ -59,7 +60,7 @@ releases:
     lts: true
     releaseDate: 2025-03-04
     eol: 2025-06-23
-    eoes: false # CY27 Q1 (1.25 release)
+    eoes: 2027-04-30
     latest: "1.19.5"
     latestReleaseDate: 2025-05-29
 
@@ -79,7 +80,7 @@ releases:
     releaseDate: 2024-03-25
     lts: true
     eol: 2024-06-10
-    eoes: false # CY26 Q1 (1.22 release)
+    eoes: 2026-04-30 # APR 2026
     latest: "1.16.3"
     latestReleaseDate: 2024-05-29
 
@@ -132,17 +133,16 @@ releases:
 > detailed audit log.
 
 - **Generally Available (GA)** support of the latest minor release. [Community versions](https://github.com/hashicorp/vault/issues/28471#issuecomment-2393714603)
-  end when the next release occurs. While the [Enterprise versions](https://support.hashicorp.com/hc/en-us/articles/360021185113-Support-Period-and-End-of-Life-EOL-Policy)
+  end when the next release occurs. While the [Enterprise versions](https://developer.hashicorp.com/vault/docs/enterprise/support)
   have extended support.
 
 - [**Long-Term-Support (LTS)**](https://developer.hashicorp.com/vault/docs/enterprise/support)
-  releases offer extended maintenance through minor releases for select,
-  major **Vault Enterprise** releases. The latest 2 LTS releases are supported at any given time,
-  following an N-1 policy.
+  releases offered extended maintenance for select **Vault Enterprise** 1.x releases (1.16 and 1.19).
+  Maintenance for 1.19 and 1.21 Enterprise ends on April 30, 2027.
 
-Since Vault has 3 releases every year, this results in approximately 1 year of
-standard maintenance, followed by one year of extended maintenance for the LTS
-releases.
+- Starting with 2.0 (April 2026), Vault Enterprise follows the IBM Support Cycle-2 (SC2) model
+  instead of LTS: 2 years of base support, 1 year of critical extended support, and 3 years of
+  sustained support without new fixes.
 
 ## Maintenance Levels
 
