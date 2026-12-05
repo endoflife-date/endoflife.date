@@ -71,7 +71,7 @@ releases:
     lts: true
     releaseDate: 2023-08-09
     eol: false
-    eoes: 2026-08-09
+    eoes: 2026-08-31 # https://developer.konghq.com/gateway/version-support-policy/
     latest: "3.4.2"
     latestReleaseDate: 2023-10-12
 
