@@ -8,7 +8,7 @@ alternate_urls:
   - /puppet-osp
   - /puppet-agent
 versionCommand: puppet --version
-releasePolicyLink: https://help.puppet.com/core/8/Content/PuppetCore/platform_lifecycle.htm#Puppetreleasesandlifecycle
+releasePolicyLink: https://help.puppet.com/core/8/Content/PuppetCore/platform_lifecycle.htm#PuppetCorelifecycle
 eolColumn: Supported
 
 identifiers:
@@ -70,7 +70,7 @@ releases:
 
 This page tracks the Open Source Puppet (OSP) and not Puppet Enterprise (PE). Version numbers are
 for puppet-agent, and corresponding version numbers of other components are published [on the
-platform lifecycle documentation](https://www.puppet.com/docs/puppet/8/platform_lifecycle.html#component-version-numbers).
+platform lifecycle documentation](https://help.puppet.com/core/8/Content/PuppetCore/platform_lifecycle.htm#puppetagentcomponentversionnumbers).
 
 Puppet OSP has an Update Track: Puppet versions that are not associated with any PE version get
 updated minor (or "y") releases about once a month. Releases in this track include fixes and new
