@@ -5,7 +5,7 @@ category: server-app
 tags: cncf kubernetes
 iconSlug: kubernetes
 permalink: /karpenter
-releasePolicyLink: https://github.com/kubernetes-sigs/karpenter/blob/main/RELEASE.md
+releasePolicyLink: https://karpenter.sh/docs/upgrading/compatibility/#support-policy
 changelogTemplate: https://github.com/kubernetes-sigs/karpenter/releases/tag/v__LATEST__
 eolColumn: Support
 
@@ -27,6 +27,7 @@ customFields:
     link: https://karpenter.sh/docs/upgrading/compatibility
 
 # eol(x) = releaseDate(x+1)
+# eol(LTS x) = releaseDate(x) + 12 months, see https://karpenter.sh/docs/upgrading/compatibility/#support-policy
 releases:
   - releaseCycle: "1.15"
     releaseDate: 2026-10-10
@@ -36,8 +37,9 @@ releases:
     supportedKubernetesVersion: "1.37"
 
   - releaseCycle: "1.14"
+    lts: true
     releaseDate: 2026-07-11
-    eol: 2026-10-10
+    eol: 2027-07-11
     latest: "1.14.4"
     latestReleaseDate: 2026-12-04
     supportedKubernetesVersion: "1.29 - 1.36"
@@ -71,8 +73,9 @@ releases:
     supportedKubernetesVersion: "1.29 - 1.35"
 
   - releaseCycle: "1.9"
+    lts: true
     releaseDate: 2026-02-06
-    eol: 2026-03-20
+    eol: 2027-02-06
     latest: "1.9.1"
     latestReleaseDate: 2026-07-08
     supportedKubernetesVersion: "1.29 - 1.35"
@@ -151,5 +154,10 @@ releases:
 
 > [Karpenter](https://karpenter.sh) is an open-source node lifecycle management controller for Kubernetes.
 
-Karpenter follows [Semantic Versioning](https://semver.org/). There is no documented EOL Policy, but only
-the latest release seems to be supported. Backports are sometimes made for critical fixes.
+Karpenter follows [Semantic Versioning](https://semver.org/).
+[Regular releases](https://karpenter.sh/docs/upgrading/compatibility/#support-policy) are supported only until the
+next minor release is published.
+
+Every 6 months, a minor release is designated as a Long-Term Support (LTS) release. Each LTS release is supported
+for 12 months from its release date: 6 months of active support (security patches and availability fixes), then
+6 months of security patches only. At most 2 LTS releases are supported at the same time.
