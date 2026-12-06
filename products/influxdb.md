@@ -38,7 +38,7 @@ releases:
 
   - releaseCycle: "3.10"
     releaseDate: 2026-06-17
-    eol: false
+    eol: 2026-10-02
     latest: "3.10.6"
     latestReleaseDate: 2026-09-04
     link: https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v3100
