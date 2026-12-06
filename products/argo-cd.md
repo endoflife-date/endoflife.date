@@ -22,7 +22,7 @@ identifiers:
 
 auto:
   methods:
-    - git: https://github.com/argoproj/argo-cd.git
+    - github_releases: argoproj/argo-cd
 
 # eol(X) = releaseDate(X+3)
 releases:
