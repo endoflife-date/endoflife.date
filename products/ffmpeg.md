@@ -91,8 +91,8 @@ releases:
     lts: true
     releaseDate: 2022-07-22
     eol: false
-    latest: "5.1.10"
-    latestReleaseDate: 2026-06-21
+    latest: "5.1.11"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "5.0"
     codename: Lorentz
