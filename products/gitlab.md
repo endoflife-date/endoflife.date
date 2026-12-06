@@ -550,7 +550,7 @@ A [tool is available](https://gitlab-com.gitlab.io/cs-tools/gitlab-cs-tools/what
 GitLab is distributed as [two distinct flavors](https://about.gitlab.com/install/)
 public Docker images on [DockerHub](https://hub.docker.com/u/gitlab) :
 
-- [Community Edition (`CE`)](https://gitlab.com/rluna-gitlab/gitlab-ce) : [`gitlab/gitlab-ce`](https://hub.docker.com/r/gitlab/gitlab-ce/)
+- [Community Edition (`CE`)](https://gitlab.com/gitlab-org/gitlab-foss) : [`gitlab/gitlab-ce`](https://hub.docker.com/r/gitlab/gitlab-ce/)
 - [Enterprise Edition (`EE`)](https://about.gitlab.com/enterprise/) : [`gitlab/gitlab-ee`](https://hub.docker.com/r/gitlab/gitlab-ee/)
 
 **Only the latest release is actively maintained.**
