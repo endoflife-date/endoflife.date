@@ -18,9 +18,32 @@ identifiers:
 auto:
   methods:
     - json_versions: https://get.typo3.org/api/v1/release/
-      selector: '$[*]'
-      name: 'version'
-      date: 'date'
+      selector: "$[*]"
+      name: "version"
+      date: "date"
+    # The /major API's release_date is the LTS release date, not the initial major-cycle date.
+    - json_releases: https://get.typo3.org/api/v1/release/
+      selector: "$[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>\d+)\.0\.0$'
+        # Preserve the API's calendar date instead of converting its offset timestamp to UTC.
+        releaseDate:
+          selector: "$.date"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+    - json_releases: https://get.typo3.org/api/v1/major/
+      selector: "$[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>\d+)\.0$'
+        eol:
+          selector: "$.maintained_until"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+        eoes:
+          selector: "$.elts_until"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
 
 releases:
   - releaseCycle: "14"
@@ -84,11 +107,10 @@ releases:
   - releaseCycle: "7"
     releaseDate: 2014-12-02
     eoas: 2017-04-01
-    eol: 2018-12-01
+    eol: 2018-11-27
     eoes: 2022-11-30
     latest: "7.6.58"
     latestReleaseDate: 2022-09-12
-
 ---
 
 > [TYPO3](https://typo3.org/) is a free and open-source content management system written in PHP.
