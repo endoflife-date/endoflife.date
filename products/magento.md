@@ -31,28 +31,29 @@ auto:
 
 # eol on https://www.adobe.com/content/dam/cc/en/legal/terms/enterprise/pdfs/Magento-Open-Source-Software-Maintenance-Policy.pdf
 # eoes is the end of extended support on https://experienceleague.adobe.com/docs/commerce-operations/release/planning/lifecycle-policy.html
+# releaseDate is the General Availability date from the same page, when listed
 # PHP requirements on https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html
 releases:
   - releaseCycle: "2.4.9"
     releaseDate: 2026-05-12 # https://experienceleague.adobe.com/en/docs/commerce-operations/release/versions
     eoas: false
     eol: false
-    eoes: 2029-05-31
+    eoes: false # TBD
     supportedPhpVersions: "8.5"
     latest: "2.4.9"
     latestReleaseDate: 2026-05-07
 
   - releaseCycle: "2.4.8"
-    releaseDate: 2025-04-03
+    releaseDate: 2025-04-08
     eoas: false
     eol: false
-    eoes: 2028-05-31
+    eoes: false # TBD
     supportedPhpVersions: "8.3, 8.4"
     latest: "2.4.8"
     latestReleaseDate: 2025-04-03
 
   - releaseCycle: "2.4.7"
-    releaseDate: 2024-04-04
+    releaseDate: 2024-04-09
     eoas: false
     eol: false
     eoes: 2028-05-31
@@ -61,7 +62,7 @@ releases:
     latestReleaseDate: 2024-04-04
 
   - releaseCycle: "2.4.6"
-    releaseDate: 2023-02-28
+    releaseDate: 2023-03-14
     eoas: false
     eol: false
     eoes: 2027-08-31
@@ -70,7 +71,7 @@ releases:
     latestReleaseDate: 2023-02-28
 
   - releaseCycle: "2.4.5"
-    releaseDate: 2022-08-01
+    releaseDate: 2022-08-09
     eoas: 2024-11-25
     eol: 2024-11-25
     eoes: 2026-08-11
@@ -79,7 +80,7 @@ releases:
     latestReleaseDate: 2022-08-01
 
   - releaseCycle: "2.4.4"
-    releaseDate: 2022-03-30
+    releaseDate: 2022-04-12
     eoas: 2024-11-25
     eol: 2024-11-25
     eoes: 2026-04-14
