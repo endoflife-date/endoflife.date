@@ -16,6 +16,13 @@ identifiers:
 auto:
   methods:
     - git: https://github.com/gravitational/teleport.git
+    - release_table: https://goteleport.com/docs/upcoming-releases/#supported-releases
+      selector: table
+      fields:
+        releaseCycle:
+          column: Release
+          regex: '^v(?P<value>\d+)\.x$'
+        eol: EOL
 
 # eoas(x) = releaseDate(x+1)
 # eol(x) = EOL month on https://goteleport.com/docs/upcoming-releases/#supported-releases (end of month)
