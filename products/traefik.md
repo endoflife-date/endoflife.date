@@ -202,7 +202,7 @@ releases:
 > [Traefik](https://traefik.io/traefik/) is a leading modern reverse proxy and load balancer that makes deploying
 > microservices easy.
 
-Traefik follows [semantic versioning](https://semver.org). Since v3.6, every minor release is supported for 6 months
-from its release date, so several minor releases can be supported at the same time.
+Traefik follows [semantic versioning](https://semver.org).
+Since v3.6, every minor release is supported for 6 months from its release date.
 
 The last minor release after a new major release is supported for 2 years following the major release (starting with v3).
