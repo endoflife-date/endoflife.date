@@ -5,7 +5,7 @@ category: server-app
 tags: cncf kubernetes
 iconSlug: kubernetes
 permalink: /karpenter
-releasePolicyLink: https://github.com/kubernetes-sigs/karpenter/blob/main/RELEASE.md
+releasePolicyLink: https://karpenter.sh/docs/upgrading/compatibility/#support-policy
 changelogTemplate: https://github.com/kubernetes-sigs/karpenter/releases/tag/v__LATEST__
 eolColumn: Support
 
