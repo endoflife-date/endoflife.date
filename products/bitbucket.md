@@ -46,7 +46,7 @@ releases:
     latestReleaseDate: 2026-11-03
 
   - releaseCycle: "10.4"
-    releaseDate: 2026-05-12
+    releaseDate: 2026-07-21 # 10.4.0 was not published, 10.4.1 was the first public release
     eol: 2028-07-21
     latest: "10.4.3"
     latestReleaseDate: 2026-09-07
