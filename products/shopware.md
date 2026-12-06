@@ -26,6 +26,15 @@ auto:
   methods:
     - git: https://github.com/shopware/shopware.git # Shopware 6
     - git: https://github.com/shopware5/shopware.git # Shopware 5
+    - json_releases: https://raw.githubusercontent.com/shopware/shopware/refs/heads/trunk/releases.json
+      # Only the latest maintained minor in each major cycle has extended_eol set.
+      selector: "$[?(@.extended_eol != false)]"
+      fields:
+        releaseCycle:
+          selector: version
+          regex: '^(?P<major>\d+)\.(?P<minor>\d+)\.\d+\.0$'
+          template: "{{major}}.{{minor}}"
+        eol: security_eol
 
 # eoas(x) = releaseDate(x+1)
 # eol(x) = security_eol from
@@ -162,7 +171,6 @@ releases:
     latest: "5.0.4"
     latestReleaseDate: 2015-09-16
     link: https://github.com/shopware5/shopware/releases/tag/v__LATEST__
-
 ---
 
 > [Shopware](https://shopware.com) is an MIT licensed e-commerce platform written in PHP and
