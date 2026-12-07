@@ -32,35 +32,30 @@ releases:
 
   - releaseCycle: "2.44"
     releaseDate: 2026-07-30
-    lts: false
     eol: 2026-08-31
     latest: "2.44.0"
     latestReleaseDate: 2026-07-30
 
   - releaseCycle: "2.43"
     releaseDate: 2026-06-24
-    lts: false
     eol: 2026-07-31
     latest: "2.43.0"
     latestReleaseDate: 2026-06-24
 
   - releaseCycle: "2.42"
     releaseDate: 2026-05-20
-    lts: false
     eol: 2026-06-30
     latest: "2.42.0"
     latestReleaseDate: 2026-05-20
 
   - releaseCycle: "2.41"
     releaseDate: 2026-04-29
-    lts: false
     eol: 2026-05-31
     latest: "2.41.1"
     latestReleaseDate: 2026-05-11
 
   - releaseCycle: "2.40"
     releaseDate: 2026-03-25
-    lts: false
     eol: 2026-04-30
     latest: "2.40.0"
     latestReleaseDate: 2026-03-25
@@ -74,35 +69,30 @@ releases:
 
   - releaseCycle: "2.38"
     releaseDate: 2026-01-28
-    lts: false
     eol: 2026-02-28
     latest: "2.38.1"
     latestReleaseDate: 2026-02-12
 
   - releaseCycle: "2.37"
     releaseDate: 2025-12-10
-    lts: false
     eol: 2026-01-31
     latest: "2.37.0"
     latestReleaseDate: 2025-12-10
 
   - releaseCycle: "2.36"
     releaseDate: 2025-11-26
-    lts: false
     eol: 2025-12-31
     latest: "2.36.0"
     latestReleaseDate: 2025-11-26
 
   - releaseCycle: "2.35"
     releaseDate: 2025-10-15
-    lts: false
     eol: 2025-11-30
     latest: "2.35.0"
     latestReleaseDate: 2025-10-15
 
   - releaseCycle: "2.34"
     releaseDate: 2025-09-17
-    lts: false
     eol: 2025-10-31
     latest: "2.34.0"
     latestReleaseDate: 2025-09-17
@@ -116,35 +106,30 @@ releases:
 
   - releaseCycle: "2.32"
     releaseDate: 2025-07-23
-    lts: false
     eol: 2025-08-31
     latest: "2.32.0"
     latestReleaseDate: 2025-07-23
 
   - releaseCycle: "2.31"
     releaseDate: 2025-06-11
-    lts: false
     eol: 2025-07-31
     latest: "2.31.3"
     latestReleaseDate: 2025-07-03
 
   - releaseCycle: "2.30"
     releaseDate: 2025-05-14
-    lts: false
     eol: 2025-06-30
     latest: "2.30.1"
     latestReleaseDate: 2025-05-20
 
   - releaseCycle: "2.29"
     releaseDate: 2025-04-15
-    lts: false
     eol: 2025-05-31
     latest: "2.29.2"
     latestReleaseDate: 2025-04-24
 
   - releaseCycle: "2.28"
     releaseDate: 2025-03-18
-    lts: false
     eol: 2025-04-30
     latest: "2.28.1"
     latestReleaseDate: 2025-03-20
