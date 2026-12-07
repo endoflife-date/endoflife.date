@@ -23,6 +23,12 @@ auto:
 
 # eol(x) = release(x+2) [ after the cycle of 2025.4 ]
 releases:
+  - releaseCycle: "2026.11"
+    releaseDate: 2026-12-03
+    eol: false
+    latest: "2026.11.0"
+    latestReleaseDate: 2026-12-03
+
   - releaseCycle: "2026.8"
     releaseDate: 2026-08-18
     eol: false
@@ -31,7 +37,7 @@ releases:
 
   - releaseCycle: "2026.5"
     releaseDate: 2026-05-22
-    eol: false
+    eol: 2026-12-03
     latest: "2026.5.9"
     latestReleaseDate: 2026-11-25
 
