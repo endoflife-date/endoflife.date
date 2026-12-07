@@ -35,21 +35,21 @@ releases:
     staleReleaseThresholdDays: 730 # still supported according to https://docs.chef.io/versions/
     releaseDate: 2023-11-14
     eoas: 2025-10-16
-    eol: false
+    eol: 2027-08-31 # https://docs.chef.io/versions/
     latest: "6.8.24"
     latestReleaseDate: 2025-01-23
 
   - releaseCycle: "5"
     releaseDate: 2022-03-17
     eoas: 2023-11-14
-    eol: 2025-10-16 # releaseDate(7)
+    eol: 2027-08-31 # https://docs.chef.io/versions/
     latest: "5.24.24"
     latestReleaseDate: 2026-06-24
 
   - releaseCycle: "4"
     releaseDate: 2019-04-30
     eoas: 2022-03-17
-    eol: 2023-11-14
+    eol: 2026-07-31 # https://docs.chef.io/versions/
     latest: "4.56.58"
     latestReleaseDate: 2023-10-24
 

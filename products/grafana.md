@@ -11,6 +11,7 @@ versionCommand: |-
   # For Grafana < 13
   grafana-server -v
 
+releasePolicyLink: https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/
 changelogTemplate: https://github.com/grafana/grafana/releases/tag/v__LATEST__
 eoasColumn: true
 

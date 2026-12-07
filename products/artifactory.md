@@ -25,7 +25,7 @@ auto:
 releases:
   - releaseCycle: "7.173"
     releaseDate: 2026-10-26
-    eol: 2028-01-27
+    eol: 2028-04-26
     latest: "7.173.18"
     latestReleaseDate: 2026-11-03
 
@@ -42,8 +42,8 @@ releases:
     latestReleaseDate: 2026-10-26
 
   - releaseCycle: "7.133"
-    releaseDate: 2025-10-30
-    eol: 2027-04-30
+    releaseDate: 2026-01-22
+    eol: 2027-07-22
     latest: "7.133.31"
     latestReleaseDate: 2026-09-15
 

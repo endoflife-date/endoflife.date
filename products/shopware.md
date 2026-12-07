@@ -26,6 +26,15 @@ auto:
   methods:
     - git: https://github.com/shopware/shopware.git # Shopware 6
     - git: https://github.com/shopware5/shopware.git # Shopware 5
+    - json_releases: https://raw.githubusercontent.com/shopware/shopware/refs/heads/trunk/releases.json
+      # Only the latest maintained minor in each major cycle has extended_eol set.
+      selector: "$[?(@.extended_eol != false)]"
+      fields:
+        releaseCycle:
+          selector: version
+          regex: '^(?P<major>\d+)\.(?P<minor>\d+)\.\d+\.0$'
+          template: "{{major}}.{{minor}}"
+        eol: security_eol
 
 # eoas(x) = releaseDate(x+1)
 # eol(x) = security_eol from
@@ -37,7 +46,7 @@ releases:
     supportedPhpVersions: 8.2 - 8.5 # https://github.com/shopware/shopware/blob/v6.7.10.1/composer.json#L69
     releaseDate: 2025-06-17
     eoas: false
-    eol: 2028-02-28 # security_eol for 6.7.x
+    eol: 2031-06-01 # security_eol for 6.7.15.x
     latest: "6.7.16.2"
     latestReleaseDate: 2026-11-24
 
@@ -45,7 +54,7 @@ releases:
     supportedPhpVersions: 8.2 - 8.5
     releaseDate: 2024-03-21
     eoas: 2025-06-17
-    eol: 2028-02-28 # security_eol for 6.6.10.x
+    eol: 2029-06-01 # security_eol for 6.6.10.x
     latest: "6.6.10.32"
     latestReleaseDate: 2026-11-18
 
@@ -54,7 +63,7 @@ releases:
     releaseDate: 2023-05-03
     eoas: 2024-03-28
     staleReleaseThresholdDays: 500 # still listed on https://developer.shopware.com/release-notes/
-    eol: 2027-02-28 # security_eol for 6.5.8.x
+    eol: 2027-06-01 # security_eol for 6.5.8.x
     latest: "6.5.8.19"
     latestReleaseDate: 2026-06-02
 
@@ -62,7 +71,7 @@ releases:
     supportedPhpVersions: N/A
     releaseDate: 2021-05-26
     eoas: true
-    eol: 2024-07-31 # https://docs.shopware.com/en/shopware-5-en/end-of-life/shopware-5-end-of-life
+    eol: 2024-07-31 # https://www.shopware.com/en/news/shopware-5-how-it-continues/
     latest: "5.7.20"
     latestReleaseDate: 2025-06-05
     link: https://github.com/shopware5/shopware/releases/tag/v__LATEST__
@@ -162,7 +171,6 @@ releases:
     latest: "5.0.4"
     latestReleaseDate: 2015-09-16
     link: https://github.com/shopware5/shopware/releases/tag/v__LATEST__
-
 ---
 
 > [Shopware](https://shopware.com) is an MIT licensed e-commerce platform written in PHP and
@@ -178,7 +186,7 @@ only receive security fixes via the [Shopware Security Plugin](https://store.sho
 and not via direct patch update. Finally, the last minor version of a major cycle gets extended
 support with selective bug fixes and security updates.
 
-Shopware 5 [was discontinued at the end of July 2024](https://docs.shopware.com/en/shopware-5-en/end-of-life/shopware-5-end-of-life).
+Shopware 5 [was discontinued at the end of July 2024](https://www.shopware.com/en/news/shopware-5-how-it-continues/).
 Commercial Long-Term Support can be purchased through [the third-party vendor
 safefive](https://safefive.de/en/why-safefive/).
 

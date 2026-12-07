@@ -45,8 +45,8 @@ releases:
     lts: true
     releaseDate: 2025-12-03
     eol: 2027-12-03
-    latest: "11.3.14"
-    latestReleaseDate: 2026-11-24
+    latest: "11.3.15"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "11.2"
     releaseDate: 2025-11-06

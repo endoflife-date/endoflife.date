@@ -15,6 +15,11 @@ eoesColumn: Enterprise Support
 auto:
   methods:
     - git: https://github.com/Kong/kong.git
+    - release_table: https://developer.konghq.com/gateway/version-support-policy/#older-versions
+      selector: "#older-versions + .content table"
+      fields:
+        releaseCycle: Version
+        eoes: "End of Full Support"
 
 identifiers:
   - purl: pkg:github/Kong/kong
@@ -25,11 +30,11 @@ identifiers:
 #
 # For now, for non-LTS releases:
 # - eol(x) = MAX(latestReleaseDate, releaseDate(X+1))
-# - eoes(x) = releaseDate(x) + 1 year
+# - eoes(x) = End of Full Support date from https://developer.konghq.com/gateway/version-support-policy/#older-versions.
 #
 # For now, for LTS releases:
 # - eol(x) = true / false (the rule is still unclear)
-# - eoes(x) = releaseDate(x) + 3 years
+# - eoes(x) = End of Full Support date from https://developer.konghq.com/gateway/version-support-policy/#older-versions.
 releases:
   - releaseCycle: "3.9"
     releaseDate: 2024-12-12

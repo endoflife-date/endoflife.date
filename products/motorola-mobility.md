@@ -17,6 +17,12 @@ auto:
     - motorola-security: https://en-us.support.motorola.com/app/software-security-update
 
 releases:
+  - releaseCycle: motorola-signature-27
+    releaseLabel: "Motorola Signature 27"
+    releaseDate: 2026-11-01
+    eol: 2033-11-30
+    link: https://en-us.support.motorola.com/app/software-security-update/g_id/7112/productid/12941
+
   - releaseCycle: motorola-edge-70-max
     releaseLabel: "Motorola edge 70 Max"
     releaseDate: 2026-06-01

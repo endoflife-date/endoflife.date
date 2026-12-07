@@ -20,35 +20,41 @@ auto:
 
 # EOL dates can be found on https://www.splunk.com/en_us/legal/splunk-software-support-policy.html.
 releases:
+  - releaseCycle: "10.6"
+    releaseDate: 2026-09-30
+    eol: 2028-09-30
+    latest: "10.6.2"
+    latestReleaseDate: 2026-11-19
+
   - releaseCycle: "10.4"
     releaseDate: 2026-05-18
     eol: 2028-05-18
-    latest: "10.4.0"
-    latestReleaseDate: 2026-05-18
+    latest: "10.4.6"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "10.2"
     releaseDate: 2026-01-15
     eol: 2028-01-15
-    latest: "10.2.4"
-    latestReleaseDate: 2026-05-29
+    latest: "10.2.11"
+    latestReleaseDate: 2026-11-30
 
   - releaseCycle: "10.0"
     releaseDate: 2025-07-28
     eol: 2027-07-28
-    latest: "10.0.7"
-    latestReleaseDate: 2026-05-29
+    latest: "10.0.13"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "9.4"
     releaseDate: 2024-12-16
     eol: 2026-12-16
-    latest: "9.4.12"
-    latestReleaseDate: 2026-05-29
+    latest: "9.4.18"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "9.3"
     releaseDate: 2024-07-24
     eol: 2026-07-24
-    latest: "9.3.13"
-    latestReleaseDate: 2026-05-29
+    latest: "9.3.14"
+    latestReleaseDate: 2026-06-30
 
   - releaseCycle: "9.2"
     releaseDate: 2024-01-31

@@ -6,7 +6,7 @@ tags: web-server
 iconSlug: nginx
 permalink: /nginx
 versionCommand: nginx -v
-releasePolicyLink: https://www.nginx.com/blog/nginx-1-18-1-19-released/#NGINX-Versioning-Explained
+releasePolicyLink: https://web.archive.org/web/20240404205903/https://www.nginx.com/blog/nginx-1-18-1-19-released/#NGINX-Versioning-Explained
 changelogTemplate: https://nginx.org/en/CHANGES-__RELEASE_CYCLE__
 
 identifiers:

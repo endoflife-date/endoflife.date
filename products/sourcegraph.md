@@ -5,7 +5,7 @@ category: server-app
 tags: java-runtime
 iconSlug: sourcegraph
 permalink: /sourcegraph
-releasePolicyLink: https://handbook.sourcegraph.com/departments/engineering/dev/process/releases/
+releasePolicyLink: https://sourcegraph.com/docs/self-hosted/updates
 changelogTemplate: https://sourcegraph.com/changelog/releases/__LATEST__
 eolColumn: Support
 

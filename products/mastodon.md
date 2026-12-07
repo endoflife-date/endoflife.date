@@ -24,29 +24,35 @@ auto:
 # EOL dates are either false if no information could be found, or the date found in
 # https://github.com/mastodon/mastodon/blob/main/SECURITY.md history.
 releases:
+  - releaseCycle: "5.0"
+    releaseDate: 2026-12-02
+    eol: false
+    latest: "5.0.0"
+    latestReleaseDate: 2026-12-02
+
   - releaseCycle: "4.7"
     releaseDate: 2026-08-20
     eol: false
-    latest: "4.7.6"
-    latestReleaseDate: 2026-11-19
+    latest: "4.7.7"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "4.6"
     releaseDate: 2026-06-17
-    eol: false
-    latest: "4.6.12"
-    latestReleaseDate: 2026-11-19
+    eol: 2027-02-20
+    latest: "4.6.13"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "4.5"
     releaseDate: 2025-11-06
     eol: 2027-02-20
-    latest: "4.5.22"
-    latestReleaseDate: 2026-11-19
+    latest: "4.5.23"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "4.4"
     releaseDate: 2025-07-08
     eol: 2026-12-17
-    latest: "4.4.29"
-    latestReleaseDate: 2026-11-19
+    latest: "4.4.30"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "4.3"
     releaseDate: 2024-10-08

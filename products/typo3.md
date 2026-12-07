@@ -18,9 +18,32 @@ identifiers:
 auto:
   methods:
     - json_versions: https://get.typo3.org/api/v1/release/
-      selector: '$[*]'
-      name: 'version'
-      date: 'date'
+      selector: "$[*]"
+      name: "version"
+      date: "date"
+    # The /major API's release_date is the LTS release date, not the initial major-cycle date.
+    - json_releases: https://get.typo3.org/api/v1/release/
+      selector: "$[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>\d+)\.0\.0$'
+        # Preserve the API's calendar date instead of converting its offset timestamp to UTC.
+        releaseDate:
+          selector: "$.date"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+    - json_releases: https://get.typo3.org/api/v1/major/
+      selector: "$[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>\d+)\.0$'
+        eol:
+          selector: "$.maintained_until"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+        eoes:
+          selector: "$.elts_until"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
 
 releases:
   - releaseCycle: "14"
@@ -43,7 +66,7 @@ releases:
     releaseDate: 2022-10-04
     eoas: 2024-10-31
     eol: 2026-04-30
-    eoes: 2029-04-30
+    eoes: 2030-04-30
     latest: "12.4.52"
     latestReleaseDate: 2026-11-17
 
@@ -52,7 +75,7 @@ releases:
     lts: 2021-10-05
     eoas: 2023-03-31
     eol: 2024-10-31
-    eoes: 2027-10-31
+    eoes: 2028-10-31
     latest: "11.5.57"
     latestReleaseDate: 2026-11-17
 
@@ -61,7 +84,7 @@ releases:
     lts: 2020-04-07
     eoas: 2021-10-31
     eol: 2023-04-30
-    eoes: 2026-04-30
+    eoes: 2027-04-30
     latest: "10.4.63"
     latestReleaseDate: 2026-11-17
 
@@ -69,7 +92,7 @@ releases:
     releaseDate: 2017-12-12
     eoas: 2020-04-30
     eol: 2021-09-30
-    eoes: 2024-09-30
+    eoes: 2025-09-30
     latest: "9.5.55"
     latestReleaseDate: 2025-09-09
 
@@ -84,11 +107,10 @@ releases:
   - releaseCycle: "7"
     releaseDate: 2014-12-02
     eoas: 2017-04-01
-    eol: 2018-12-01
+    eol: 2018-11-27
     eoes: 2022-11-30
     latest: "7.6.58"
     latestReleaseDate: 2022-09-12
-
 ---
 
 > [TYPO3](https://typo3.org/) is a free and open-source content management system written in PHP.
@@ -108,5 +130,5 @@ releases:
 
 ## Extended Long Term Support (ELTS)
 
-[Extended Long-Term Support (ELTS)](https://typo3.com/products-services/extended-support-elts) is the
-commercial offer with three additional years of support.
+[Extended Long-Term Support (ELTS)](https://typo3.com/services/extended-support-elts) is the
+commercial offer with up to four additional years of support (the fourth year is reserved for TYPO3 Partners).

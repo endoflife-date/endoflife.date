@@ -22,16 +22,15 @@ identifiers:
 
 auto:
   methods:
-    - git: https://github.com/argoproj/argo-cd.git
+    - github_releases: argoproj/argo-cd
 
 # eol(X) = releaseDate(X+3)
 releases:
   - releaseCycle: "3.6"
-    releaseDate: 2026-11-04
+    releaseDate: 2026-11-03
     eol: false
     latest: "3.6.4"
-    latestReleaseDate: 2026-12-01
-    link: https://blog.argoproj.io/argo-cd-v3-6-rc1-is-here-c0b562dc78d1
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "3.5"
     releaseDate: 2026-08-04
@@ -47,7 +46,7 @@ releases:
 
   - releaseCycle: "3.3"
     releaseDate: 2026-02-02
-    eol: 2026-11-04
+    eol: 2026-11-03
     latest: "3.3.19"
     latestReleaseDate: 2026-11-02
 
@@ -55,7 +54,7 @@ releases:
     releaseDate: 2025-11-04
     eol: 2026-08-04
     latest: "3.2.12"
-    latestReleaseDate: 2026-05-12
+    latestReleaseDate: 2026-05-13
 
   - releaseCycle: "3.1"
     releaseDate: 2025-08-13
@@ -109,7 +108,7 @@ releases:
     releaseDate: 2023-08-07
     eol: 2024-05-07
     latest: "2.8.21"
-    latestReleaseDate: 2024-08-21
+    latestReleaseDate: 2024-08-22
 
   - releaseCycle: "2.7"
     releaseDate: 2023-05-01
@@ -199,7 +198,7 @@ releases:
     releaseDate: 2019-09-04
     eol: 2020-01-18
     latest: "1.2.5"
-    latestReleaseDate: 2019-10-28
+    latestReleaseDate: 2019-10-29
 
   - releaseCycle: "1.1"
     releaseDate: 2019-07-22
