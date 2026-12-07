@@ -30,7 +30,7 @@ releases:
     releaseDate: 2026-11-03
     eol: false
     latest: "3.6.4"
-    latestReleaseDate: 2026-12-01
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "3.5"
     releaseDate: 2026-08-04
@@ -54,7 +54,7 @@ releases:
     releaseDate: 2025-11-04
     eol: 2026-08-04
     latest: "3.2.12"
-    latestReleaseDate: 2026-05-12
+    latestReleaseDate: 2026-05-13
 
   - releaseCycle: "3.1"
     releaseDate: 2025-08-13
@@ -108,7 +108,7 @@ releases:
     releaseDate: 2023-08-07
     eol: 2024-05-07
     latest: "2.8.21"
-    latestReleaseDate: 2024-08-21
+    latestReleaseDate: 2024-08-22
 
   - releaseCycle: "2.7"
     releaseDate: 2023-05-01
@@ -198,7 +198,7 @@ releases:
     releaseDate: 2019-09-04
     eol: 2020-01-18
     latest: "1.2.5"
-    latestReleaseDate: 2019-10-28
+    latestReleaseDate: 2019-10-29
 
   - releaseCycle: "1.1"
     releaseDate: 2019-07-22
