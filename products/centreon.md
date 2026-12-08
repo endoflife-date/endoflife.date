@@ -30,8 +30,8 @@ auto:
 releases:
   - releaseCycle: "26.10"
     releaseDate: 2026-10-20
-    eol: 2029-04-30
-    eoes: 2029-04-30
+    eol: 2029-10-31
+    eoes: 2029-10-31
     latest: "26.10.2"
     latestReleaseDate: 2026-12-02
     link: https://docs.centreon.com/docs/releases/centreon-os/
