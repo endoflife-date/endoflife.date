@@ -52,7 +52,7 @@ releases:
   - releaseCycle: "7.1"
     supportedPHPVersions: "7.4 - 8.5"
     releaseDate: 2026-08-19
-    eoas: false # releaseDate(x+1)
+    eoas: 2026-12-08
     eol: false # until announced at https://make.wordpress.org/security/
     latest: "7.1.5"
     latestReleaseDate: 2026-11-18
