@@ -21,6 +21,13 @@ auto:
 # Elastic provide Maintenance to the most recent two Minor Releases of the then-current Major Release, and the final Minor Release of the previous Major Release.
 # For major EOL, see https://www.elastic.co/support/eol.
 releases:
+  - releaseCycle: "9.6"
+    releaseDate: 2026-12-07
+    eol: false # releaseDate(9.8) until 10.0 is released
+    latest: "9.6.0"
+    latestReleaseDate: 2026-12-07
+    link: https://www.elastic.co/docs/release-notes/kibana#kibana-__LATEST__-release-notes
+
   - releaseCycle: "9.5"
     releaseDate: 2026-08-04
     eol: false # releaseDate(9.7) until 10.0 is released
@@ -30,7 +37,7 @@ releases:
 
   - releaseCycle: "9.4"
     releaseDate: 2026-05-05
-    eol: false # releaseDate(9.6) until 10.0 is released
+    eol: 2026-12-07
     latest: "9.4.10"
     latestReleaseDate: 2026-11-23
     link: https://www.elastic.co/docs/release-notes/kibana#kibana-__LATEST__-release-notes
