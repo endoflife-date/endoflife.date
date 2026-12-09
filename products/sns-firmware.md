@@ -32,8 +32,8 @@ auto:
 releases:
   - releaseCycle: "5.0"
     releaseDate: 2025-09-24
-    eoas: false
-    eol: false
+    eoas: 2026-12-08
+    eol: 2027-03-08
 
   - releaseCycle: "4.8"
     releaseDate: 2024-07-02

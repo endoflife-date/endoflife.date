@@ -112,8 +112,8 @@ releases:
   - releaseCycle: "2"
     releaseDate: 2020-11-09
     eol: false # No current plans to EOL 2.x
-    latest: "2.10.1"
-    latestReleaseDate: 2026-11-17
+    latest: "2.10.3"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "1"
     releaseDate: 2016-09-07
