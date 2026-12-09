@@ -41,43 +41,43 @@ releases:
     releaseDate: 2026-11-22
     eoas: false
     eol: false
-    latest: "8.12.1"
-    latestReleaseDate: 2026-12-04
+    latest: "8.12.2"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.10"
     releaseDate: 2026-07-29
     eoas: 2026-11-22
     eol: false
-    latest: "8.10.4"
-    latestReleaseDate: 2026-12-04
+    latest: "8.10.5"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.8"
     releaseDate: 2026-05-25
     eoas: 2026-07-29
     eol: 2027-01-29
-    latest: "8.8.5"
-    latestReleaseDate: 2026-12-04
+    latest: "8.8.6"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.6"
     releaseDate: 2026-02-11
     eoas: 2026-05-25
     eol: 2026-11-25
-    latest: "8.6.9"
-    latestReleaseDate: 2026-12-04
+    latest: "8.6.10"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.4"
     releaseDate: 2025-11-18
     eoas: 2026-02-11
     eol: 2026-08-10
-    latest: "8.4.9"
-    latestReleaseDate: 2026-12-04
+    latest: "8.4.10"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.2"
     releaseDate: 2025-08-04
     eoas: 2025-11-18
     eol: 2030-09-01
-    latest: "8.2.12"
-    latestReleaseDate: 2026-12-04
+    latest: "8.2.13"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.0"
     releaseDate: 2025-05-02

@@ -115,16 +115,16 @@ releases:
     releaseDate: 2026-10-09
     eoas: 2028-10-09
     eol: 2031-10-31
-    latest: "3.15.2"
-    latestReleaseDate: 2026-10-25
+    latest: "3.15.3"
+    latestReleaseDate: 2026-12-08
     pep: PEP-0790
 
   - releaseCycle: "3.14"
     releaseDate: 2025-10-07
     eoas: 2027-10-01
     eol: 2030-10-31
-    latest: "3.14.10"
-    latestReleaseDate: 2026-10-25
+    latest: "3.14.11"
+    latestReleaseDate: 2026-12-08
     pep: PEP-0745
 
   - releaseCycle: "3.13"

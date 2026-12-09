@@ -51,16 +51,16 @@ releases:
     eoas: 2027-12-31
     eol: 2029-06-30
     eoes: 2032-06-30
-    latest: "14.3.12"
-    latestReleaseDate: 2026-11-17
+    latest: "14.3.13"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "13"
     releaseDate: 2024-01-30
     eoas: 2026-06-30
     eol: 2027-12-31
     eoes: 2030-12-31
-    latest: "13.4.40"
-    latestReleaseDate: 2026-11-17
+    latest: "13.4.41"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "12"
     releaseDate: 2022-10-04
@@ -111,6 +111,7 @@ releases:
     eoes: 2022-11-30
     latest: "7.6.58"
     latestReleaseDate: 2022-09-12
+
 ---
 
 > [TYPO3](https://typo3.org/) is a free and open-source content management system written in PHP.

@@ -40,15 +40,15 @@ releases:
     releaseDate: 2026-10-27
     eol: 2027-05-04
     minK8sVersion: "1.35"
-    latest: "1.24.1"
-    latestReleaseDate: 2026-12-01
+    latest: "1.24.2"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.23"
     releaseDate: 2026-07-28
     eol: 2027-02-02
     minK8sVersion: "1.34"
-    latest: "1.23.1"
-    latestReleaseDate: 2026-12-01
+    latest: "1.23.2"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.22"
     releaseDate: 2026-04-28

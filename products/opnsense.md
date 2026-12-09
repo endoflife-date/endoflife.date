@@ -23,8 +23,8 @@ releases:
     codename: "Xenial Xenops"
     releaseDate: 2026-07-15
     eol: false
-    latest: "26.7.10"
-    latestReleaseDate: 2026-11-23
+    latest: "26.7.11"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "26.1"
     codename: "Witty Woodpecker"

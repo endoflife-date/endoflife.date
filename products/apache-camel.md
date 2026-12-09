@@ -41,7 +41,7 @@ releases:
     eol: false # releaseDate(4.25)
     supportedJavaVersions: "21, 25"
     latest: "4.24.0"
-    latestReleaseDate: 2026-12-02
+    latestReleaseDate: 2026-11-28
 
   - releaseCycle: "4.23"
     releaseDate: 2026-10-15

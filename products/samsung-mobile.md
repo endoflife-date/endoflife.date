@@ -724,14 +724,14 @@ releases:
     releaseLabel: "Galaxy M04"
     releaseDate: 2022-12-16
     eoas: 2024-12-16
-    eol: false
+    eol: 2026-12-08
     link: https://doc.samsungmobile.com/SM-M045F/INS/doc.html
 
   - releaseCycle: "galaxy-a04e"
     releaseLabel: "Galaxy A04e"
     releaseDate: 2022-11-07
     eoas: false
-    eol: false
+    eol: 2026-12-08
     link: https://doc.samsungmobile.com/SM-A042F/XXV/doc.html
 
   - releaseCycle: "w23-flip" # only for China: https://www.sammobile.com/news/samsung-first-foldable-w23-flip-phone-china-launching-this-week/

@@ -43,8 +43,8 @@ releases:
     releaseDate: 2026-05-26
     eol: false
     eoes: false
-    latest: "7.4.17"
-    latestReleaseDate: 2026-11-19
+    latest: "7.4.18"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "7.3"
     supportedJavaVersions: "17, 21, 25 or 26"
