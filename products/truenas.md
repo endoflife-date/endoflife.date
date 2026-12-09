@@ -20,6 +20,14 @@ auto:
       date: "span.gdoc-props__tag:not(.note)"
 
 releases:
+  - releaseCycle: "27"
+    # Since 27 codename is not used anymore
+    releaseDate: 2026-12-08
+    eol: false
+    link: https://www.truenas.com/docs/scale/27/gettingstarted/versionnotes/#27.0.0
+    latest: "27.0.0"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "25.10"
     codename: "Goldeye"
     releaseDate: 2025-10-28
