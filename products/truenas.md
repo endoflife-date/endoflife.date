@@ -7,7 +7,6 @@ iconSlug: truenas
 permalink: /truenas
 versionCommand: cat /etc/os-release
 releasePolicyLink: https://www.truenas.com/docs/softwarestatus/
-releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
 
 auto:
   methods:
@@ -29,6 +28,7 @@ releases:
     latestReleaseDate: 2026-12-08
 
   - releaseCycle: "25.10"
+    releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
     codename: "Goldeye"
     releaseDate: 2025-10-28
     eol: false
@@ -37,6 +37,7 @@ releases:
     latestReleaseDate: 2026-11-05
 
   - releaseCycle: "25.04"
+    releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
     codename: "Fangtooth"
     releaseDate: 2025-04-15
     eol: false
@@ -45,6 +46,7 @@ releases:
     latestReleaseDate: 2025-10-30
 
   - releaseCycle: "24.10"
+    releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
     codename: "Electric Eel"
     releaseDate: 2024-10-29
     eol: 2025-08-07
@@ -53,6 +55,7 @@ releases:
     latestReleaseDate: 2025-08-07
 
   - releaseCycle: "24.04"
+    releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
     codename: "Dragonfish"
     releaseDate: 2024-04-23
     eol: true
@@ -61,6 +64,7 @@ releases:
     latestReleaseDate: 2024-11-08
 
   - releaseCycle: "23.10"
+    releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
     codename: "Cobia"
     releaseDate: 2023-10-24
     eol: true
