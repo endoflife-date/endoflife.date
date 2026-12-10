@@ -46,8 +46,8 @@ releases:
     eoas: 2026-09-30
     eol: 2026-09-30
     eoes: false
-    latest: "7.2.1"
-    latestReleaseDate: 2026-09-23
+    latest: "7.2.3"
+    latestReleaseDate: 2026-11-25
 
   - releaseCycle: "7.1"
     releaseDate: 2026-04-14
@@ -59,8 +59,8 @@ releases:
 
   - releaseCycle: "7.0"
     releaseDate: 2026-01-20
-    eoas: 2026-04-14
-    eol: 2026-04-14
+    eoas: 2026-03-31
+    eol: 2026-03-31
     eoes: false
     latest: "7.0.2"
     latestReleaseDate: 2026-04-06
@@ -68,20 +68,20 @@ releases:
   - releaseCycle: "6.0"
     lts: true
     releaseDate: 2025-03-25
-    eoas: 2025-09-30
+    eoas: 2026-01-26
     eol: 2026-09-30
     eoes: 2027-09-30
-    latest: "6.0.9"
-    latestReleaseDate: 2026-05-28
+    latest: "6.0.10"
+    latestReleaseDate: 2026-10-26
 
   - releaseCycle: "5.2"
     lts: true
     releaseDate: 2024-12-02
     eoas: 2025-06-30
     eol: 2026-06-30
-    eoes: 2028-06-30
-    latest: "5.2.11"
-    latestReleaseDate: 2026-05-28
+    eoes: 2028-12-31 # End of 2028
+    latest: "5.2.12"
+    latestReleaseDate: 2026-10-26
 
   - releaseCycle: "5.1"
     releaseDate: 2024-06-13

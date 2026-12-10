@@ -20,23 +20,23 @@ auto:
   methods:
     - git: https://github.com/projectcontour/contour.git
 
-# eol(X) = releaseDate(X+3)
+# eol(X) = releaseDate(X+1) since 2026-05-29 (https://github.com/projectcontour/contour/pull/7567), releaseDate(X+3) before
 releases:
   - releaseCycle: "1.33"
     releaseDate: 2025-09-08
-    eol: false # releaseDate(1.36)
-    latest: "1.33.7"
-    latestReleaseDate: 2026-09-07
+    eol: false
+    latest: "1.33.8"
+    latestReleaseDate: 2026-10-31
 
   - releaseCycle: "1.32"
     releaseDate: 2025-05-15
-    eol: false # releaseDate(1.35)
+    eol: 2026-05-29 # https://github.com/projectcontour/contour/pull/7567
     latest: "1.32.5"
     latestReleaseDate: 2026-04-20
 
   - releaseCycle: "1.31"
     releaseDate: 2025-05-06
-    eol: false # releaseDate(1.34)
+    eol: 2026-05-29 # https://github.com/projectcontour/contour/pull/7567
     latest: "1.31.6"
     latestReleaseDate: 2026-04-20
 
@@ -89,9 +89,11 @@ releases:
 > Contour supports dynamic configuration updates out of the box while maintaining a lightweight profile.
 
 Contour follows [Semantic Versioning](https://semver.org/).
-A new minor version is released approximately once a quarter.
+New releases are made on demand rather than on a fixed schedule.
 
-The latest three releases are supported with critical and security fixes.
+Contour supports a single release track at a time: when a new release is published, the previous release is
+no longer supported. Supported releases receive fixes for security and other critical bugs.
+Before May 2026, the latest three releases were supported.
 
 A [compatibility matrix](https://projectcontour.io/resources/compatibility-matrix/) is published
 for compatibility with the Envoy/Kubernetes versions supported for every release.

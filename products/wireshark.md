@@ -13,8 +13,13 @@ eoasColumn: true
 auto:
   methods:
     - git: https://github.com/wireshark/wireshark
-      # https://regex101.com/r/fHvpY1/2
-      regex: ^(wireshark-|v)(?P<major>\d+)\.?(?P<minor>\d*[02468])\.?(?P<patch>\d+)?\.?(?P<tiny>\d+)?$
+      regex:
+        # Up to 4.x, only even minor releases are stable - https://regex101.com/r/fHvpY1/2
+        - ^(wireshark-|v)(?P<major>[0-4])\.?(?P<minor>\d*[02468])\.?(?P<patch>\d+)?\.?(?P<tiny>\d+)?$
+        # From 5.0, every minor release is stable
+        - ^v(?P<major>[5-9]|\d{2,})\.(?P<minor>\d+)\.(?P<patch>\d+)$
+      regex_exclude:
+        - ^v4\.6\.16$ # stray tag, there is no 4.6.16 release (no release notes, created the same day as 4.6.6)
 
 identifiers:
   - repology: wireshark
@@ -25,23 +30,30 @@ identifiers:
   - cpe: cpe:2.3:a:wireshark:wireshark
   - cpe: cpe:/a:wireshark:wireshark
 
-# eol(x) = eol(x.y+4) or see EOS here https://www.wireshark.org/docs/wsug_html/#ChIntroEndOfSupportPlanning
-# eoas(x) = releaseDate(x+1)
-# Only even minor releases are stable releases
+# eol(x) = releaseDate of the second stable release after x, see https://www.wireshark.org/docs/wsug_html/#ChIntroEndOfSupportPlanning
+# eoas(x) = releaseDate of the next stable release
+# Up to 4.6, only even minor releases are stable. From 5.0, every minor release is stable.
 releases:
+  - releaseCycle: "5.0"
+    releaseDate: 2026-12-02
+    eoas: false
+    eol: false # releaseDate(5.2)
+    latest: "5.0.0"
+    latestReleaseDate: 2026-12-02
+
   - releaseCycle: "4.6"
     releaseDate: 2025-10-08
-    eoas: false # releaseDate(4.7)
-    eol: false
-    latest: "4.6.16"
-    latestReleaseDate: 2026-05-19
+    eoas: 2026-12-02
+    eol: false # releaseDate(5.1)
+    latest: "4.6.10"
+    latestReleaseDate: 2026-11-18
 
   - releaseCycle: "4.4"
     releaseDate: 2024-08-28
     eoas: 2025-10-08
-    eol: false
-    latest: "4.4.19"
-    latestReleaseDate: 2026-09-23
+    eol: 2026-12-02
+    latest: "4.4.20"
+    latestReleaseDate: 2026-11-18
 
   - releaseCycle: "4.2"
     releaseDate: 2023-11-15

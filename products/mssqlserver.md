@@ -34,11 +34,12 @@ releases:
     releaseDate: 2025-11-18
     eoas: 2031-01-06
     eol: 2036-01-06
-    latestGdr: "17.0.1135.8"
-    latestGdrLink: https://support.microsoft.com/help/5122770
-    latest: "17.0.5005.3 CU9"
-    latestReleaseDate: 2026-09-15
-    link: https://support.microsoft.com/help/5122048
+    latestGdr: "17.0.1165.4"
+    latestGdrLink: https://support.microsoft.com/help/5136058
+    latest: "17.0.5075.4 CU11+GDR"
+    latestReleaseDate: 2026-12-08
+    # CU11 link: https://support.microsoft.com/help/5129223
+    link: https://support.microsoft.com/help/5133577 # GDR for CU11
 
   - releaseCycle: "16.0"
     codename: Dallas
@@ -46,11 +47,12 @@ releases:
     releaseDate: 2022-11-16
     eoas: 2028-01-11
     eol: 2033-01-11
-    latestGdr: "16.0.1200.5"
-    latestGdrLink: https://support.microsoft.com/help/5122771
-    latest: "16.0.4295.3 CU27"
-    latestReleaseDate: 2026-09-15
-    link: https://support.microsoft.com/help/5104824
+    latestGdr: "16.0.1230.4"
+    latestGdrLink: https://support.microsoft.com/help/5136059
+    latest: "16.0.4335.5 CU28+GDR"
+    latestReleaseDate: 2026-12-08
+    # CU28 link: https://support.microsoft.com/help/5125472
+    link: https://support.microsoft.com/help/5133578
 
   - releaseCycle: "13.0-sp3-acp"
     codename: SQL16
@@ -87,12 +89,12 @@ releases:
     releaseDate: 2019-11-04
     eoas: 2025-02-28
     eol: 2030-01-08
-    latestGdr: "15.0.2190.7"
-    latestGdrLink: https://support.microsoft.com/help/5122773
-    latest: "15.0.4490.9 CU32+GDR"
-    latestReleaseDate: 2026-09-08
+    latestGdr: "15.0.2220.5"
+    latestGdrLink: https://support.microsoft.com/help/5136061
+    latest: "15.0.4520.7 CU32+GDR"
+    latestReleaseDate: 2026-12-08
     # CU32 link: https://learn.microsoft.com/troubleshoot/sql/releases/sqlserver-2019/cumulativeupdate32
-    link: https://support.microsoft.com/help/5122772 # GDR for CU32
+    link: https://support.microsoft.com/help/5136060 # GDR for CU32
 
   - releaseCycle: "12.0-sp3"
     codename: Hekaton
@@ -140,13 +142,13 @@ releases:
     releaseDate: 2017-09-29
     eoas: 2022-10-11
     eol: 2027-10-12
-    latestGdr: "14.0.2130.4"
-    latestGdrLink: https://support.microsoft.com/help/5122775
-    latest: "14.0.3550.4 CU31+GDR"
-    latestReleaseDate: 2026-09-08
+    latestGdr: "14.0.2160.6"
+    latestGdrLink: https://support.microsoft.com/help/5136063
+    latest: "14.0.3580.5 CU31+GDR"
+    latestReleaseDate: 2026-12-08
     # CU31 link: https://learn.microsoft.com/troubleshoot/sql/releases/sqlserver-2017/cumulativeupdate31
     # Azure Connect Pack link: https://learn.microsoft.com/troubleshoot/sql/releases/sqlserver-2017/azureconnect
-    link: https://support.microsoft.com/help/5122774 # GDR for CU31
+    link: https://support.microsoft.com/help/5136062 # GDR for CU31
 
   - releaseCycle: "13.0-sp1"
     codename: SQL16

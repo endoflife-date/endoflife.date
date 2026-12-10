@@ -18,40 +18,42 @@ auto:
   methods:
     - git: https://github.com/longhorn/longhorn.git
 
+# Starting from 1.8: eol(x.y) = releaseDate(x.(y+1).1), see https://github.com/longhorn/longhorn/wiki/Release-Schedule-&-Support
+# Active branches are also marked in the Releases table on https://github.com/longhorn/longhorn#releases
 releases:
   - releaseCycle: "1.13"
     releaseDate: 2026-09-29
-    eol: 2027-11-29
+    eol: false
     latest: "1.13.0"
     latestReleaseDate: 2026-09-29
 
   - releaseCycle: "1.12"
     releaseDate: 2026-06-02
-    eol: 2027-08-14
-    latest: "1.12.1"
-    latestReleaseDate: 2026-08-14
+    eol: false
+    latest: "1.12.2"
+    latestReleaseDate: 2026-11-09
 
   - releaseCycle: "1.11"
     releaseDate: 2026-01-29
-    eol: 2027-07-29
+    eol: 2026-08-14
     latest: "1.11.3"
     latestReleaseDate: 2026-07-01
 
   - releaseCycle: "1.10"
     releaseDate: 2025-09-25
-    eol: 2027-03-25
-    latest: "1.10.2"
-    latestReleaseDate: 2026-01-28
+    eol: 2026-03-13
+    latest: "1.10.5"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "1.9"
     releaseDate: 2025-05-27
-    eol: 2026-11-27
+    eol: 2025-11-12
     latest: "1.9.2"
     latestReleaseDate: 2025-09-24
 
   - releaseCycle: "1.8"
     releaseDate: 2025-01-22
-    eol: 2026-07-22
+    eol: 2025-07-23
     latest: "1.8.2"
     latestReleaseDate: 2025-06-09
 
@@ -101,6 +103,7 @@ releases:
 
 > [Longhorn](https://longhorn.io/) is a lightweight, reliable, and powerful distributed block storage system for Kubernetes.
 
-Starting from version 1.8, each minor release receives 6 months of active support followed by 12 months of maintenance support from the initial x.y.0 release.
+Starting from version 1.8, there is a minor release every 4 months (January, May, and September).
+[Community support for x.y ends](https://github.com/longhorn/longhorn/wiki/Release-Schedule-&-Support) when version x.(y+1).1 is released.
 
 Releases prior to 1.8 received 12 months of active support starting from the first stable release (x.y.1).

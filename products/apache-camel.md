@@ -36,13 +36,27 @@ auto:
 #   See https://github.com/endoflife-date/endoflife.date/pull/2328#discussion_r1086927567.
 # Java support is documented in each version release note, see https://camel.apache.org/releases/.
 releases:
+  - releaseCycle: "4.24"
+    releaseDate: 2026-12-02
+    eol: false # releaseDate(4.25)
+    supportedJavaVersions: "21, 25"
+    latest: "4.24.0"
+    latestReleaseDate: 2026-11-28
+
+  - releaseCycle: "4.23"
+    releaseDate: 2026-10-15
+    eol: 2026-12-02
+    supportedJavaVersions: "17, 21, 25"
+    latest: "4.23.0"
+    latestReleaseDate: 2026-10-11
+
   - releaseCycle: "4.22"
     lts: true
     releaseDate: 2026-08-11
     eol: 2027-08-11
     supportedJavaVersions: "17, 21, 25"
-    latest: "4.22.1"
-    latestReleaseDate: 2026-09-13
+    latest: "4.22.3"
+    latestReleaseDate: 2026-11-21
 
   - releaseCycle: "4.21"
     releaseDate: 2026-06-26
@@ -70,8 +84,8 @@ releases:
     releaseDate: 2026-02-17
     eol: 2027-02-17
     supportedJavaVersions: "17, 21"
-    latest: "4.18.5"
-    latestReleaseDate: 2026-10-06
+    latest: "4.18.6"
+    latestReleaseDate: 2026-11-23
 
   - releaseCycle: "4.17"
     releaseDate: 2026-01-12
@@ -387,6 +401,21 @@ releases:
 > middleware with a rule-based routing and mediation engine. It provides a Java object-based
 > implementation of the Enterprise Integration Patterns using an application programming interface
 > (or declarative Java domain-specific language) to configure routing and mediation rules.
+
+{: .note-title }
+> Java 17 compatibility
+>
+> Apache Camel 4.23.x is the last release line supporting Java 17. Starting with Camel 4.24.0, Java 21 is the minimum required version.
+
+{: .note-title }
+> Java 11 compatibility
+>
+> Apache Camel 3.22.x is the last release line supporting Java 11. Starting with Camel 4.0.0, Java 17 is the minimum required version.
+
+{: .note-title }
+> Java 8 compatibility
+> 
+> Apache Camel 3.14.x is the last release line supporting Java 8. Starting with Camel 3.15.0, Java 11 is the minimum required version.
 
 Apache Camel follows [Semantic Versioning](https://semver.org/). There are two LTS releases per year,
 and they are supported for one year with security and important/critical bug fixes.

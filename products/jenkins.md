@@ -34,13 +34,20 @@ releases:
     releaseLabel: "Regular"
     releaseDate: 2016-04-20
     eol: false
-    latest: "2.585"
-    latestReleaseDate: 2026-10-06
+    latest: "2.594"
+    latestReleaseDate: 2026-12-08
+
+  - releaseCycle: "2.580"
+    releaseDate: 2026-09-02
+    lts: 2026-09-30
+    eol: false
+    latest: "2.580.3"
+    latestReleaseDate: 2026-11-25
 
   - releaseCycle: "2.568"
     releaseDate: 2026-06-10
     lts: 2026-07-09
-    eol: false
+    eol: 2026-09-30
     latest: "2.568.3"
     latestReleaseDate: 2026-08-31
 

@@ -25,47 +25,61 @@ auto:
 # eol(x) = releaseDate(x+3)
 # Upcoming release dates are available on https://handbook.gitlab.com/handbook/engineering/releases/monthly-releases/#monthly-release-schedule
 releases:
+  - releaseCycle: "19.6"
+    releaseDate: 2026-11-19
+    eoas: 2026-12-17 # releaseDate(19.7)
+    eol: 2027-02-18 # releaseDate(19.9)
+    latest: "19.6.3"
+    latestReleaseDate: 2026-12-08
+
+  - releaseCycle: "19.5"
+    releaseDate: 2026-10-15
+    eoas: 2026-11-19 # releaseDate(19.6)
+    eol: 2027-01-21 # releaseDate(19.8)
+    latest: "19.5.10"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "19.4"
     releaseDate: 2026-09-17
     eoas: 2026-10-15 # releaseDate(19.5)
     eol: 2026-12-17 # releaseDate(19.7)
-    latest: "19.4.1"
-    latestReleaseDate: 2026-09-22
+    latest: "19.4.12"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "19.3"
     releaseDate: 2026-08-20
     eoas: 2026-09-17 # releaseDate(19.4)
     eol: 2026-11-19 # releaseDate(19.6)
-    latest: "19.3.3"
-    latestReleaseDate: 2026-09-22
+    latest: "19.3.10"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "19.2"
     releaseDate: 2026-07-16
     eoas: 2026-08-20 # releaseDate(19.3)
     eol: 2026-10-15 # releaseDate(19.5)
-    latest: "19.2.7"
-    latestReleaseDate: 2026-09-22
+    latest: "19.2.11"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "19.1"
     releaseDate: 2026-06-18
     eoas: 2026-07-16 # releaseDate(19.2)
     eol: 2026-09-17 # releaseDate(19.4)
-    latest: "19.1.8"
-    latestReleaseDate: 2026-09-10
+    latest: "19.1.11"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "19.0"
     releaseDate: 2026-05-21
     eoas: 2026-06-18 # releaseDate(19.1)
     eol: 2026-08-20 # releaseDate(19.3)
-    latest: "19.0.9"
-    latestReleaseDate: 2026-09-22
+    latest: "19.0.12"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "18.11"
     releaseDate: 2026-04-16
     eoas: 2026-05-21 # releaseDate(19.0)
     eol: 2026-07-16 # releaseDate(19.2)
-    latest: "18.11.12"
-    latestReleaseDate: 2026-09-22
+    latest: "18.11.15"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "18.10"
     releaseDate: 2026-03-19
@@ -536,7 +550,7 @@ A [tool is available](https://gitlab-com.gitlab.io/cs-tools/gitlab-cs-tools/what
 GitLab is distributed as [two distinct flavors](https://about.gitlab.com/install/)
 public Docker images on [DockerHub](https://hub.docker.com/u/gitlab) :
 
-- [Community Edition (`CE`)](https://gitlab.com/rluna-gitlab/gitlab-ce) : [`gitlab/gitlab-ce`](https://hub.docker.com/r/gitlab/gitlab-ce/)
+- [Community Edition (`CE`)](https://gitlab.com/gitlab-org/gitlab-foss) : [`gitlab/gitlab-ce`](https://hub.docker.com/r/gitlab/gitlab-ce/)
 - [Enterprise Edition (`EE`)](https://about.gitlab.com/enterprise/) : [`gitlab/gitlab-ee`](https://hub.docker.com/r/gitlab/gitlab-ee/)
 
 **Only the latest release is actively maintained.**

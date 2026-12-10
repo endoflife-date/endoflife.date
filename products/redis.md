@@ -37,40 +37,47 @@ auto:
         eol: "EOL Date"
 
 releases:
-  - releaseCycle: "8.10"
-    releaseDate: 2026-07-29
+  - releaseCycle: "8.12"
+    releaseDate: 2026-11-22
     eoas: false
     eol: false
-    latest: "8.10.2"
-    latestReleaseDate: 2026-09-17
+    latest: "8.12.2"
+    latestReleaseDate: 2026-12-08
+
+  - releaseCycle: "8.10"
+    releaseDate: 2026-07-29
+    eoas: 2026-11-22
+    eol: false
+    latest: "8.10.5"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.8"
     releaseDate: 2026-05-25
     eoas: 2026-07-29
-    eol: false
-    latest: "8.8.3"
-    latestReleaseDate: 2026-09-17
+    eol: 2027-01-29
+    latest: "8.8.6"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.6"
     releaseDate: 2026-02-11
     eoas: 2026-05-25
-    eol: false
-    latest: "8.6.7"
-    latestReleaseDate: 2026-09-17
+    eol: 2026-11-25
+    latest: "8.6.10"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.4"
     releaseDate: 2025-11-18
     eoas: 2026-02-11
-    eol: false
-    latest: "8.4.7"
-    latestReleaseDate: 2026-09-17
+    eol: 2026-08-10
+    latest: "8.4.10"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.2"
     releaseDate: 2025-08-04
     eoas: 2025-11-18
     eol: 2030-09-01
-    latest: "8.2.10"
-    latestReleaseDate: 2026-09-17
+    latest: "8.2.13"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "8.0"
     releaseDate: 2025-05-02
@@ -83,15 +90,15 @@ releases:
     releaseDate: 2024-07-29
     eoas: 2025-05-02
     eol: 2029-12-01
-    latest: "7.4.11"
-    latestReleaseDate: 2026-08-17
+    latest: "7.4.12"
+    latestReleaseDate: 2026-10-26
 
   - releaseCycle: "7.2"
     releaseDate: 2023-08-15
     eoas: 2024-07-29
     eol: 2029-12-01
-    latest: "7.2.16"
-    latestReleaseDate: 2026-08-17
+    latest: "7.2.17"
+    latestReleaseDate: 2026-10-26
 
   - releaseCycle: "7.0"
     releaseDate: 2022-04-27

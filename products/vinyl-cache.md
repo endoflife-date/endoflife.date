@@ -4,9 +4,7 @@ addedAt: 2022-07-05
 category: server-app
 tags: web-server
 permalink: /vinyl-cache
-alternate_urls:
-  - /varnish
-versionCommand: varnishd -V
+versionCommand: vinyld -V
 releasePolicyLink: https://vinyl-cache.org/releases/index.html
 changelogTemplate: https://vinyl-cache.org/releases/rel__LATEST__.html
 
@@ -34,8 +32,9 @@ auto:
 
 releases:
   - releaseCycle: "9.1"
+    lts: 2026-10-29 # https://vinyl-cache.org/news/2026-10-29_new_lts.html#news-2026-10-new-lts
     releaseDate: 2026-09-16
-    eol: 2027-09-16
+    eol: false
     latest: "9.1.0"
     latestReleaseDate: 2026-09-16
 
@@ -102,7 +101,7 @@ releases:
   - releaseCycle: "6.0"
     lts: true
     releaseDate: 2018-03-15
-    eol: false
+    eol: 2027-04-15
     latest: "6.0.18"
     latestReleaseDate: 2026-05-18
 
@@ -112,6 +111,6 @@ releases:
 
 A new minor version is released every 6 months.
 
-A list of security vulnerabilities is [available here](https://varnish-cache.org/security/index.html).
-You can also subscribe to the [varnish-announce](https://varnish-cache.org/lists/mailman/listinfo/varnish-announce)
+A list of security vulnerabilities is [available here](https://vinyl-cache.org/security/index.html).
+You can also subscribe to the [vinyl-announce](https://vinyl-cache.org/lists/mailman/listinfo/vinyl-announce)
 mailing list.

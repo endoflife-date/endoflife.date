@@ -30,9 +30,9 @@ releases:
   - releaseCycle: "25.12"
     releaseDate: 2026-03-06
     eoas: false
-    eol: false
-    latest: "25.12.5"
-    latestReleaseDate: 2026-06-30
+    eol: 2027-02-28
+    latest: "25.12.6"
+    latestReleaseDate: 2026-10-18
 
   - releaseCycle: "24.10"
     releaseDate: 2025-02-06
@@ -82,6 +82,8 @@ releases:
     releaseDate: 2017-02-22
     latestReleaseDate: 2019-06-21
     latest: "17.01.7"
+
+
 
 
 

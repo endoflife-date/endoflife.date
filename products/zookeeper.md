@@ -28,19 +28,26 @@ auto:
 # support(X) = releaseDate(X+2)
 # eol(X) ~= releaseDate(X+2)+6m, unless declared
 releases:
+  - releaseCycle: "3.10"
+    releaseDate: 2026-11-24
+    eol: false
+    eoas: false
+    latest: "3.10.0"
+    latestReleaseDate: 2026-11-24
+
   - releaseCycle: "3.9"
     releaseDate: 2023-07-19
     eol: false
     eoas: false
-    latest: "3.9.6"
-    latestReleaseDate: 2026-09-14
+    latest: "3.9.7"
+    latestReleaseDate: 2026-10-30
 
   - releaseCycle: "3.8"
     releaseDate: 2022-02-25
-    eol: false
-    eoas: false
-    latest: "3.8.7"
-    latestReleaseDate: 2026-09-14
+    eol: 2027-05-24
+    eoas: 2026-11-24
+    latest: "3.8.8"
+    latestReleaseDate: 2026-10-30
 
   - releaseCycle: "3.7"
     releaseDate: 2021-03-17

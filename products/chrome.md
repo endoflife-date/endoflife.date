@@ -22,9 +22,25 @@ auto:
 
 # eol(x) = releaseDate(x+1)
 releases:
+  - releaseCycle: "159"
+    releaseDate: 2026-12-08
+    eol: 2027-01-05
+
+  - releaseCycle: "158"
+    releaseDate: 2026-11-17
+    eol: 2026-12-08
+
+  - releaseCycle: "157"
+    releaseDate: 2026-11-03
+    eol: 2026-11-17
+
+  - releaseCycle: "156"
+    releaseDate: 2026-10-20
+    eol: 2026-11-03
+
   - releaseCycle: "155"
     releaseDate: 2026-10-06
-    eol: 2026-10-20 # Estimated, revise with releaseDate("156")
+    eol: 2026-10-20
 
   - releaseCycle: "154"
     releaseDate: 2026-09-22

@@ -56,9 +56,9 @@ releases:
     eoas: 2027-03-31
     eol: 2027-12-31
     supportedLaravelVersions: "12-13"
-    supportedPhpVersions: "8.3-8.5"
-    latest: "6.35.1"
-    latestReleaseDate: 2026-10-06
+    supportedPhpVersions: "8.3-8.6"
+    latest: "6.44.2"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "5"
     releaseDate: 2024-05-09
@@ -66,8 +66,8 @@ releases:
     eol: 2026-12-31
     supportedLaravelVersions: "10-12"
     supportedPhpVersions: "8.2-8.4"
-    latest: "5.74.6"
-    latestReleaseDate: 2026-10-08
+    latest: "5.74.7"
+    latestReleaseDate: 2026-10-22
 
   - releaseCycle: "4"
     releaseDate: 2023-05-09

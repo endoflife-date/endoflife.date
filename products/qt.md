@@ -32,16 +32,16 @@ releases:
     lts: true
     releaseDate: 2026-09-30
     eol: 2027-04-01 # estimated
-    eoes: 2031-10-01 # estimated
-    latest: "6.12.0"
-    latestReleaseDate: 2026-09-30
+    eoes: 2031-09-30 # https://doc.qt.io/qt-6/qt-releases.html#supported-versions
+    latest: "6.12.1"
+    latestReleaseDate: 2026-11-23
 
   - releaseCycle: "6.11"
     releaseDate: 2026-03-23
     eol: 2026-09-30
-    eoes: 2027-03-23 # estimated
-    latest: "6.11.2"
-    latestReleaseDate: 2026-08-18
+    eoes: 2027-03-17 # https://doc.qt.io/qt-6/qt-releases.html#supported-versions
+    latest: "6.11.3"
+    latestReleaseDate: 2026-10-26
 
   - releaseCycle: "6.10"
     releaseDate: 2025-10-07
@@ -194,7 +194,9 @@ every new minor release approximately [every 6 months](https://www.qt.io/develop
 For versions prior to Qt 6.8, LTS releases were supported for 3 years under commercial licenses.
 
 Extended support beyond EOL is available as a [commercial offering](https://www.qt.io/qt-support/)
-from The Qt Company.
+from The Qt Company. For Qt 5.15 LTS and Qt 6.5 LTS, the separate
+[Extended Security Maintenance](https://doc.qt.io/qt-6/security.html#extended-security-maintenance)
+subscription provides critical security patches after standard support ends.
 
 {: .warning }
 

@@ -21,35 +21,42 @@ auto:
 
 # Dates available at https://www.neos.io/features/release-process.html.
 releases:
+  - releaseCycle: "9.2"
+    releaseDate: 2026-10-09
+    eoas: 2027-10-01
+    eol: 2028-10-01
+    latest: "9.2.2"
+    latestReleaseDate: 2026-12-01
+
   - releaseCycle: "9.1"
     releaseDate: 2025-12-17
     eoas: 2027-04-01
     eol: 2028-04-01
-    latest: "9.1.10"
-    latestReleaseDate: 2026-10-05
+    latest: "9.1.12"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "8.4"
     releaseDate: 2025-10-10
     lts: true
-    eoas: 2026-09-01
-    eol: 2027-09-01
-    latest: "8.4.8"
-    latestReleaseDate: 2026-10-05
+    eoas: 2027-04-01
+    eol: 2028-04-01
+    latest: "8.4.10"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "9.0"
     releaseDate: 2025-04-03
     eoas: 2027-04-01
     eol: 2028-04-01
-    latest: "9.0.17"
-    latestReleaseDate: 2026-10-05
+    latest: "9.0.20"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "8.3"
     releaseDate: 2023-04-24
     lts: true
     eoas: 2026-09-01
     eol: 2027-09-01
-    latest: "8.3.36"
-    latestReleaseDate: 2026-10-05
+    latest: "8.3.37"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "8.2"
     releaseDate: 2022-12-01

@@ -23,11 +23,17 @@ identifiers:
 
 # eol(x) = releaseDate(x+1)
 releases:
+  - releaseCycle: "1.100"
+    releaseDate: 2026-11-12
+    eol: false
+    latest: "1.100.1"
+    latestReleaseDate: 2026-11-27
+
   - releaseCycle: "1.99"
     releaseDate: 2026-10-01
-    eol: false
-    latest: "1.99.0"
-    latestReleaseDate: 2026-10-01
+    eol: 2026-11-12
+    latest: "1.99.1"
+    latestReleaseDate: 2026-10-15
 
   - releaseCycle: "1.98"
     releaseDate: 2026-08-20

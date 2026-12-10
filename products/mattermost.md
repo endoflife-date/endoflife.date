@@ -30,17 +30,29 @@ identifiers:
 
 # releaseDate and eol see: https://docs.mattermost.com/about/mattermost-server-releases.html
 releases:
+  - releaseCycle: "12.1"
+    releaseDate: 2026-11-16
+    eol: 2027-02-15
+    latest: "12.1.1"
+    latestReleaseDate: 2026-12-01
+
+  - releaseCycle: "12.0"
+    releaseDate: 2026-10-16
+    eol: 2027-01-15
+    latest: "12.0.3"
+    latestReleaseDate: 2026-12-01
+
   - releaseCycle: "11.11"
     releaseDate: 2026-09-16
     eol: 2026-12-15
-    latest: "11.11.1"
-    latestReleaseDate: 2026-09-24
+    latest: "11.11.5"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "11.10"
     releaseDate: 2026-08-14
     eol: 2026-11-15
-    latest: "11.10.2"
-    latestReleaseDate: 2026-09-15
+    latest: "11.10.5"
+    latestReleaseDate: 2026-11-05
 
   - releaseCycle: "11.9"
     releaseDate: 2026-07-16
@@ -57,8 +69,8 @@ releases:
   - releaseCycle: "11.7"
     releaseDate: 2026-05-15
     eol: 2027-05-15
-    latest: "11.7.12"
-    latestReleaseDate: 2026-10-08
+    latest: "11.7.16"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "11.6"
     releaseDate: 2026-04-16
@@ -111,8 +123,8 @@ releases:
   - releaseCycle: "10.11"
     releaseDate: 2025-08-15
     eol: 2026-08-15
-    latest: "10.11.24"
-    latestReleaseDate: 2026-09-16
+    latest: "10.11.26"
+    latestReleaseDate: 2026-11-05
 
   - releaseCycle: "10.10"
     releaseDate: 2025-07-16

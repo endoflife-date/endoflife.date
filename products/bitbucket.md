@@ -25,9 +25,16 @@ auto:
       selector: '$[*]'
       name: '$.version.name'
       date: '$.version.date'
-    - atlassian_eol: https://confluence.atlassian.com/support/atlassian-support-end-of-life-policy-201851003.html
-      selector: AtlassianEndofSupportPolicy-Bitbucket
-      regex: '(?P<release>\d+(\.\d+)+) \(EO[SL] date: (?P<date>.+)\).*$'
+    - xml_releases: https://confluence.atlassian.com/support/atlassian-support-end-of-life-policy-201851003.html
+      features: html5lib
+      selector: "h2#AtlassianEndofSupportPolicy-Bitbucket + ul li"
+      fields:
+        releaseCycle:
+          selector: ":scope"
+          regex: '^(?P<value>\d+(?:\.\d+)+) \(EOS date:.*$'
+        eol:
+          selector: ":scope"
+          regex: '^.*\(EOS date: (?P<value>[^)]+)\).*$'
 
 # Release dates from https://www.atlassian.com/software/bitbucket/download-archives.
 # LTS/EOL dates can be found on https://confluence.atlassian.com/support/atlassian-support-end-of-life-policy-201851003.html
@@ -35,11 +42,11 @@ releases:
   - releaseCycle: "10.5"
     releaseDate: 2026-09-28
     eol: false
-    latest: "10.5.1"
-    latestReleaseDate: 2026-10-05
+    latest: "10.5.2"
+    latestReleaseDate: 2026-11-03
 
   - releaseCycle: "10.4"
-    releaseDate: 2026-05-12
+    releaseDate: 2026-07-21 # 10.4.0 was not published, 10.4.1 was the first public release
     eol: 2028-07-21
     latest: "10.4.3"
     latestReleaseDate: 2026-09-07
@@ -54,8 +61,8 @@ releases:
     releaseDate: 2026-03-03
     lts: true
     eol: 2028-03-03
-    latest: "10.2.8"
-    latestReleaseDate: 2026-10-05
+    latest: "10.2.9"
+    latestReleaseDate: 2026-11-03
 
   - releaseCycle: "10.1"
     releaseDate: 2025-11-20
@@ -85,8 +92,8 @@ releases:
     lts: true
     releaseDate: 2024-12-02
     eol: 2026-12-03
-    latest: "9.4.26"
-    latestReleaseDate: 2026-10-05
+    latest: "9.4.27"
+    latestReleaseDate: 2026-11-02
 
   - releaseCycle: "9.3"
     releaseDate: 2024-10-29

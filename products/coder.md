@@ -27,33 +27,40 @@ auto:
 # eol(x) = releaseDate(x+3)
 # lts just indicates a release will receive paid extended support, it does not extend the eol date
 releases:
+  - releaseCycle: "2.39"
+    releaseDate: 2026-11-03
+    eoas: false # releaseDate(2.41)
+    eol: false # releaseDate(2.42)
+    latest: "2.39.6"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "2.38"
     releaseDate: 2026-10-06
     eoas: false # releaseDate(2.40)
     eol: false # releaseDate(2.41)
-    latest: "2.38.0"
-    latestReleaseDate: 2026-10-06
+    latest: "2.38.12"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2.37"
     releaseDate: 2026-09-01
-    eoas: false # releaseDate(2.39)
+    eoas: 2026-11-03
     eol: false # releaseDate(2.40)
-    latest: "2.37.4"
-    latestReleaseDate: 2026-10-05
+    latest: "2.37.15"
+    latestReleaseDate: 2026-11-25
 
   - releaseCycle: "2.36"
     releaseDate: 2026-08-04
     eoas: 2026-10-06
-    eol: false # releaseDate(2.39)
-    latest: "2.36.7"
-    latestReleaseDate: 2026-10-05
+    eol: 2026-11-03
+    latest: "2.36.12"
+    latestReleaseDate: 2026-10-30
 
   - releaseCycle: "2.35"
     releaseDate: 2026-07-07 # 2.35.1 was the first 2.35 version
     eoas: 2026-09-01
     eol: 2026-10-06
-    latest: "2.35.9"
-    latestReleaseDate: 2026-10-05
+    latest: "2.35.12"
+    latestReleaseDate: 2026-10-27
 
   - releaseCycle: "2.34"
     lts: true
@@ -61,8 +68,8 @@ releases:
     eoas: 2026-08-04
     eol: 2026-09-01
     eoes: 2027-06-02
-    latest: "2.34.12"
-    latestReleaseDate: 2026-10-02
+    latest: "2.34.23"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2.33"
     releaseDate: 2026-05-06
@@ -98,8 +105,8 @@ releases:
     eoas: 2026-02-23
     eol: 2026-04-14
     eoes: 2026-12-02
-    latest: "2.29.21"
-    latestReleaseDate: 2026-10-09
+    latest: "2.29.30"
+    latestReleaseDate: 2026-11-25
 
   - releaseCycle: "2.28"
     releaseDate: 2025-11-04

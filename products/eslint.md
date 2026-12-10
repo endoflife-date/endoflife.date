@@ -43,8 +43,8 @@ releases:
     eol: false
     eoes: false
     eoesProvider: Tidelift
-    latest: "10.12.0"
-    latestReleaseDate: 2026-10-02
+    latest: "10.16.0"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "9"
     releaseDate: 2024-04-05

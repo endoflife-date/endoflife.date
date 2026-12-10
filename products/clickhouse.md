@@ -22,24 +22,36 @@ auto:
 # Non-LTS : eol(x) = releaseDate(x+3)
 # LTS : eol(x) = releaseDate(x) + 1 year
 releases:
+  - releaseCycle: "26.11"
+    releaseDate: 2026-11-24
+    eol: false
+    latest: "26.11.14.9"
+    latestReleaseDate: 2026-12-08
+
+  - releaseCycle: "26.10"
+    releaseDate: 2026-10-24
+    eol: false
+    latest: "26.10.25.11"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "26.9"
     releaseDate: 2026-09-21
     eol: false
-    latest: "26.9.14.10"
-    latestReleaseDate: 2026-10-09
+    latest: "26.9.50.8"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "26.8"
     lts: true
     releaseDate: 2026-08-27
     eol: 2027-08-27
-    latest: "26.8.22.13"
-    latestReleaseDate: 2026-10-09
+    latest: "26.8.59.11"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "26.7"
     releaseDate: 2026-07-22
-    eol: false
-    latest: "26.7.25.6"
-    latestReleaseDate: 2026-10-08
+    eol: 2026-10-24
+    latest: "26.7.37.6"
+    latestReleaseDate: 2026-10-22
 
   - releaseCycle: "26.6"
     releaseDate: 2026-06-25
@@ -63,8 +75,8 @@ releases:
     lts: true
     releaseDate: 2026-03-26
     eol: 2027-03-26
-    latest: "26.3.46.2"
-    latestReleaseDate: 2026-10-09
+    latest: "26.3.77.6"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "26.2"
     releaseDate: 2026-02-27

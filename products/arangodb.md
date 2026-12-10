@@ -4,7 +4,7 @@ addedAt: 2024-01-05
 category: database
 iconSlug: arangodb
 permalink: /arangodb
-releasePolicyLink: https://arangodb.com/master-services-agreement-inc-may-2023-cs/#eolpolicy
+releasePolicyLink: https://arango.ai/arangodb-product-support-end-of-life-announcements/
 changelogTemplate: "https://docs.arango.ai/arangodb/stable/release-notes/version-__RELEASE_CYCLE__/"
 
 identifiers:
@@ -21,14 +21,14 @@ releases:
   - releaseCycle: "3.12"
     releaseDate: 2024-03-21
     eol: false
-    latest: "3.12.12.1"
-    latestReleaseDate: 2026-09-29
+    latest: "3.12.14"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "3.11"
     releaseDate: 2023-05-23
     eol: 2025-05-30 # https://arango.ai/arangodb-product-support-end-of-life-announcements/
-    latest: "3.11.14.6"
-    latestReleaseDate: 2026-09-29
+    latest: "3.11.14.7"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "3.10"
     releaseDate: 2022-09-29

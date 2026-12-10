@@ -28,13 +28,21 @@ auto:
 
 # Cycles documented in https://subversion.apache.org/docs/release-notes
 # EOL documented on https://subversion.apache.org/roadmap.html
-# > To date, every release since 1.0 has been LTS, except 1.11, 1.12, and 1.13 which were regular.
+# > Subversion 1.0 until 1.10 and 1.14 were LTS releases and 1.11, 1.12 and 1.13 were regular.
+# > Starting with 1.15, all release lines are supported for at least 3 years.
+# Supported releases are listed on https://subversion.apache.org/download.cgi
 # All releases are documented on https://subversion.apache.org/docs/release-notes/release-history.html
 releases:
+  - releaseCycle: "1.15"
+    releaseDate: 2026-10-08
+    eol: false
+    latest: "1.15.0"
+    latestReleaseDate: 2026-10-08
+
   - releaseCycle: "1.14"
     lts: true
     releaseDate: 2020-05-27
-    eol: false
+    eol: false # listed under "Older still supported Releases"
     latest: "1.14.5"
     latestReleaseDate: 2024-12-08
 
@@ -138,6 +146,9 @@ releases:
 > [Apache Subversion](https://subversion.apache.org/) is an open-source full-featured
 > centralized version control system.
 
-Regular releases are supported for six months from the date of their initial release.
-LTS releases are supported for four years from the date of their initial release and until three
-months after the release of the next LTS.
+Starting with 1.15, all release lines are supported for at least 3 years. A release line becomes
+EOL once it has been supported for at least 3 years and there is a newer minor release line that
+is at least 6 months old. The latest release line receives full support, while older supported
+release lines only receive security fixes and critical bugfixes.
+
+Previously, regular releases were supported for 6 months and LTS releases for 4 years.

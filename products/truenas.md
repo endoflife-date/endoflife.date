@@ -20,13 +20,21 @@ auto:
       date: "span.gdoc-props__tag:not(.note)"
 
 releases:
+  - releaseCycle: "27"
+    # Since 27 codename is not used anymore
+    releaseDate: 2026-12-08
+    eol: false
+    link: https://www.truenas.com/docs/scale/27/gettingstarted/versionnotes/#27.0.0
+    latest: "27.0.0"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "25.10"
     codename: "Goldeye"
     releaseDate: 2025-10-28
     eol: false
     link: https://www.truenas.com/docs/scale/25.10/gettingstarted/versionnotes/
-    latest: "25.10.7"
-    latestReleaseDate: 2026-09-02
+    latest: "25.10.8"
+    latestReleaseDate: 2026-11-05
 
   - releaseCycle: "25.04"
     codename: "Fangtooth"
@@ -59,6 +67,7 @@ releases:
     link: https://www.truenas.com/docs/scale/23.10/gettingstarted/scalereleasenotes/
     latest: "23.10.2"
     latestReleaseDate: 2024-02-22
+
 ---
 
 > [TrueNAS](https://www.truenas.com/) is a family of enterprise network-attached storage (NAS)

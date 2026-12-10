@@ -4,7 +4,7 @@ addedAt: 2026-09-19
 category: server-app
 iconSlug: ceph
 permalink: /ceph
-releasePolicyLink: https://docs.ceph.com/en/latest/releases/general/
+releasePolicyLink: https://docs.ceph.com/en/latest/releases/
 changelogTemplate: https://github.com/ceph/ceph/releases/tag/v__LATEST__
 releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
 versionCommand: ceph --version
@@ -37,17 +37,24 @@ auto:
         eol: "End of life"
 
 releases:
+  - releaseCycle: "21"
+    codename: "Umbrella"
+    releaseDate: 2026-10-28
+    eol: 2028-06-01
+    latest: "21.2.0"
+    latestReleaseDate: 2026-10-26
+
   - releaseCycle: "20"
     codename: "Tentacle"
     releaseDate: 2025-11-18
     eol: 2027-06-01
-    latest: "20.2.4"
-    latestReleaseDate: 2026-08-18
+    latest: "20.2.5"
+    latestReleaseDate: 2026-10-27
 
   - releaseCycle: "19"
     codename: "Squid"
     releaseDate: 2024-09-26
-    eol: 2026-10-31
+    eol: 2026-12-02
     latest: "19.2.7"
     latestReleaseDate: 2026-10-08
 

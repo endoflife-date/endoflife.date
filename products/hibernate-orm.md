@@ -43,8 +43,8 @@ releases:
     releaseDate: 2026-05-26
     eol: false
     eoes: false
-    latest: "7.4.12"
-    latestReleaseDate: 2026-10-04
+    latest: "7.4.18"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "7.3"
     supportedJavaVersions: "17, 21, 25 or 26"
@@ -61,8 +61,8 @@ releases:
     releaseDate: 2025-10-08
     eol: 2026-06-09
     eoes: false
-    latest: "7.2.25"
-    latestReleaseDate: 2026-09-17
+    latest: "7.2.26"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "7.1"
     supportedJavaVersions: "17, 21 or 25"
@@ -88,8 +88,8 @@ releases:
     releaseDate: 2024-08-08
     eol: 2026-06-09
     eoes: false
-    latest: "6.6.58"
-    latestReleaseDate: 2026-09-20
+    latest: "6.6.59"
+    latestReleaseDate: 2026-10-18
 
   - releaseCycle: "6.5"
     supportedJavaVersions: "11, 17, 21, 22 or 23"

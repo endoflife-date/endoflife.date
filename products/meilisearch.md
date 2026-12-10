@@ -17,9 +17,39 @@ auto:
 
 # eol(x) = releaseDate(x+1)
 releases:
+  - releaseCycle: "1.59"
+    releaseDate: 2026-11-30
+    eol: false
+    latest: "1.59.0"
+    latestReleaseDate: 2026-11-30
+
+  - releaseCycle: "1.58"
+    releaseDate: 2026-11-23
+    eol: 2026-11-30
+    latest: "1.58.0"
+    latestReleaseDate: 2026-11-23
+
+  - releaseCycle: "1.57"
+    releaseDate: 2026-11-16
+    eol: 2026-11-23
+    latest: "1.57.0"
+    latestReleaseDate: 2026-11-16
+
+  - releaseCycle: "1.56"
+    releaseDate: 2026-10-26
+    eol: 2026-11-16
+    latest: "1.56.2"
+    latestReleaseDate: 2026-11-09
+
+  - releaseCycle: "1.55"
+    releaseDate: 2026-10-12
+    eol: 2026-10-26
+    latest: "1.55.1"
+    latestReleaseDate: 2026-11-02
+
   - releaseCycle: "1.54"
     releaseDate: 2026-09-21
-    eol: false
+    eol: 2026-10-12
     latest: "1.54.3"
     latestReleaseDate: 2026-10-01
 

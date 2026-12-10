@@ -5,7 +5,7 @@ category: server-app
 tags: java-runtime
 iconSlug: sourcegraph
 permalink: /sourcegraph
-releasePolicyLink: https://handbook.sourcegraph.com/departments/engineering/dev/process/releases/
+releasePolicyLink: https://sourcegraph.com/docs/self-hosted/updates
 changelogTemplate: https://sourcegraph.com/changelog/releases/__LATEST__
 eolColumn: Support
 
@@ -24,8 +24,8 @@ releases:
   - releaseCycle: "8"
     releaseDate: 2026-09-17
     eol: false
-    latest: "8.0.0"
-    latestReleaseDate: 2026-09-17
+    latest: "8.2.1283"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "7"
     releaseDate: 2026-02-25

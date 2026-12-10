@@ -27,25 +27,31 @@ identifiers:
 # eol dates noted as Q1-4 set to: Q1 -> YYYY-01-01, Q2 -> YYYY-04-01, Q3 -> YYYY-07-01, Q4 -> YYYY-10-01
 # eol(x) = max(fuzzyDate(x), latestReleaseDate(x))
 releases:
+  - releaseCycle: "3.5"
+    releaseDate: 2026-12-02
+    eol: 2028-01-01
+    latest: "3.5.0"
+    latestReleaseDate: 2026-12-02
+
   - releaseCycle: "3.4"
     releaseDate: 2026-06-03
     lts: true
     eol: 2031-04-01
-    latest: "3.4.6"
-    latestReleaseDate: 2026-09-28
+    latest: "3.4.9"
+    latestReleaseDate: 2026-11-26
 
   - releaseCycle: "3.3"
     releaseDate: 2025-11-26
     eol: 2027-01-01
-    latest: "3.3.16"
-    latestReleaseDate: 2026-09-28
+    latest: "3.3.19"
+    latestReleaseDate: 2026-11-26
 
   - releaseCycle: "3.2"
     releaseDate: 2025-05-28
     lts: true
     eol: 2030-04-01
-    latest: "3.2.25"
-    latestReleaseDate: 2026-09-28
+    latest: "3.2.28"
+    latestReleaseDate: 2026-11-26
 
   - releaseCycle: "3.1"
     releaseDate: 2024-11-26
@@ -57,8 +63,8 @@ releases:
     releaseDate: 2024-05-29
     lts: true
     eol: 2029-04-01
-    latest: "3.0.29"
-    latestReleaseDate: 2026-09-28
+    latest: "3.0.32"
+    latestReleaseDate: 2026-11-26
 
   - releaseCycle: "2.9"
     releaseDate: 2023-12-05
@@ -70,8 +76,8 @@ releases:
     releaseDate: 2023-05-31
     lts: true
     eol: 2028-04-01
-    latest: "2.8.30"
-    latestReleaseDate: 2026-09-28
+    latest: "2.8.33"
+    latestReleaseDate: 2026-11-26
 
   - releaseCycle: "2.7"
     releaseDate: 2022-12-01
@@ -83,8 +89,8 @@ releases:
     releaseDate: 2022-05-31
     lts: true
     eol: 2027-04-01
-    latest: "2.6.34"
-    latestReleaseDate: 2026-09-24
+    latest: "2.6.37"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "2.5"
     releaseDate: 2021-11-23
