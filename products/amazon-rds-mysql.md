@@ -11,7 +11,9 @@ eoesColumn: Extended Support
 
 auto:
   methods:
-    - rds: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MySQL.Concepts.VersionMgmt.html
+    - version_table: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MySQL.Concepts.VersionMgmt.html
+      name_column: "MySQL engine version"
+      date_column: "RDS release date"
       regex: '(?P<version>\d+(\.\d+)*)'
       template: "{{version}}"
     - release_table: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MySQL.Concepts.VersionMgmt.html
@@ -24,6 +26,14 @@ auto:
         eoes: "RDS end of Extended Support date"
 
 releases:
+  - releaseCycle: "9.7"
+    releaseDate: 2026-11-18
+    eoas: 2031-07-31
+    eol: 2031-07-31
+    eoes: 2034-07-31
+    latest: "9.7.4"
+    latestReleaseDate: 2026-11-18
+
   - releaseCycle: "8.4.9"
     releaseDate: 2026-04-21
     eoas: 2027-05-08
@@ -38,7 +48,7 @@ releases:
     eol: 2026-07-31
     eoes: 2029-07-31
     latest: "8.0.46"
-    latestReleaseDate: 2026-05-08
+    latestReleaseDate: 2026-07-15
 
   - releaseCycle: "8.4.8"
     releaseDate: 2026-01-20
@@ -125,8 +135,8 @@ releases:
     eoas: 2029-07-31
     eol: 2029-07-31
     eoes: 2032-07-31
-    latest: "8.4.9"
-    latestReleaseDate: 2026-05-08
+    latest: "8.4.13"
+    latestReleaseDate: 2026-11-17
 
   - releaseCycle: "8.4.3"
     releaseDate: 2024-10-15
@@ -150,15 +160,15 @@ releases:
     eol: 2026-07-31
     eoes: 2029-07-31
     latest: "8.0.46"
-    latestReleaseDate: 2026-05-08
+    latestReleaseDate: 2026-07-15
 
   - releaseCycle: "5.7"
     releaseDate: 2016-02-22
     eoas: 2024-02-29
     eol: 2024-02-29
-    eoes: 2027-02-28
+    eoes: 2029-06-30
     latest: "5.7.44"
-    latestReleaseDate: 2025-02-13
+    latestReleaseDate: 2025-03-12
 
   - releaseCycle: "5.6"
     releaseDate: 2013-07-01
@@ -167,6 +177,7 @@ releases:
     eoes: true
     latest: "5.6"
     latestReleaseDate: 2013-07-01
+
 ---
 
 > [Amazon RDS for MySQL](https://aws.amazon.com/rds/mysql) is a PaaS offering from Amazon for

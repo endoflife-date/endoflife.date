@@ -11,8 +11,12 @@ changelogTemplate: "https://github.com/pnpm/pnpm/releases/tag/v__LATEST__"
 eolColumn: Support
 
 identifiers:
-  - purl: pkg:npm/pnpm
   - repology: pnpm
+  - purl: pkg:brew/pnpm
+  - purl: pkg:github/pnpm/pnpm
+  - purl: pkg:npm/pnpm
+  - purl: pkg:oci/pnpm?repository_url=ghcr.io/pnpm
+  - cpe: cpe:/a:pnpm:pnpm
   - cpe: cpe:2.3:a:pnpm:pnpm
 
 auto:
@@ -20,17 +24,23 @@ auto:
     - npm: pnpm
 
 releases:
+  - releaseCycle: "12"
+    releaseDate: 2026-08-26
+    eol: false
+    latest: "12.28.0"
+    latestReleaseDate: 2026-12-07
+
   - releaseCycle: "11"
     releaseDate: 2026-04-28
-    eol: false
-    latest: "11.5.2"
-    latestReleaseDate: 2026-06-05
+    eol: 2027-04-30
+    latest: "11.29.0"
+    latestReleaseDate: 2026-11-22
 
   - releaseCycle: "10"
     releaseDate: 2025-01-07
-    eol: false
-    latest: "10.34.1"
-    latestReleaseDate: 2026-05-27
+    eol: 2027-04-30
+    latest: "10.34.9"
+    latestReleaseDate: 2026-10-25
 
   - releaseCycle: "9"
     releaseDate: 2024-04-16

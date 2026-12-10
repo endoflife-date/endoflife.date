@@ -54,16 +54,16 @@ auto:
 releases:
   - releaseCycle: "9"
     releaseDate: 2025-07-31
-    # Supported versions see https://docs.gradle.org/9.5.0/userguide/compatibility.html
+    # Supported versions see https://docs.gradle.org/9.7.0/userguide/compatibility.html
     runningJavaVersions: "17 - 26"
     testedJavaVersions: "8 - 26"
-    testedKotlinVersions: "2.0.0 - 2.3.20"
+    testedKotlinVersions: "2.0.0 - 2.4.20-Beta1"
     testedGroovyVersions: "1.5.8 - 5.0.2"
-    testedAndroidVersions: "8.4 - 9.2.0-alpha05"
+    testedAndroidVersions: "9.0 - 9.4.0-alpha03"
     eoas: false
     eol: false
-    latest: "9.5.1"
-    latestReleaseDate: 2026-05-09
+    latest: "9.9.3"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "8"
     releaseDate: 2023-02-10
@@ -75,8 +75,8 @@ releases:
     testedAndroidVersions: "7.3 - 8.9"
     eoas: 2025-07-31
     eol: false
-    latest: "8.14.5"
-    latestReleaseDate: 2026-05-07
+    latest: "8.14.8"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "7"
     releaseDate: 2021-04-09
@@ -171,11 +171,24 @@ releases:
 > any platform, Gradle offers a flexible model that can support the entire development lifecycle
 > from compiling and packaging code to publishing websites.
 
-Gradle follows [Semantic Versioning](https://semver.org/). The
-[support and EOL policy](https://docs.gradle.org/current/userguide/feature_lifecycle.html#eol_support) states that each major release causes:
+## Support Lifecycle
 
-- The previous major version becomes maintenance only (end of active support). It will only receive critical bug fixes and security fixes.
-- The major version before the previous one to become end-of-life (EOL), and that release line will not receive any new fixes.
+Gradle follows [Semantic Versioning](https://semver.org/).
+
+### End-of-life Policy
+
+Gradle's [end-of-life policy](https://docs.gradle.org/current/userguide/feature_lifecycle.html#eol_support):
+
+- The previous major version enters maintenance only: it receives critical bug fixes and security fixes, but nothing else.
+- The major version before that is fully end-of-life: that release line receives no further fixes at all.
+
+### Security Subscription
+
+Gradle provides commercial security support through its [Gradle Security Subscription](https://gradle.org/security-subscription),
+offering prioritized fixes under an SLA, advance confidential notification of newly discovered vulnerabilities,
+and extended security maintenance. Extended maintenance covers high-severity and critical (CVSS ≥ 7) fixes for
+the latest minor release of the most recent end-of-life major version, as well as for minor releases of the last
+two major versions that were released within the last 12 months.
 
 ## [Compatibility](https://docs.gradle.org/current/userguide/compatibility.html)
 

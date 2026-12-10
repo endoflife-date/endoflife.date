@@ -8,7 +8,7 @@ iconSlug: openbao
 alternate_urls:
   - /open-bao
   - /bao
-releasePolicyLink: https://openbao.org/docs/policies/support/
+releasePolicyLink: https://openbao.org/community/policies/support/
 changelogTemplate: https://github.com/openbao/openbao/releases/tag/v__LATEST__
 eolColumn: Standard Maintenance
 
@@ -29,14 +29,26 @@ auto:
   methods:
     - git: https://github.com/openbao/openbao.git
 
-# eol(x) = releaseDate(x+1)
+# eol(x) = max( latestReleaseDate(x), releaseDate(x+1) ) 
 
 releases:
+  - releaseCycle: "2.7"
+    releaseDate: 2026-09-23
+    eol: false
+    latest: "2.7.3"
+    latestReleaseDate: 2026-11-19
+
+  - releaseCycle: "2.6"
+    releaseDate: 2026-07-14
+    eol: 2026-10-01
+    latest: "2.6.6"
+    latestReleaseDate: 2026-11-19
+
   - releaseCycle: "2.5"
     releaseDate: 2026-02-05
-    eol: false
-    latest: "2.5.4"
-    latestReleaseDate: 2026-05-20
+    eol: 2026-07-14
+    latest: "2.5.5"
+    latestReleaseDate: 2026-06-17
 
   - releaseCycle: "2.4"
     releaseDate: 2025-08-28

@@ -15,6 +15,11 @@ eoesColumn: Enterprise Support
 auto:
   methods:
     - git: https://github.com/Kong/kong.git
+    - release_table: https://developer.konghq.com/gateway/version-support-policy/#older-versions
+      selector: "#older-versions + .content table"
+      fields:
+        releaseCycle: Version
+        eoes: "End of Full Support"
 
 identifiers:
   - purl: pkg:github/Kong/kong
@@ -25,23 +30,23 @@ identifiers:
 #
 # For now, for non-LTS releases:
 # - eol(x) = MAX(latestReleaseDate, releaseDate(X+1))
-# - eoes(x) = releaseDate(x) + 1 year
+# - eoes(x) = End of Full Support date from https://developer.konghq.com/gateway/version-support-policy/#older-versions.
 #
 # For now, for LTS releases:
 # - eol(x) = true / false (the rule is still unclear)
-# - eoes(x) = releaseDate(x) + 3 years
+# - eoes(x) = End of Full Support date from https://developer.konghq.com/gateway/version-support-policy/#older-versions.
 releases:
   - releaseCycle: "3.9"
     releaseDate: 2024-12-12
     eol: false
     eoes: 2025-12-12
-    latest: "3.9.2"
-    latestReleaseDate: 2026-06-04
+    latest: "3.9.5"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "3.8"
     releaseDate: 2024-09-09
     eol: 2024-12-12
-    eoes: 2025-09-09
+    eoes: 2025-09-11
     latest: "3.8.1"
     latestReleaseDate: 2024-11-18
 
@@ -55,7 +60,7 @@ releases:
   - releaseCycle: "3.6"
     releaseDate: 2024-02-09
     eol: 2024-05-28
-    eoes: 2025-02-15
+    eoes: 2025-02-12
     latest: "3.6.1"
     latestReleaseDate: 2024-03-04
 
@@ -71,21 +76,21 @@ releases:
     lts: true
     releaseDate: 2023-08-09
     eol: false
-    eoes: 2026-08-09
+    eoes: 2026-08-31
     latest: "3.4.2"
     latestReleaseDate: 2023-10-12
 
   - releaseCycle: "3.3"
     releaseDate: 2023-05-18
     eol: 2023-08-09
-    eoes: 2024-05-18
+    eoes: 2024-05-19
     latest: "3.3.1"
     latestReleaseDate: 2023-07-11
 
   - releaseCycle: "3.2"
     releaseDate: 2023-02-20
     eol: 2023-05-18
-    eoes: 2024-02-21
+    eoes: 2024-02-28
     latest: "3.2.2"
     latestReleaseDate: 2023-03-16
 
@@ -99,7 +104,7 @@ releases:
   - releaseCycle: "3.0"
     releaseDate: 2022-09-12
     eol: 2022-12-09
-    eoes: 2023-09-12
+    eoes: 2023-09-09
     latest: "3.0.2"
     latestReleaseDate: 2022-12-09
 
@@ -107,7 +112,7 @@ releases:
     lts: true
     releaseDate: 2022-03-01
     eol: 2024-06-24
-    eoes: 2025-03-01
+    eoes: 2025-03-26
     latest: "2.8.5"
     latestReleaseDate: 2024-06-24
 
@@ -128,7 +133,7 @@ The Community Edition does not have a clearly defined release policy but, lookin
 recent history, minor versions are released every 10 weeks and supported until the next minor
 release. Some minor versions are also designated LTS and supported much longer.
 
-Extended support by Kong Inc. is also available with [Kong Gateway Enterprise Edition](https://docs.konghq.com/gateway/latest/support-policy/).
+Extended support by Kong Inc. is also available with [Kong Gateway Enterprise Edition](https://developer.konghq.com/gateway/version-support-policy/).
 With this edition there is 1 year of support for minor versions and 3 years for LTS versions.
-This edition also follows a [different versioning scheme](https://docs.konghq.com/gateway/latest/support-policy/#semantic-versioning)
+This edition also follows a [different versioning scheme](https://developer.konghq.com/gateway/version-support-policy/#semantic-versioning)
 with a fourth number called _Enterprise Patch Version_ (`{MAJOR}.{MINOR}.{PATCH}.{ENTERPRISE_PATCH}`).

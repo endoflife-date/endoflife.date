@@ -48,15 +48,25 @@ auto:
 # ansible-Core versions can be found on https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-community-changelogs
 # For Python / PowerShell versions, see https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html#support-life
 releases:
+  - releaseCycle: "15"
+    ansibleCoreVersion: "2.22"
+    pythonVersionsControlNode: "3.13 - 3.15"
+    pythonVersionsManagedNode: "3.9 - 3.15"
+    powershellVersionsManagedNode: "5.1 - 7"
+    releaseDate: 2026-11-17
+    eol: false
+    latest: "15.1.0"
+    latestReleaseDate: 2026-12-01
+
   - releaseCycle: "14"
     ansibleCoreVersion: "2.21"
     pythonVersionsControlNode: "3.12 - 3.14"
     pythonVersionsManagedNode: "3.9 - 3.14"
     powershellVersionsManagedNode: "5.1 - 7"
     releaseDate: 2026-06-02
-    eol: false
-    latest: "14.0.0"
-    latestReleaseDate: 2026-06-02
+    eol: 2026-12-01 # https://forum.ansible.com/t/release-announcement-ansible-community-package-14-7-0/46867
+    latest: "14.7.0"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "13"
     ansibleCoreVersion: "2.20"
@@ -64,9 +74,9 @@ releases:
     pythonVersionsManagedNode: "3.9 - 3.14"
     powershellVersionsManagedNode: "5.1"
     releaseDate: 2025-11-19
-    eol: false
-    latest: "13.7.0"
-    latestReleaseDate: 2026-05-19
+    eol: 2026-06-18
+    latest: "13.8.0"
+    latestReleaseDate: 2026-06-18
 
   - releaseCycle: "12"
     ansibleCoreVersion: "2.19"

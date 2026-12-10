@@ -26,72 +26,95 @@ auto:
 
 # All dates can be found on https://access.redhat.com/support/policy/updates/openshift#dates
 releases:
+  - releaseCycle: "5.0"
+    releaseDate: 2026-11-03
+    eoas: 2027-11-30
+    eol: 2028-11-30
+    latest: "5.0.3"
+    latestReleaseDate: 2026-11-30
+
+  - releaseCycle: "4.22"
+    releaseDate: 2026-06-09
+    eoas: 2026-12-31
+    eol: 2027-12-31
+    eoes: 2028-06-30
+    latest: "4.22.22"
+    latestReleaseDate: 2026-11-05
+
+  - releaseCycle: "4.21"
+    releaseDate: 2026-02-03
+    eoas: 2026-09-09
+    eol: 2027-08-03
+    latest: "4.21.44"
+    latestReleaseDate: 2026-11-30
+
   - releaseCycle: "4.20"
     releaseDate: 2025-10-21
-    eoas: false # 4.21 GA + 3 months
+    eoas: 2026-05-03
     eol: 2027-04-21
-    latest: "4.20.4"
-    latestReleaseDate: 2025-11-18
+    eoes: 2027-10-21
+    latest: "4.20.46"
+    latestReleaseDate: 2026-11-09
 
   - releaseCycle: "4.19"
     releaseDate: 2025-06-17
     eoas: 2026-01-21
     eol: 2026-12-17
-    latest: "4.19.18"
-    latestReleaseDate: 2025-11-05
+    latest: "4.19.55"
+    latestReleaseDate: 2026-11-09
 
   - releaseCycle: "4.18"
     releaseDate: 2025-02-25
     eoas: 2025-09-17
     eol: 2026-08-25
     eoes: 2027-02-25
-    latest: "4.18.28"
-    latestReleaseDate: 2025-11-12
+    latest: "4.18.60"
+    latestReleaseDate: 2026-11-09
 
   - releaseCycle: "4.17"
     releaseDate: 2024-10-01
     eoas: 2025-05-25
     eol: 2026-04-01
-    latest: "4.17.43"
-    latestReleaseDate: 2025-11-05
+    latest: "4.17.60"
+    latestReleaseDate: 2026-11-11
 
   - releaseCycle: "4.16"
     releaseDate: 2024-06-27
     eoas: 2025-01-01
     eol: 2025-12-27
     eoes: 2026-06-27
-    latest: "4.16.52"
-    latestReleaseDate: 2025-11-12
+    latest: "4.16.75"
+    latestReleaseDate: 2026-11-09
 
   - releaseCycle: "4.15"
     releaseDate: 2024-02-27
     eoas: 2024-09-27
     eol: 2025-08-27
-    latest: "4.15.59"
-    latestReleaseDate: 2025-11-06
+    latest: "4.15.71"
+    latestReleaseDate: 2026-11-11
 
   - releaseCycle: "4.14"
     releaseDate: 2023-10-31
     eoas: 2024-05-27
     eol: 2025-05-01
     eoes: 2025-10-31
-    latest: "4.14.58"
-    latestReleaseDate: 2025-10-30
+    latest: "4.14.78"
+    latestReleaseDate: 2026-11-09
 
   - releaseCycle: "4.13"
     releaseDate: 2023-05-17
     eoas: 2024-01-31
     eol: 2024-11-17
-    latest: "4.13.61"
-    latestReleaseDate: 2025-09-18
+    latest: "4.13.73"
+    latestReleaseDate: 2026-11-11
 
   - releaseCycle: "4.12"
     releaseDate: 2023-01-17
     eoas: 2023-08-17
     eol: 2024-07-17
     eoes: 2025-01-17
-    latest: "4.12.82"
-    latestReleaseDate: 2025-11-13
+    latest: "4.12.103"
+    latestReleaseDate: 2026-11-09
 
   - releaseCycle: "4.11"
     releaseDate: 2022-08-10
@@ -201,4 +224,4 @@ additionally include a six-month EUS phase. The EUS phase will follow the mainte
 the given release (18 months from GA date). This results in a total support time of 24 months for
 EUS releases.
 
-[DEFINITION]: https://access.redhat.com/articles/2130961
+[DEFINITION]: https://access.redhat.com/articles/explaining_redhat_errata

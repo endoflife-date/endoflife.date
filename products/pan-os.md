@@ -29,26 +29,33 @@ auto:
         eol: "End-of-Life Date"
 
 releases:
+  - releaseCycle: "12.2"
+    releaseDate: 2026-07-30
+    eol: 2029-07-30
+    latest: "12.2.4-h3"
+    latestReleaseDate: 2026-11-20
+    link: https://docs.paloaltonetworks.com/ngfw/release-notes/12-2/pan-os-12-2-4-known-and-addressed-issues/pan-os-12-2-4-h3-addressed-issues
+
   - releaseCycle: "12.1"
     releaseDate: 2025-08-28
     eol: 2028-08-28
-    latest: "12.1.7"
-    latestReleaseDate: 2026-05-28
-    link: https://docs.paloaltonetworks.com/ngfw/release-notes/12-1/pan-os-12-1-7-known-and-addressed-issues/pan-os-12-1-7-addressed-issues
+    latest: "12.1.11"
+    latestReleaseDate: 2026-11-23
+    link: https://docs.paloaltonetworks.com/ngfw/release-notes/12-1/pan-os-12-1-11-known-and-addressed-issues/pan-os-12-1-11-addressed-issues
 
   - releaseCycle: "11.2"
     releaseDate: 2024-05-02
     eol: 2027-05-02
-    latest: "11.2.12"
-    latestReleaseDate: 2026-05-26
-    link: https://docs.paloaltonetworks.com/pan-os/11-2/pan-os-release-notes/pan-os-11-2-12-known-and-addressed-issues/pan-os-11-2-12-addressed-issues
+    latest: "11.2.16-h3"
+    latestReleaseDate: 2026-11-20
+    link: https://docs.paloaltonetworks.com/pan-os/11-2/pan-os-release-notes/pan-os-11-2-16-known-and-addressed-issues/pan-os-11-2-16-h3-addressed-issues
 
   - releaseCycle: "11.1"
     releaseDate: 2023-11-03
     eol: 2027-05-03
-    latest: "11.1.15"
-    latestReleaseDate: 2026-05-27
-    link: https://docs.paloaltonetworks.com/pan-os/11-1/pan-os-release-notes/pan-os-11-1-15-known-and-addressed-issues/pan-os-11-1-15-addressed-issues
+    latest: "11.1.16-h6"
+    latestReleaseDate: 2026-11-20
+    link: https://docs.paloaltonetworks.com/pan-os/11-1/pan-os-release-notes/pan-os-11-1-16-known-and-addressed-issues/pan-os-11-1-16-h6-addressed-issues
 
   - releaseCycle: "11.0"
     releaseDate: 2022-11-17
@@ -60,9 +67,9 @@ releases:
   - releaseCycle: "10.2"
     releaseDate: 2022-02-27
     eol: 2025-08-27
-    latest: "10.2.18-h6"
-    latestReleaseDate: 2026-05-11
-    link: https://docs.paloaltonetworks.com/pan-os/10-2/pan-os-release-notes/pan-os-10-2-18-known-and-addressed-issues/pan-os-10-2-18-h6-addressed-issues
+    latest: "10.2.18-h15"
+    latestReleaseDate: 2026-11-20
+    link: https://docs.paloaltonetworks.com/pan-os/10-2/pan-os-release-notes/pan-os-10-2-18-known-and-addressed-issues/pan-os-10-2-18-h15-addressed-issues
 
   - releaseCycle: "10.1"
     releaseDate: 2021-05-31
@@ -186,6 +193,7 @@ releases:
     releaseDate: 2007-11-15
     eol: 2008-11-20
     latest: ""
+
 ---
 
 > [Palo Alto Networks](https://www.paloaltonetworks.com/) [PAN-OS](https://docs.paloaltonetworks.com/pan-os)

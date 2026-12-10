@@ -58,14 +58,23 @@ auto:
 
 # Supported Java/Jakarta EE versions available on https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions#jdk-version-range.
 releases:
+  - releaseCycle: "7.1"
+    supportedJavaVersions: "17 - 27"
+    supportedJakartaEEVersions: "11 - 12"
+    releaseDate: 2026-11-30
+    eol: 2027-12-31
+    eoes: 2028-12-31
+    latest: "7.1.0"
+    latestReleaseDate: 2026-11-19
+
   - releaseCycle: "7.0"
     supportedJavaVersions: "17 - 25"
     supportedJakartaEEVersions: "11 - 12"
     releaseDate: 2025-11-30
-    eol: 2027-06-30
-    eoes: 2028-06-30
-    latest: "7.0.8"
-    latestReleaseDate: 2026-06-08
+    eol: 2027-07-31
+    eoes: 2028-07-31
+    latest: "7.0.11"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "6.2"
     supportedJavaVersions: "17 - 25"
@@ -81,7 +90,7 @@ releases:
     supportedJakartaEEVersions: "9 - 10"
     releaseDate: 2023-11-30
     eol: 2025-06-30
-    eoes: 2026-06-30
+    eoes: 2032-06-30
     latest: "6.1.21"
     latestReleaseDate: 2025-06-12
 
@@ -90,7 +99,7 @@ releases:
     supportedJakartaEEVersions: "9 - 10"
     releaseDate: 2022-11-30
     eol: 2024-06-30
-    eoes: 2025-08-31
+    eoes: 2032-06-30
     latest: "6.0.23"
     latestReleaseDate: 2024-08-14
 
@@ -109,7 +118,7 @@ releases:
     supportedJakartaEEVersions: "N/A"
     releaseDate: 2019-09-30
     eol: 2021-12-31
-    eoes: 2023-12-31
+    eoes: 2029-06-30
     link: https://github.com/spring-projects/spring-framework/releases/tag/v__LATEST__.RELEASE
     latest: "5.2.25"
     latestReleaseDate: 2023-07-13
@@ -117,7 +126,7 @@ releases:
   - releaseCycle: "5.1"
     supportedJavaVersions: "8 - 11" # https://docs.spring.io/spring-framework/docs/5.1.20.RELEASE/spring-framework-reference/overview.html#overview
     supportedJakartaEEVersions: "N/A"
-    releaseDate: 2018-09-21
+    releaseDate: 2018-09-30
     eol: 2020-12-31
     eoes: 2022-12-31
     link: https://github.com/spring-projects/spring-framework/releases/tag/v__LATEST__.RELEASE
@@ -162,7 +171,9 @@ for upcoming releases and [Spring Framework Support page](https://spring.io/proj
 for more details about the support roadmap.
 
 Extended support is available
-[from VMWare](https://tanzu.vmware.com/content/blog/vmware-spring-runtime-extended-support).
+[from VMWare](https://blogs.vmware.com/tanzu/vmware-spring-runtime-extended-support/) and
+[HeroDevs Never-Ending Support](https://www.herodevs.com/support/spring-nes).
+The commercial support documented above is the one from VMWare.
 
 ## [JDK/Jakarta EE Compatibility](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions#jdk-version-range)
 

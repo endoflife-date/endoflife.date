@@ -27,28 +27,34 @@ auto:
       fields:
         releaseCycle: "Release"
         releaseDate: "Release Date"
-        eol: "EOL Release Support"
+        eol: "End of Release Support"
 
 # eol(x) = releaseDate(x+2)
 # Note: for release < 4.0, used releaseDate(x+1) as it looked more accurate
 releases:
+  - releaseCycle: "7.2"
+    releaseDate: 2026-10-13
+    eol: 2027-10-13
+    latest: "7.2.3"
+    latestReleaseDate: 2026-12-02
+
   - releaseCycle: "7.1"
     releaseDate: 2026-05-04
-    eol: false # releaseDate(7.3)
-    latest: "7.1.3"
-    latestReleaseDate: 2026-06-03
+    eol: 2027-05-04 # releaseDate(7.3)
+    latest: "7.1.13"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "7.0"
     releaseDate: 2025-11-03
     eol: 2026-11-03
-    latest: "7.0.8"
-    latestReleaseDate: 2026-06-03
+    latest: "7.0.16"
+    latestReleaseDate: 2026-11-04
 
   - releaseCycle: "6.3"
     releaseDate: 2025-06-30
     eol: 2026-06-30
-    latest: "6.3.13"
-    latestReleaseDate: 2026-06-03
+    latest: "6.3.15"
+    latestReleaseDate: 2026-08-05
 
   - releaseCycle: "6.2"
     releaseDate: 2025-04-28
@@ -64,7 +70,7 @@ releases:
 
   - releaseCycle: "6.0"
     releaseDate: 2024-05-07
-    eol: 2025-05-08
+    eol: 2025-05-07
     latest: "6.0.14"
     latestReleaseDate: 2025-04-03
 
@@ -212,7 +218,7 @@ releases:
 > [Graylog](https://graylog.org/) is a centralized logging solution based that enables aggregating and searching through
 > logs. It provides a query language, a processing pipeline for data transformation, alerting
 > abilities, and much more. It is extensible through a REST API or add-ons that can be downloaded
-> from [the Graylog marketplace](https://marketplace.graylog.org/).
+> from [the Graylog marketplace](https://community.graylog.org/c/marketplace/31).
 
 {: .warning }
 

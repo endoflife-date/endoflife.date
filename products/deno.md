@@ -10,23 +10,33 @@ releasePolicyLink: https://docs.deno.com/runtime/fundamentals/stability_and_rele
 changelogTemplate: https://github.com/denoland/deno/releases/tag/v__LATEST__
 
 identifiers:
+  - repology: deno
+  - purl: pkg:brew/deno
+  - purl: pkg:cargo/deno
   - purl: pkg:docker/denoland/deno
   - purl: pkg:github/denoland/deno
-  - repology: deno
+  - purl: pkg:npm/deno
+  - purl: pkg:oci/deno?repository_url=ghcr.io/denoland
+  - cpe: cpe:/a:deno:deno
   - cpe: cpe:2.3:a:deno:deno
 
 auto:
   methods:
     - git: https://github.com/denoland/deno.git
 
-# non-LTS : eol(x) = releaseDate(x+1)
-# LTS data is listed on https://docs.deno.com/runtime/fundamentals/stability_and_releases/.
+# eol(x) = releaseDate(x+1)
 releases:
+  - releaseCycle: "2.9"
+    releaseDate: 2026-06-25
+    eol: false
+    latest: "2.9.9"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "2.8"
     releaseDate: 2026-05-22
-    eol: false
-    latest: "2.8.2"
-    latestReleaseDate: 2026-06-03
+    eol: 2026-06-25
+    latest: "2.8.3"
+    latestReleaseDate: 2026-06-11
 
   - releaseCycle: "2.7"
     releaseDate: 2026-02-25
@@ -91,11 +101,15 @@ releases:
 > secure defaults and a great developer experience. It's built on V8, Rust, and Tokio.
 
 > {: .warning }
-> [LTS support will be discontinued](https://docs.deno.com/runtime/fundamentals/stability_and_releases/#long-term-support-(lts)) after April 30, 2026 (EOL for v2.5);
+> The Deno team [announced a transition to runtime maintenance](https://deno.com/blog/cloudflare),
+> with monthly bug-fix and security releases for one year after the announcement,
+> followed by the planned end of runtime development by the Deno team. The runtime remains open source.
+
+> {: .warning }
+> [LTS support discontinued](https://docs.deno.com/runtime/fundamentals/stability_and_releases/#long-term-support-(lts)) after April 30, 2026 (EOL for v2.5);
 > there will be no LTS releases or maintenance beyond that date.
 
 Deno follows [SemVer](https://semver.org/).
-New minor releases are made every 12 weeks and are supported with bug and security fixes until the next minor release.
 
 Deno [has release channels](https://docs.deno.com/runtime/fundamentals/stability_and_releases/#release-channels), such as `stable`, which can be used as version aliases.
 

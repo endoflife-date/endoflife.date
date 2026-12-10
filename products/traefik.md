@@ -30,10 +30,8 @@ auto:
         eoas:
           column: "Active Support"
           regex: "^End(ed|s) (?P<value>.+)$"
-        eol:
-          column: "Active Support"
-          regex: "^End(ed|s) (?P<value>.+)$"
-    # Override the EOL date if provided
+    # eol only comes from the Security Support column: a "Yes" there means the minor is still
+    # receiving security fixes after active support ended. Releases with "No" need eol set manually.
     - release_table: https://doc.traefik.io/traefik/deprecation/releases/#2
       selector: table
       fields:
@@ -44,19 +42,27 @@ auto:
           regex: "^End(ed|s) (?P<value>.+)$"
 
 releases:
-  - releaseCycle: "3.7"
-    releaseDate: 2026-04-22
+  - releaseCycle: "3.8"
+    releaseDate: 2026-11-23
     eoas: false
     eol: false
-    latest: "3.7.4"
-    latestReleaseDate: 2026-06-05
+    latest: "3.8.1"
+    latestReleaseDate: 2026-12-04
+    link: https://traefik.io/blog/announcing-traefik-proxy-v3-8
+
+  - releaseCycle: "3.7"
+    releaseDate: 2026-05-05
+    eoas: 2026-11-23
+    eol: false # https://doc.traefik.io/traefik/deprecation/releases/
+    latest: "3.7.21"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "3.6"
     releaseDate: 2025-11-07
-    eoas: 2026-05-11
-    eol: false
-    latest: "3.6.20"
-    latestReleaseDate: 2026-06-05
+    eoas: 2026-05-07
+    eol: 2026-08-16
+    latest: "3.6.25"
+    latestReleaseDate: 2026-07-31
 
   - releaseCycle: "3.5"
     releaseDate: 2025-07-23
@@ -103,9 +109,9 @@ releases:
   - releaseCycle: "2.11"
     releaseDate: 2024-02-12
     eoas: 2025-04-29
-    eol: 2026-02-01
-    latest: "2.11.49"
-    latestReleaseDate: 2026-06-05
+    eol: 2026-09-07
+    latest: "2.11.65"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "2.10"
     releaseDate: 2023-04-24
@@ -196,8 +202,7 @@ releases:
 > [Traefik](https://traefik.io/traefik/) is a leading modern reverse proxy and load balancer that makes deploying
 > microservices easy.
 
-Traefik follows [semantic versioning](https://semver.org) and only the last minor release is actively supported with bug
-and security fixes.
+Traefik follows [semantic versioning](https://semver.org).
+Since v3.6, every minor release is supported for 6 months from its release date.
 
-Once a new minor release is available, the previous minor release becomes end-of-life (EOL). An exception is made for
-the last minor release after a major release, which is supported for 1 year with security fixes.
+The last minor release after a new major release is supported for 2 years following the major release (starting with v3).

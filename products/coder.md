@@ -7,13 +7,17 @@ permalink: /coder
 versionCommand: coder version
 releasePolicyLink: https://coder.com/docs/install/releases
 changelogTemplate: https://github.com/coder/coder/releases/tag/v__LATEST__
+LTSLabel: "<abbr title='Extended Support Release'>ESR</abbr>"
 eoasColumn: true
+eoesColumn: Extended Support
 
 identifiers:
   - repology: coder
   - purl: pkg:github/coder/coder
   - purl: pkg:generic/coder
-  - cpe: cpe:2.3:a:coder:code-server
+  - purl: pkg:oci/coder?repository_url=ghcr.io/coder
+  - purl: pkg:winget/Coder.Coder
+  - cpe: cpe:2.3:a:coder:coder
 
 auto:
   methods:
@@ -21,27 +25,65 @@ auto:
 
 # eoas(x) = releaseDate(x+2)
 # eol(x) = releaseDate(x+3)
+# lts just indicates a release will receive paid extended support, it does not extend the eol date
 releases:
+  - releaseCycle: "2.39"
+    releaseDate: 2026-11-03
+    eoas: false # releaseDate(2.41)
+    eol: false # releaseDate(2.42)
+    latest: "2.39.6"
+    latestReleaseDate: 2026-12-08
+
+  - releaseCycle: "2.38"
+    releaseDate: 2026-10-06
+    eoas: false # releaseDate(2.40)
+    eol: false # releaseDate(2.41)
+    latest: "2.38.12"
+    latestReleaseDate: 2026-12-08
+
+  - releaseCycle: "2.37"
+    releaseDate: 2026-09-01
+    eoas: 2026-11-03
+    eol: false # releaseDate(2.40)
+    latest: "2.37.15"
+    latestReleaseDate: 2026-11-25
+
+  - releaseCycle: "2.36"
+    releaseDate: 2026-08-04
+    eoas: 2026-10-06
+    eol: 2026-11-03
+    latest: "2.36.12"
+    latestReleaseDate: 2026-10-30
+
+  - releaseCycle: "2.35"
+    releaseDate: 2026-07-07 # 2.35.1 was the first 2.35 version
+    eoas: 2026-09-01
+    eol: 2026-10-06
+    latest: "2.35.12"
+    latestReleaseDate: 2026-10-27
+
   - releaseCycle: "2.34"
+    lts: true
     releaseDate: 2026-06-02
-    eoas: false # releaseDate(2.36)
-    eol: false # releaseDate(2.37)
-    latest: "2.34.1"
-    latestReleaseDate: 2026-06-08
+    eoas: 2026-08-04
+    eol: 2026-09-01
+    eoes: 2027-06-02
+    latest: "2.34.23"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2.33"
     releaseDate: 2026-05-06
-    eoas: false # releaseDate(2.35)
-    eol: false # releaseDate(2.36)
-    latest: "2.33.7"
-    latestReleaseDate: 2026-06-08
+    eoas: 2026-07-07
+    eol: 2026-08-04
+    latest: "2.33.11"
+    latestReleaseDate: 2026-06-30
 
   - releaseCycle: "2.32"
     releaseDate: 2026-04-14
     eoas: 2026-06-02
-    eol: false # releaseDate(2.35)
-    latest: "2.32.6"
-    latestReleaseDate: 2026-06-08
+    eol: 2026-07-07
+    latest: "2.32.10"
+    latestReleaseDate: 2026-06-30
 
   - releaseCycle: "2.31"
     releaseDate: 2026-03-03
@@ -58,11 +100,13 @@ releases:
     latestReleaseDate: 2026-05-18
 
   - releaseCycle: "2.29"
+    lts: true
     releaseDate: 2025-12-02
     eoas: 2026-02-23
     eol: 2026-04-14
-    latest: "2.29.16"
-    latestReleaseDate: 2026-05-30
+    eoes: 2026-12-02
+    latest: "2.29.30"
+    latestReleaseDate: 2026-11-25
 
   - releaseCycle: "2.28"
     releaseDate: 2025-11-04
@@ -93,9 +137,11 @@ releases:
     latestReleaseDate: 2025-10-01
 
   - releaseCycle: "2.24"
+    lts: true
     releaseDate: 2025-07-01
     eoas: 2025-09-03
     eol: 2025-10-07
+    eoes: 2026-07-01
     latest: "2.24.6"
     latestReleaseDate: 2026-05-18
 
@@ -226,3 +272,9 @@ releases:
 There is a new minor release of Coder on the first Tuesday of each month. Minor releases are
 supported for three months with bug and security fixes the first month, major bug and security
 fixes the second month, and only security fixes the third month.
+
+Coder also publishes Extended Support Releases (ESR) twice a year for customers who need a slower
+upgrade cadence. ESR releases receive critical bugfixes and security patches for 12 months from
+their release date as paid extended support. See the [Coder ESR announcement](https://coder.com/blog/esr)
+and [release channel documentation](https://coder.com/docs/install/releases#extended-support-release)
+for details.

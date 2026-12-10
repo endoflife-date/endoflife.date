@@ -26,12 +26,27 @@ auto:
 
 # non-LTS: eol(x)/eoas(x) = releaseDate(x+1)
 releases:
-  - releaseCycle: "6.6"
-    releaseDate: 2026-02-17
+  - releaseCycle: "6.8"
+    releaseDate: 2026-10-14
     eoas: false
     eol: false
-    latest: "6.6.5"
-    latestReleaseDate: 2026-05-12
+    latest: "6.8.4"
+    latestReleaseDate: 2026-12-01
+
+  - releaseCycle: "6.7"
+    releaseDate: 2026-06-16
+    eoas: 2026-10-14
+    eol: 2026-10-14
+    latest: "6.7.6"
+    latestReleaseDate: 2026-11-03
+
+  - releaseCycle: "6.6"
+    lts: true
+    releaseDate: 2026-02-17
+    eoas: 2026-06-16
+    eol: 2029-08-31
+    latest: "6.6.7"
+    latestReleaseDate: 2026-10-16
 
   - releaseCycle: "6.5"
     releaseDate: 2025-10-21
@@ -76,11 +91,10 @@ releases:
     latestReleaseDate: 2024-05-21
 
   - releaseCycle: "5.27"
-    staleReleaseThresholdDays: 730
     lts: true
     releaseDate: 2023-02-14
     eoas: 2025-01-06
-    eol: false # Not yet announced at https://community.kde.org/Schedules/Plasma_5
+    eol: 2025-01-06
     latest: "5.27.12"
     latestReleaseDate: 2025-01-06
     link: https://kde.org/announcements/plasma/5/__LATEST__/

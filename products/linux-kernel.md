@@ -29,11 +29,29 @@ identifiers:
 # LTS 2-year projected EOL see https://www.kernel.org/category/releases.html
 # non-LTS: releaseDate(x)+4 months
 releases:
+  - releaseCycle: "7.3"
+    releaseDate: 2026-10-18
+    eol: false
+    latest: "7.3.8"
+    latestReleaseDate: 2026-12-06
+
+  - releaseCycle: "7.2"
+    releaseDate: 2026-08-16
+    eol: 2026-11-01 # announced https://lore.kernel.org/all/2026110111-hypnotic-release-9a2c@gregkh/
+    latest: "7.2.15"
+    latestReleaseDate: 2026-11-01
+
+  - releaseCycle: "7.1"
+    releaseDate: 2026-06-14
+    eol: 2026-09-02 # announced https://lore.kernel.org/all/2026090223-evil-aneurism-8ffc@gregkh/
+    latest: "7.1.13"
+    latestReleaseDate: 2026-09-02
+
   - releaseCycle: "7.0"
     releaseDate: 2026-04-12
-    eol: false
-    latest: "7.0.11"
-    latestReleaseDate: 2026-06-01
+    eol: 2026-06-27 # announced https://lore.kernel.org/all/2026062744-eject-breeder-4849@gregkh/
+    latest: "7.0.14"
+    latestReleaseDate: 2026-06-27
 
   - releaseCycle: "6.19"
     releaseDate: 2026-02-08
@@ -45,8 +63,8 @@ releases:
     lts: true
     releaseDate: 2025-11-30
     eol: 2028-12-31 # announced https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.18.34"
-    latestReleaseDate: 2026-06-01
+    latest: "6.18.67"
+    latestReleaseDate: 2026-12-06
 
   - releaseCycle: "6.17"
     releaseDate: 2025-09-28
@@ -82,8 +100,8 @@ releases:
     lts: true
     releaseDate: 2024-11-17
     eol: 2028-12-31 # Projected EOL from https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.12.92"
-    latestReleaseDate: 2026-06-01
+    latest: "6.12.121"
+    latestReleaseDate: 2026-12-06
 
   - releaseCycle: "6.11"
     releaseDate: 2024-09-15
@@ -119,8 +137,8 @@ releases:
     lts: true
     releaseDate: 2023-10-30
     eol: 2027-12-31 # Projected EOL from https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.6.142"
-    latestReleaseDate: 2026-06-01
+    latest: "6.6.164"
+    latestReleaseDate: 2026-12-06
 
   - releaseCycle: "6.5"
     releaseDate: 2023-08-27
@@ -150,8 +168,8 @@ releases:
     lts: true
     releaseDate: 2022-12-11
     eol: 2027-12-31 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=e6083565a79c3d711c1a76d9312b8c00e06b826b
-    latest: "6.1.175"
-    latestReleaseDate: 2026-06-01
+    latest: "6.1.194"
+    latestReleaseDate: 2026-12-06
 
   - releaseCycle: "6.0"
     releaseDate: 2022-10-02
@@ -186,9 +204,9 @@ releases:
   - releaseCycle: "5.15"
     lts: true
     releaseDate: 2021-10-31
-    eol: 2026-12-31 # Projected EOL from https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/content/releases.rst?id=eb581a36a89357c5d96257d59f42251b9628c3ab
-    latest: "5.15.209"
-    latestReleaseDate: 2026-06-01
+    eol: 2026-12-01 # announced https://lore.kernel.org/lkml/2026120106-voter-shed-269f@gregkh/
+    latest: "5.15.227"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "5.14"
     releaseDate: 2021-08-29
@@ -217,9 +235,9 @@ releases:
   - releaseCycle: "5.10"
     lts: true
     releaseDate: 2020-12-13
-    eol: 2026-12-31 # Projected EOL from https://www.kernel.org/category/releases.html
-    latest: "5.10.258"
-    latestReleaseDate: 2026-06-01
+    eol: 2026-12-01 # announced https://lore.kernel.org/lkml/2026120143-straw-chef-ed1e@gregkh/
+    latest: "5.10.276"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "5.4"
     lts: true

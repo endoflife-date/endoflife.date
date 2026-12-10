@@ -6,7 +6,7 @@ tags: meta javascript-runtime
 iconSlug: react
 permalink: /react-native
 releasePolicyLink: https://github.com/reactwg/react-native-releases/blob/main/docs/support.md
-changelogTemplate: https://github.com/facebook/react-native/releases/tag/v__LATEST__
+changelogTemplate: https://github.com/react/react-native/releases/tag/v__LATEST__
 eoasColumn: true
 
 identifiers:
@@ -24,26 +24,47 @@ auto:
 # eol = releaseDate(x+3)
 # eoas and eol on https://github.com/reactwg/react-native-releases/blob/main/docs/support.md
 releases:
-  - releaseCycle: "0.85"
-    releaseDate: 2026-04-07
+  - releaseCycle: "0.88"
+    releaseDate: 2026-10-12
     eoas: false
     eol: false
+    latest: "0.88.2"
+    latestReleaseDate: 2026-12-07
+
+  - releaseCycle: "0.87"
+    releaseDate: 2026-08-11
+    eoas: false
+    eol: false
+    latest: "0.87.1"
+    latestReleaseDate: 2026-08-26
+
+  - releaseCycle: "0.86"
+    releaseDate: 2026-06-09
+    eoas: 2026-10-12
+    eol: false
+    latest: "0.86.3"
+    latestReleaseDate: 2026-08-24
+
+  - releaseCycle: "0.85"
+    releaseDate: 2026-04-07
+    eoas: 2026-08-11
+    eol: 2026-10-12
     latest: "0.85.3"
     latestReleaseDate: 2026-05-05
 
   - releaseCycle: "0.84"
     releaseDate: 2026-02-11
-    eoas: false
-    eol: false
+    eoas: 2026-06-09
+    eol: 2026-08-11
     latest: "0.84.1"
     latestReleaseDate: 2026-02-27
 
   - releaseCycle: "0.83"
     releaseDate: 2025-12-10
     eoas: 2026-04-07
-    eol: false
-    latest: "0.83.9"
-    latestReleaseDate: 2026-04-27
+    eol: 2026-06-09
+    latest: "0.83.10"
+    latestReleaseDate: 2026-06-25
 
   - releaseCycle: "0.82"
     releaseDate: 2025-10-08

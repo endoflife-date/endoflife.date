@@ -12,15 +12,15 @@ identifiers:
 auto:
   methods:
     - git: https://github.com/bigbluebutton/greenlight.git
-      regex: '^release-(?P<major>\d+)\.(?P<minor>\d+)(\.(?P<patch>\d+))?$'
+      regex: '^release-(?P<major>\d+)\.(?P<minor>\d+)(\.(?P<patch>\d+)(\.(?P<tiny>\d+))?)?$'
 
 # EOL dates can be found in SECURITY.md history (https://github.com/bigbluebutton/greenlight/commits/master/SECURITY.md)
 releases:
   - releaseCycle: "3"
     releaseDate: 2023-02-16
     eol: false
-    latest: "3.8.2"
-    latestReleaseDate: 2026-04-07
+    latest: "3.9.2.1"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "2"
     releaseDate: 2018-09-14
