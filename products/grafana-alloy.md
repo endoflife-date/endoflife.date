@@ -20,17 +20,29 @@ identifiers:
   - purl: pkg:docker/grafana/alloy
   - cpe: cpe:2.3:a:grafana:alloy
 
-# eol(x) = releaseDate(x+2)
+# eol(x) = releaseDate(x+1)
 releases:
+  - releaseCycle: "1.22"
+    releaseDate: 2026-11-13
+    eol: false
+    latest: "1.22.1"
+    latestReleaseDate: 2026-12-10
+
+  - releaseCycle: "1.21"
+    releaseDate: 2026-10-19
+    eol: 2026-11-13
+    latest: "1.21.3"
+    latestReleaseDate: 2026-10-28
+
   - releaseCycle: "1.20"
     releaseDate: 2026-09-25
-    eol: false
+    eol: 2026-10-19
     latest: "1.20.1"
     latestReleaseDate: 2026-09-28
 
   - releaseCycle: "1.19"
     releaseDate: 2026-08-24
-    eol: false
+    eol: 2026-09-25
     latest: "1.19.2"
     latestReleaseDate: 2026-08-26
 
@@ -48,25 +60,25 @@ releases:
 
   - releaseCycle: "1.16"
     releaseDate: 2026-04-23
-    eol: false
+    eol: 2026-06-12
     latest: "1.16.3"
     latestReleaseDate: 2026-06-08
 
   - releaseCycle: "1.15"
     releaseDate: 2026-03-30
-    eol: false
+    eol: 2026-04-23
     latest: "1.15.1"
     latestReleaseDate: 2026-04-13
 
   - releaseCycle: "1.14"
     releaseDate: 2026-03-09
-    eol: 2026-04-23
+    eol: 2026-03-30
     latest: "1.14.2"
     latestReleaseDate: 2026-03-24
 
   - releaseCycle: "1.13"
     releaseDate: 2026-02-05
-    eol: 2026-03-30
+    eol: 2026-03-09
     latest: "1.13.2"
     latestReleaseDate: 2026-02-23
 
@@ -107,8 +119,9 @@ releases:
 > Grafana Agent and supports collecting, transforming, and forwarding telemetry data including
 > metrics, logs, traces, and profiles.
 
-Alloy follows the same support policy as other Grafana OSS projects: the two most recent minor
-versions receive bug fixes and security patches.
+Grafana Labs does not document a support policy for Alloy. In practice, only the latest minor
+release receives bug fixes and security patches: once a new minor release is published, the
+previous one usually stops receiving updates.
 
 A new minor release is published approximately every three weeks. Patch releases are published
 every one to two weeks. The cadence is best-effort and may shift as needed.

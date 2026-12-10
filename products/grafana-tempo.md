@@ -18,25 +18,25 @@ identifiers:
   - purl: pkg:github/grafana/tempo
   - purl: pkg:docker/grafana/tempo
 
-# eol(x) = releaseDate(x+2)
+# eol(x) = releaseDate(x+1), unless documented otherwise or still receiving security backports
 releases:
   - releaseCycle: "3.1"
     releaseDate: 2026-09-29
     eol: false
-    latest: "3.1.0"
-    latestReleaseDate: 2026-09-29
+    latest: "3.1.1"
+    latestReleaseDate: 2026-10-21
 
   - releaseCycle: "3.0"
     releaseDate: 2026-05-28
     eol: false
-    latest: "3.0.3"
-    latestReleaseDate: 2026-08-13
+    latest: "3.0.6"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "2.10"
     releaseDate: 2026-01-26
     eol: false
-    latest: "2.10.8"
-    latestReleaseDate: 2026-08-13
+    latest: "2.10.11"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "2.9"
     releaseDate: 2025-10-13
@@ -73,5 +73,7 @@ releases:
 > tracing backend. It is designed to be cost-efficient, requiring only object storage to operate,
 > and integrates natively with Grafana, Prometheus, and Loki.
 
-Tempo follows the same support policy as other Grafana OSS projects: the two most recent minor
-versions receive bug fixes and security patches.
+Grafana Labs does not document a general support policy for Tempo. In practice, mainly the latest
+minor release receives bug fixes. Security fixes are occasionally backported to older release
+branches, and end-of-life dates are sometimes announced in the release notes (for example,
+[Tempo 2.9 is supported until December 31, 2026](https://grafana.com/docs/tempo/latest/release-notes/version-2/v2-9/)).
