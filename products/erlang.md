@@ -27,8 +27,8 @@ releases:
     releaseDate: 2026-05-11
     eoas: false
     eol: 2029-05-11 # projected
-    latest: "29.1.3"
-    latestReleaseDate: 2026-11-23
+    latest: "29.2"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "28"
     releaseDate: 2025-05-20
@@ -41,8 +41,8 @@ releases:
     releaseDate: 2024-05-17
     eoas: 2025-05-20
     eol: 2027-05-20 # projected
-    latest: "27.3.4.20"
-    latestReleaseDate: 2026-11-23
+    latest: "27.3.4.21"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "26"
     releaseDate: 2023-05-15
