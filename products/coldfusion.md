@@ -41,15 +41,15 @@ releases:
     releaseDate: 2025-02-25
     eol: 2030-04-08
     eoes: 2031-04-08
-    latest: "2025.0.14.332029"
-    latestReleaseDate: 2026-10-13
+    latest: "2025.0.15.332116"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2023"
     releaseDate: 2022-05-16
     eol: 2028-05-16
     eoes: 2029-05-16
-    latest: "2023.0.26.331018"
-    latestReleaseDate: 2026-10-13
+    latest: "2023.0.27.331060"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2021"
     releaseDate: 2020-11-11
