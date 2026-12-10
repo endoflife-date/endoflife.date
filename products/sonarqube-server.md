@@ -30,6 +30,15 @@ auto:
 # - eoas(x) = releaseDate(x) + 1y
 # - eol(x) = releaseDate(x) + 18m
 releases:
+  - releaseCycle: "2026.6"
+    lts: false
+    releaseDate: 2026-12-10
+    eoas: 2027-03-31
+    eol: 2027-03-31
+    latest: "2026.6.0"
+    latestReleaseDate: 2026-12-10
+    link: https://community.sonarsource.com/t/sonarqube-server-2026-6/193212
+
   - releaseCycle: "2026.5"
     lts: true
     releaseDate: 2026-09-29 # https://community.sonarsource.com/t/sonarqube-server-2026-5-lta/189075
