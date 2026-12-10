@@ -4,7 +4,6 @@ addedAt: 2026-06-08
 category: server-app
 permalink: /garage
 changelogTemplate: https://git.deuxfleurs.fr/Deuxfleurs/garage/releases/tag/__LATEST__
-releasePolicyLink: https://garagehq.deuxfleurs.fr/
 
 auto:
   methods:
