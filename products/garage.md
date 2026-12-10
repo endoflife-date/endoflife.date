@@ -16,8 +16,8 @@ releases:
   - releaseCycle: "2"
     releaseDate: 2025-06-14
     eol: false
-    latest: "2.3.0"
-    latestReleaseDate: 2026-04-16
+    latest: "2.6.0"
+    latestReleaseDate: 2026-11-24
 
   - releaseCycle: "1"
     releaseDate: 2024-04-10
@@ -41,6 +41,3 @@ releases:
 > [Garage](https://garagehq.deuxfleurs.fr/) is a lightweight, open-source distributed object
 > storage service, designed for self-hosting. It is S3-compatible and built for geo-distributed
 > deployments across multiple datacenters or home servers.
-
-Garage follows a major version support model. Both the current major version and the previous
-major version receive maintenance releases.
