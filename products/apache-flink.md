@@ -42,8 +42,8 @@ releases:
     recommendedJavaVersion: "17" # https://nightlies.apache.org/flink/flink-docs-release-2.2/docs/deployment/java_compatibility/
     releaseDate: 2025-12-04
     eol: false
-    latest: "2.2.1"
-    latestReleaseDate: 2026-05-11
+    latest: "2.2.2"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "2.1"
     recommendedJavaVersion: "17" # https://nightlies.apache.org/flink/flink-docs-release-2.1/docs/deployment/java_compatibility/

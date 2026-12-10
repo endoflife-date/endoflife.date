@@ -29,15 +29,15 @@ releases:
     releaseDate: 2026-07-27
     eoas: 2027-10-31
     eol: 2028-07-31
-    latest: "pc.7.6.0.8"
-    latestReleaseDate: 2026-10-06
+    latest: "pc.7.6.1"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "pc.7.5"
     releaseDate: 2025-12-09
     eoas: 2027-02-28
     eol: 2027-11-30
-    latest: "pc.7.5.2"
-    latestReleaseDate: 2026-10-13
+    latest: "pc.7.5.2.6"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "pc.7.3"
     releaseDate: 2025-06-24
