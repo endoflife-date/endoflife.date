@@ -20,7 +20,7 @@ jobs:
           cache: "npm"
 
       - name: Setup ruby
-        uses: ruby/setup-ruby@20eb24b0d509e2b9ed9b6d42ddfeb992915e0564 # v1
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1
         with:
           bundler-cache: true
 

@@ -25,6 +25,7 @@ identifiers:
 auto:
   methods:
     - git: https://github.com/kyverno/kyverno.git
+      regex_exclude: ^v1\.15\.20$ # stray tag, never released (latest 1.15 release is v1.15.3)
 
 # eol(x) = releaseDate(x+1)
 # eol(x<=1.15) = releaseDate(x+3)
@@ -68,8 +69,8 @@ releases:
   - releaseCycle: "1.15"
     releaseDate: 2025-07-31
     eol: 2026-04-29
-    latest: "1.15.20"
-    latestReleaseDate: 2025-11-05
+    latest: "1.15.3"
+    latestReleaseDate: 2026-01-27
     supportedK8sVersions: 1.30 - 1.33
 
   - releaseCycle: "1.14"

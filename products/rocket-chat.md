@@ -29,49 +29,56 @@ identifiers:
 # eoas(x) = releaseDate(x) (there is no more an active support phase, kept for historical purpose)
 # eol(x) can be found on https://docs.rocket.chat/docs/rocketchat-release-notes and https://docs.rocket.chat/docs/version-durability
 releases:
+  - releaseCycle: "9.1"
+    releaseDate: 2026-12-03
+    eoas: 2026-12-03
+    eol: 2027-06-30
+    latest: "9.1.0"
+    latestReleaseDate: 2026-12-03
+
   - releaseCycle: "9.0"
     releaseDate: 2026-11-10
     eoas: 2026-11-10
     eol: 2027-05-31
-    latest: "9.0.0"
-    latestReleaseDate: 2026-11-10
+    latest: "9.0.1"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "8.9"
     lts: true
     releaseDate: 2026-10-05
     eoas: 2026-10-05
     eol: 2027-10-31
-    latest: "8.9.1"
-    latestReleaseDate: 2026-11-06
+    latest: "8.9.2"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "8.8"
     releaseDate: 2026-09-01
     eoas: 2026-09-01
-    eol: 2027-03-01
-    latest: "8.8.2"
-    latestReleaseDate: 2026-11-06
+    eol: 2027-03-31
+    latest: "8.8.3"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "8.7"
     releaseDate: 2026-08-07
     eoas: 2026-08-07
-    eol: 2027-01-31
-    latest: "8.7.2"
-    latestReleaseDate: 2026-11-10
+    eol: 2027-02-28
+    latest: "8.7.3"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "8.6"
     releaseDate: 2026-07-03
     eoas: 2026-07-03
     eol: 2027-01-31
-    latest: "8.6.4"
-    latestReleaseDate: 2026-11-06
+    latest: "8.6.5"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "8.5"
     lts: true
     releaseDate: 2026-06-10
     eoas: 2026-06-10
-    eol: 2027-07-31
-    latest: "8.5.5"
-    latestReleaseDate: 2026-11-06
+    eol: 2027-06-30
+    latest: "8.5.6"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "8.4"
     releaseDate: 2026-04-30
@@ -104,14 +111,14 @@ releases:
   - releaseCycle: "8.0"
     releaseDate: 2026-01-12
     eoas: 2026-01-12
-    eol: 2026-07-11
+    eol: 2026-07-31
     latest: "8.0.8"
     latestReleaseDate: 2026-07-11
 
   - releaseCycle: "7.13"
     releaseDate: 2025-12-05
     eoas: 2025-12-05
-    eol: 2026-06-15
+    eol: 2026-06-30
     latest: "7.13.9"
     latestReleaseDate: 2026-06-15
 
@@ -125,7 +132,7 @@ releases:
   - releaseCycle: "7.11"
     releaseDate: 2025-10-17
     eoas: 2025-10-17
-    eol: 2026-04-13
+    eol: 2026-04-30
     latest: "7.11.7"
     latestReleaseDate: 2026-04-13
 
@@ -133,7 +140,7 @@ releases:
     lts: true
     releaseDate: 2025-09-04
     eoas: 2025-09-04
-    eol: 2026-07-10
+    eol: 2026-09-30
     latest: "7.10.15"
     latestReleaseDate: 2026-08-20
 
@@ -175,7 +182,7 @@ releases:
   - releaseCycle: "7.4"
     releaseDate: 2025-03-05
     eoas: 2025-03-05
-    eol: 2025-09-23
+    eol: 2025-09-30
     latest: "7.4.6"
     latestReleaseDate: 2025-09-23
 
@@ -203,7 +210,7 @@ releases:
   - releaseCycle: "7.0"
     releaseDate: 2024-10-31
     eoas: 2024-10-31
-    eol: 2025-04-30
+    eol: 2025-05-31
     latest: "7.0.9"
     latestReleaseDate: 2025-03-01
 
@@ -624,7 +631,8 @@ Rocket.Chat follows [Semantic Versioning](https://semver.org/).
 
 ## [Support Lifecycle](https://docs.rocket.chat/docs/version-durability)
 
-Each release is supported for six months. Once this period expires, hosted
+Each release is supported for six months, and Long-Term Support (LTS) releases
+are supported for 12 months. Once this period expires, hosted
 services such as the Push Gateway and Marketplace will cease to function for
 that particular version. Only support queries and security fixes are included
 in the support window.

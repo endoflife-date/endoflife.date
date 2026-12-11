@@ -27,8 +27,8 @@ releases:
   - releaseCycle: "7"
     releaseDate: 2025-09-18
     eol: false
-    latest: "7.18"
-    latestReleaseDate: 2026-11-24
+    latest: "7.19"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "6"
     releaseDate: 2024-02-27

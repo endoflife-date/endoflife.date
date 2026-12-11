@@ -27,6 +27,12 @@ identifiers:
 # eol dates noted as Q1-4 set to: Q1 -> YYYY-01-01, Q2 -> YYYY-04-01, Q3 -> YYYY-07-01, Q4 -> YYYY-10-01
 # eol(x) = max(fuzzyDate(x), latestReleaseDate(x))
 releases:
+  - releaseCycle: "3.5"
+    releaseDate: 2026-12-02
+    eol: 2028-01-01
+    latest: "3.5.0"
+    latestReleaseDate: 2026-12-02
+
   - releaseCycle: "3.4"
     releaseDate: 2026-06-03
     lts: true
@@ -83,8 +89,8 @@ releases:
     releaseDate: 2022-05-31
     lts: true
     eol: 2027-04-01
-    latest: "2.6.36"
-    latestReleaseDate: 2026-11-18
+    latest: "2.6.37"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "2.5"
     releaseDate: 2021-11-23

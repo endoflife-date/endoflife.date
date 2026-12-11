@@ -35,15 +35,15 @@ releases:
   - releaseCycle: "4.1"
     releaseDate: 2026-10-23
     eol: 2027-11-23 # estimated date
-    latest: "4.1.0"
-    latestReleaseDate: 2026-10-23
+    latest: "4.1.1"
+    latestReleaseDate: 2026-12-01
     link: https://github.com/openssl/openssl/blob/master/CHANGES.md#openssl-41
 
   - releaseCycle: "4.0"
     releaseDate: 2026-04-14
     eol: 2027-05-14
-    latest: "4.0.3"
-    latestReleaseDate: 2026-09-29
+    latest: "4.0.4"
+    latestReleaseDate: 2026-12-01
     link: https://github.com/openssl/openssl/blob/master/CHANGES.md#openssl-40
 
   - releaseCycle: "3.6"
@@ -57,8 +57,8 @@ releases:
     lts: true
     releaseDate: 2025-04-08
     eol: 2030-04-08 # documented on https://openssl-library.org/source/
-    latest: "3.5.9"
-    latestReleaseDate: 2026-09-29
+    latest: "3.5.10"
+    latestReleaseDate: 2026-12-01
     link: https://github.com/openssl/openssl/blob/master/CHANGES.md#openssl-35
 
   - releaseCycle: "3.4"

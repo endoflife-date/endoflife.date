@@ -7,6 +7,7 @@ iconSlug: podman
 permalink: /podman
 versionCommand: podman --remote version --format '{{.Server.Version}}'
 changelogTemplate: "https://github.com/podman-container-tools/podman/releases/tag/v__LATEST__"
+releasePolicyLink: https://github.com/podman-container-tools/community/blob/main/SUPPORT.md
 
 identifiers:
   - repology: podman
@@ -14,7 +15,7 @@ identifiers:
 
 auto:
   methods:
-    - git: https://github.com/containers/podman.git
+    - git: https://github.com/podman-container-tools/podman.git
 
 # eol(x) = releaseDate(x+1)
 releases:
@@ -38,7 +39,8 @@ releases:
 
   - releaseCycle: "5.8"
     releaseDate: 2026-02-12
-    eol: 2026-09-26 # 6.0 cycle broke more than regular cycles so +3m eol time to 5.x
+    eol: 2027-06-07
+    lts: true
     latest: "5.8.11"
     latestReleaseDate: 2026-11-24
 
@@ -179,7 +181,6 @@ releases:
     eol: 2022-05-16
     latest: "3.0.2"
     latestReleaseDate: 2022-05-16
-
 ---
 
 > [Podman](https://podman.io/) is a daemon-less, open-source, Linux-native

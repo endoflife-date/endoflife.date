@@ -20,7 +20,7 @@ auto:
 releases:
   - releaseCycle: "5"
     releaseDate: 2022-02-28
-    eol: false
+    eol: 2027-05-31 # https://docs.chef.io/versions/
     latest: "5.3.7"
     latestReleaseDate: 2026-07-28
 

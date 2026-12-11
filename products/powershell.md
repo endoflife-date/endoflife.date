@@ -41,16 +41,16 @@ releases:
   - releaseCycle: "7.7"
     releaseDate: 2026-11-10
     eol: 2028-11-14
-    latest: "7.7.0"
-    latestReleaseDate: 2026-11-10
+    latest: "7.7.1"
+    latestReleaseDate: 2026-12-08
     dotnetVersion: ".NET 11.0"
 
   - releaseCycle: "7.6"
     lts: true
     releaseDate: 2026-03-18
     eol: 2028-11-14
-    latest: "7.6.10"
-    latestReleaseDate: 2026-11-10
+    latest: "7.6.11"
+    latestReleaseDate: 2026-12-08
     dotnetVersion: ".NET 10.0"
 
   - releaseCycle: "7.5"
@@ -118,6 +118,7 @@ releases:
     latest: "6.0.5"
     latestReleaseDate: 2018-11-13
     dotnetVersion: ".NET Core 2.0"
+
 
 
 

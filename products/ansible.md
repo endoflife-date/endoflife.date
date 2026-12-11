@@ -55,8 +55,8 @@ releases:
     powershellVersionsManagedNode: "5.1 - 7"
     releaseDate: 2026-11-17
     eol: false
-    latest: "15.0.0"
-    latestReleaseDate: 2026-11-17
+    latest: "15.1.0"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "14"
     ansibleCoreVersion: "2.21"
@@ -64,9 +64,9 @@ releases:
     pythonVersionsManagedNode: "3.9 - 3.14"
     powershellVersionsManagedNode: "5.1 - 7"
     releaseDate: 2026-06-02
-    eol: false
-    latest: "14.6.0"
-    latestReleaseDate: 2026-11-04
+    eol: 2026-12-01 # https://forum.ansible.com/t/release-announcement-ansible-community-package-14-7-0/46867
+    latest: "14.7.0"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "13"
     ansibleCoreVersion: "2.20"

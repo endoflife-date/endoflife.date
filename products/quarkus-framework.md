@@ -37,16 +37,16 @@ releases:
   - releaseCycle: "4.0"
     releaseDate: 2026-11-26
     eol: 2027-01-01 # estimated ( releaseDate(4.1) )
-    latest: "4.0.1"
-    latestReleaseDate: 2026-11-25
+    latest: "4.0.2"
+    latestReleaseDate: 2026-12-09
     link: https://quarkus.io/blog/quarkus-4-0-released/
 
   - releaseCycle: "3.40"
     releaseDate: 2026-09-30
     lts: true
     eol: 2027-09-30
-    latest: "3.40.1.2"
-    latestReleaseDate: 2026-11-09
+    latest: "3.40.2"
+    latestReleaseDate: 2026-12-02
     link: https://quarkus.io/blog/quarkus-3-40-released/
 
   - releaseCycle: "3.39"
@@ -96,8 +96,8 @@ releases:
     releaseDate: 2026-03-25
     eol: 2027-03-25
     eoes: false
-    latest: "3.33.4.2"
-    latestReleaseDate: 2026-11-09
+    latest: "3.33.5"
+    latestReleaseDate: 2026-12-02
     link: https://quarkus.io/blog/quarkus-3-33-released/
 
   - releaseCycle: "3.32"

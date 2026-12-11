@@ -42,15 +42,15 @@ releases:
   - releaseCycle: "13.0"
     releaseDate: 2026-11-05
     eol: 2028-11-05 # not announced yet. Needs to revise later
-    latest: "13.0.2"
-    latestReleaseDate: 2026-11-24
+    latest: "13.0.3"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "12.1"
     lts: true
     releaseDate: 2025-12-16
     eol: 2027-12-17
-    latest: "12.1.14"
-    latestReleaseDate: 2026-11-25
+    latest: "12.1.15"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "12.0"
     releaseDate: 2025-11-20
@@ -68,8 +68,8 @@ releases:
     lts: true
     releaseDate: 2024-12-19
     eol: 2026-12-20
-    latest: "10.2.27"
-    latestReleaseDate: 2026-11-25
+    latest: "10.2.28"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "10.1"
     releaseDate: 2024-11-19

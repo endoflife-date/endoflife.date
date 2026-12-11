@@ -31,8 +31,8 @@ releases:
     releaseDate: 2025-10-22
     eoas: 2026-10-22
     eol: 2027-10-22
-    latest: "16.4.6"
-    latestReleaseDate: 2026-11-09
+    latest: "16.5.1"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "15"
     lts: true
@@ -84,6 +84,7 @@ releases:
     eol: 2020-10-27
     latest: "9.5.5"
     latestReleaseDate: 2020-10-10
+
 ---
 
 > [Next.js](https://nextjs.org/) is an open-source React framework developed by Vercel. It offers

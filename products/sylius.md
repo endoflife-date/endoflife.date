@@ -33,72 +33,72 @@ releases:
     releaseDate: 2026-09-28
     eoas: 2027-06-30
     eol: 2027-12-31
-    latest: "2.3.3"
-    latestReleaseDate: 2026-11-18
+    latest: "2.3.4"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2.2"
     releaseDate: 2025-12-17
-    eoas: 2026-11-30
-    eol: 2027-03-31
-    latest: "2.2.13"
-    latestReleaseDate: 2026-11-18
+    eoas: 2027-12-31
+    eol: 2028-12-31
+    latest: "2.2.14"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2.1"
     releaseDate: 2025-06-04
     eoas: 2026-03-31
     eol: 2026-09-30
-    latest: "2.1.17"
-    latestReleaseDate: 2026-10-22
+    latest: "2.1.18"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2.0"
     releaseDate: 2024-11-12
     eoas: 2025-08-31
     eol: 2026-02-28
-    latest: "2.0.18"
-    latestReleaseDate: 2026-06-02
+    latest: "2.0.19"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.14"
     lts: true
     releaseDate: 2024-11-12
     eoas: 2025-12-31
     eol: 2026-12-31
-    latest: "1.14.22"
-    latestReleaseDate: 2026-11-18
+    latest: "1.14.23"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.13"
     releaseDate: 2024-04-23
     eoas: 2025-01-31
     eol: 2025-04-30
-    latest: "1.13.17"
-    latestReleaseDate: 2026-09-02
+    latest: "1.13.18"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.12"
     releaseDate: 2022-10-31
     eoas: 2024-06-30
     eol: 2024-12-31
-    latest: "1.12.25"
-    latestReleaseDate: 2026-09-02
+    latest: "1.12.26"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.11"
     releaseDate: 2022-02-14
     eoas: 2023-01-31
     eol: 2023-10-31
-    latest: "1.11.18"
-    latestReleaseDate: 2026-03-18
+    latest: "1.11.19"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.10"
     releaseDate: 2021-06-29
     eoas: 2022-05-14
     eol: 2023-01-14
-    latest: "1.10.17"
-    latestReleaseDate: 2026-03-18
+    latest: "1.10.18"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.9"
     releaseDate: 2021-03-01
     eoas: 2021-11-01
     eol: 2022-07-01
-    latest: "1.9.13"
-    latestReleaseDate: 2026-03-18
+    latest: "1.9.14"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "1.8"
     releaseDate: 2020-09-14

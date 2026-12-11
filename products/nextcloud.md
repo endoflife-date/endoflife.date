@@ -26,20 +26,20 @@ releases:
   - releaseCycle: "35"
     releaseDate: 2026-09-16
     eol: 2027-09-30
-    latest: "35.0.3"
-    latestReleaseDate: 2026-11-12
+    latest: "35.0.4"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "34"
     releaseDate: 2026-06-09
     eol: 2027-06-30
-    latest: "34.0.6"
-    latestReleaseDate: 2026-11-12
+    latest: "34.0.7"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "33"
     releaseDate: 2026-02-18
     eol: 2027-02-28
-    latest: "33.0.11"
-    latestReleaseDate: 2026-11-12
+    latest: "33.0.12"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "32"
     releaseDate: 2025-09-27

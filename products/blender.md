@@ -30,8 +30,8 @@ releases:
     releaseDate: 2026-11-10
     eoas: false # releaseDate(5.4) , https://projects.blender.org/blender/blender/milestone/35
     eol: false # releaseDate(5.4) , https://projects.blender.org/blender/blender/milestone/35
-    latest: "5.3.0"
-    latestReleaseDate: 2026-11-09
+    latest: "5.3.1"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "5.2"
     lts: true

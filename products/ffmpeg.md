@@ -40,30 +40,30 @@ releases:
     codename: Lei
     releaseDate: 2026-08-04
     eol: false
-    latest: "9.0.2"
-    latestReleaseDate: 2026-09-18
+    latest: "9.0.3"
+    latestReleaseDate: 2026-11-28
 
   - releaseCycle: "8.1"
     codename: Hoare
     releaseDate: 2026-03-16
     eol: false
-    latest: "8.1.3"
-    latestReleaseDate: 2026-09-21
+    latest: "8.1.4"
+    latestReleaseDate: 2026-11-30
 
   - releaseCycle: "8.0"
     codename: Huffman
     releaseDate: 2025-08-22
     eol: false
-    latest: "8.0.3"
-    latestReleaseDate: 2026-06-18
+    latest: "8.0.4"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "7.1"
     codename: Péter
     lts: true
     releaseDate: 2024-09-30
     eol: false
-    latest: "7.1.5"
-    latestReleaseDate: 2026-06-20
+    latest: "7.1.6"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "7.0"
     codename: Dijkstra
@@ -76,8 +76,8 @@ releases:
     codename: Heaviside
     releaseDate: 2023-11-11
     eol: false
-    latest: "6.1.6"
-    latestReleaseDate: 2026-06-20
+    latest: "6.1.7"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "6.0"
     codename: Von Neumann
@@ -91,8 +91,8 @@ releases:
     lts: true
     releaseDate: 2022-07-22
     eol: false
-    latest: "5.1.10"
-    latestReleaseDate: 2026-06-21
+    latest: "5.1.11"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "5.0"
     codename: Lorentz
@@ -105,8 +105,8 @@ releases:
     codename: Rao
     releaseDate: 2021-04-08
     eol: false
-    latest: "4.4.8"
-    latestReleaseDate: 2026-06-21
+    latest: "4.4.9"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "4.3"
     codename: "4:3"
