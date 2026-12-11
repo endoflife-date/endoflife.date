@@ -92,15 +92,12 @@ releases:
 > The project was [renamed from HAProxy Ingress](https://joaomora.is/articles/2026/introducing-n42-gateway/)
 > in 2026.
 
-N42 Gateway is currently following HAProxy releases, so about two new minor versions are released per year.
-New patches are also released with fixes and small and non intrusive features, backported from master.
+N42 Gateway follows HAProxy releases, so about two new minor versions are released per year.
 All new controller’s minor version uses a new HAProxy branch as its embedded HAProxy,
 so v0.12 uses HAProxy 2.2, v0.13 uses HAProxy 2.3 and so on.
 
-Since v0.19, releases follow a [published schedule](https://github.com/n42-gateway/n42-gateway/discussions/1538):
+## [Release Cadence](https://github.com/n42-gateway/n42-gateway/discussions/1538):
 
 - Odd minors ship in early July and are supported until the end of the following year (about 18 months).
 - Even minors ship in early January and are supported for 3 years.
-- The release branch is cut with the first beta, about a month before GA.
-- Security fixes get a patch release within a week. Other fixes ship within four weeks.
-  These are targets, not guarantees.
+- Security fixes usually get a patch release within a week. Other fixes usually ship within four weeks.
