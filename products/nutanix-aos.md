@@ -28,8 +28,8 @@ releases:
 
   - releaseCycle: "7.5"
     releaseDate: 2025-12-08
-    eoas: 2027-03-31
-    eol: 2027-12-31
+    eoas: 2027-09-30
+    eol: 2028-06-30
     latest: "7.5.2.6"
     latestReleaseDate: 2026-11-30
 
