@@ -29,14 +29,14 @@ releases:
     eoas: false
     eol: false
     latest: "8.0.1"
-    latestReleaseDate: 2026-12-07
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "7"
     releaseDate: 2025-10-19
     eoas: false
     eol: false
     latest: "7.2.5"
-    latestReleaseDate: 2026-12-07
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "6"
     releaseDate: 2023-07-24

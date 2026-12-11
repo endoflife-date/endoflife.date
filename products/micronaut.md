@@ -31,8 +31,8 @@ releases:
     releaseDate: 2023-07-11
     eoas: 2026-05-13
     eol: false # not announced yet
-    latest: "4.10.37"
-    latestReleaseDate: 2026-11-11
+    latest: "4.10.38"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "3"
     releaseDate: 2021-08-18

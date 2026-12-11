@@ -41,7 +41,7 @@ auto:
 releases:
   - releaseCycle: "10.5"
     releaseDate: 2026-09-28
-    eol: false
+    eol: 2028-09-29
     latest: "10.5.2"
     latestReleaseDate: 2026-11-03
 
