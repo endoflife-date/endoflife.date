@@ -27,6 +27,15 @@ auto:
 # eol(x) = releaseDate(x+3)
 # lts just indicates a release will receive paid extended support, it does not extend the eol date
 releases:
+  - releaseCycle: "2.40"
+    lts: true
+    releaseDate: 2026-12-01
+    eoas: false # releaseDate(2.42)
+    eol: false # releaseDate(2.43)
+    eoes: 2027-12-01
+    latest: "2.40.1"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "2.39"
     releaseDate: 2026-11-03
     eoas: false # releaseDate(2.41)
@@ -36,7 +45,7 @@ releases:
 
   - releaseCycle: "2.38"
     releaseDate: 2026-10-06
-    eoas: false # releaseDate(2.40)
+    eoas: 2026-12-01
     eol: false # releaseDate(2.41)
     latest: "2.38.12"
     latestReleaseDate: 2026-12-08
@@ -44,7 +53,7 @@ releases:
   - releaseCycle: "2.37"
     releaseDate: 2026-09-01
     eoas: 2026-11-03
-    eol: false # releaseDate(2.40)
+    eol: 2026-12-01
     latest: "2.37.15"
     latestReleaseDate: 2026-11-25
 
