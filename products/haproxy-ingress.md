@@ -6,6 +6,7 @@ tags: kubernetes
 permalink: /haproxy-ingress
 alternate_urls:
   - /n42-gateway
+releasePolicyLink: https://github.com/n42-gateway/n42-gateway/discussions/1538
 changelogTemplate: https://github.com/n42-gateway/n42-gateway/releases/tag/v__LATEST__
 eolColumn: Support
 
@@ -33,7 +34,7 @@ customFields:
     description: Supported Kubernetes Versions
     link: https://github.com/n42-gateway/n42-gateway/blob/master/README.md#use-n42-gateway
 
-# eol(x) = EOL month (end of month) on https://github.com/n42-gateway/n42-gateway/blob/master/README.md#use-n42-gateway
+# eol(x) = "Support until" month (end of month) in https://github.com/n42-gateway/n42-gateway/discussions/1538
 releases:
   - releaseCycle: "0.17"
     embeddedHAProxy: "3.0"
@@ -91,7 +92,15 @@ releases:
 > The project was [renamed from HAProxy Ingress](https://joaomora.is/articles/2026/introducing-n42-gateway/)
 > in 2026.
 
-N42 Gateway is currently following HAProxy releases, so about two new minor versions are released per year. 
-New patches are also released with fixes and small and non intrusive features, backported from master. 
-All new controller’s minor version uses a new HAProxy branch as its embedded HAProxy, 
+N42 Gateway is currently following HAProxy releases, so about two new minor versions are released per year.
+New patches are also released with fixes and small and non intrusive features, backported from master.
+All new controller’s minor version uses a new HAProxy branch as its embedded HAProxy,
 so v0.12 uses HAProxy 2.2, v0.13 uses HAProxy 2.3 and so on.
+
+Since v0.19, releases follow a [published schedule](https://github.com/n42-gateway/n42-gateway/discussions/1538):
+
+- Odd minors ship in early July and are supported until the end of the following year (about 18 months).
+- Even minors ship in early January and are supported for 3 years.
+- The release branch is cut with the first beta, about a month before GA.
+- Security fixes get a patch release within a week. Other fixes ship within four weeks.
+  These are targets, not guarantees.
