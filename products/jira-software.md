@@ -43,7 +43,7 @@ auto:
 releases:
   - releaseCycle: "12.0"
     releaseDate: 2026-12-09
-    eol: 2028-12-09
+    eol: false
     latest: "12.0.0"
     latestReleaseDate: 2026-12-09
 
