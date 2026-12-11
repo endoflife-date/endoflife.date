@@ -27,13 +27,13 @@ auto:
 
 releases:
   - releaseCycle: "subscription"
-    releaseLabel: "Subscription Edition SU13"
+    releaseLabel: "Subscription Edition CU1 SU2"
     releaseDate: 2025-07-01
     eoas: false
     eol: false
-    latest: "15.2.2562.58"
-    latestReleaseDate: 2026-12-08
-    link: https://support.microsoft.com/help/5133455
+    latest: "15.02.2956.6"
+    latestReleaseDate: 2026-12-10
+    link: https://support.microsoft.com/help/5133456
 
   - releaseCycle: "2019"
     releaseLabel: "2019 CU15 SU5"
