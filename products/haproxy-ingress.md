@@ -85,8 +85,13 @@ releases:
 
 ---
 
-> [N42 Gateway](https://n42-gateway.github.io), formerly HAProxy Ingress, is a Kubernetes ingress
+> [N42 Gateway](https://n42-gateway.github.io) (formerly HAProxy Ingress) is a Kubernetes ingress
 > controller and Gateway API implementation that uses HAProxy as the load balancer to route external
 > traffic to internal services, either through an embedded HAProxy or an external HAProxy instance.
 > The project was [renamed from HAProxy Ingress](https://joaomora.is/articles/2026/introducing-n42-gateway/)
-> in 2026; the codebase and support commitment are unchanged.
+> in 2026.
+
+N42 Gateway is currently following HAProxy releases, so about two new minor versions are released per year. 
+New patches are also released with fixes and small and non intrusive features, backported from master. 
+All new controller’s minor version uses a new HAProxy branch as its embedded HAProxy, 
+so v0.12 uses HAProxy 2.2, v0.13 uses HAProxy 2.3 and so on.
