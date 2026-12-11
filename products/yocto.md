@@ -28,8 +28,8 @@ releases:
     codename: "Blacksail"
     releaseDate: 2026-10-20
     eol: 2027-04-30
-    latest: "6.1.4"
-    latestReleaseDate: 2026-10-20
+    latest: "6.1.1"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "6.0"
     codename: "Wrynose"
