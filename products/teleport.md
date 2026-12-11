@@ -30,7 +30,7 @@ releases:
   - releaseCycle: "18"
     releaseDate: 2025-07-04
     eoas: false
-    eol: 2027-08-31
+    eol: 2027-11-30
     latest: "18.11.10"
     latestReleaseDate: 2026-11-13
 

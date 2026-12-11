@@ -49,7 +49,7 @@ releases:
   - releaseCycle: "10.2"
     lts: true
     releaseDate: 2025-12-02
-    eol: 2027-12-02
+    eol: 2028-03-31
     latest: "10.2.23"
     latestReleaseDate: 2026-12-01
 
@@ -86,7 +86,7 @@ releases:
   - releaseCycle: "9.2"
     lts: true
     releaseDate: 2024-12-09
-    eol: 2026-12-10
+    eol: 2027-03-31
     latest: "9.2.31"
     latestReleaseDate: 2026-12-01
 

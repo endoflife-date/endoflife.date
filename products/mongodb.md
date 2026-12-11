@@ -76,8 +76,8 @@ releases:
   - releaseCycle: "8.0"
     releaseDate: 2024-10-31
     eol: 2029-10-31
-    latest: "8.0.38"
-    latestReleaseDate: 2026-11-10
+    latest: "8.0.40"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "7.3"
     releaseLabel: "7.3 (Rapid Release)"
