@@ -41,6 +41,12 @@ auto:
 # Release dates from https://www.atlassian.com/software/jira/download-archives.
 # LTS/EOL dates can be found on https://confluence.atlassian.com/support/atlassian-support-end-of-life-policy-201851003.html.
 releases:
+  - releaseCycle: "12.0"
+    releaseDate: 2026-12-09
+    eol: 2028-12-09
+    latest: "12.0.0"
+    latestReleaseDate: 2026-12-09
+
   - releaseCycle: "11.3"
     lts: true
     releaseDate: 2025-12-03
