@@ -40,7 +40,7 @@ releases:
     releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
     codename: "Fangtooth"
     releaseDate: 2025-04-15
-    eol: false
+    eol: 2025-10-30
     link: https://www.truenas.com/docs/scale/25.04/gettingstarted/scalereleasenotes/
     latest: "25.04.2.6"
     latestReleaseDate: 2025-10-30
