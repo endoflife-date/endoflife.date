@@ -27,15 +27,44 @@ identifiers:
 auto:
   methods:
     - git: https://github.com/kiali/kiali.git
-      regex: '^v(?P<version>\d+\.\d+\.\d+)$'
+      regex: '^v(?P<major>\d+)\.(?P<minor>\d+)\.(?P<patch>\d+)$'
 
 # eol(x) = eol of the most recent Istio release x was tested against, see
 # https://kiali.io/docs/installation/installation-guide/prerequisites/#version-compatibility.
 releases:
+  - releaseCycle: "2.35"
+    releaseDate: 2026-11-15
+    eol: 2027-06-30
+    supportedIstioVersions: "1.30 - 1.32"
+    latest: "2.35.1"
+    latestReleaseDate: 2026-12-02
+
+  - releaseCycle: "2.34"
+    releaseDate: 2026-10-25
+    eol: 2027-06-30
+    supportedIstioVersions: "1.30 - 1.32"
+    latest: "2.34.1"
+    latestReleaseDate: 2026-11-02
+
+  - releaseCycle: "2.33"
+    releaseDate: 2026-10-04
+    eol: 2027-03-31
+    supportedIstioVersions: "1.29 - 1.31"
+    ossmVersion: "3.5"
+    latest: "2.33.2"
+    latestReleaseDate: 2026-11-25
+
+  - releaseCycle: "2.32"
+    releaseDate: 2026-09-13
+    eol: 2027-03-31
+    supportedIstioVersions: "1.29 - 1.31"
+    latest: "2.32.0"
+    latestReleaseDate: 2026-09-13
+
   - releaseCycle: "2.31"
     releaseDate: 2026-08-23
-    eol: 2026-12-31
-    supportedIstioVersions: "1.29 - 1.30"
+    eol: 2027-03-31
+    supportedIstioVersions: "1.29 - 1.31"
     latest: "2.31.0"
     latestReleaseDate: 2026-08-23
 
