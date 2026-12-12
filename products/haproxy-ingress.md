@@ -3,9 +3,9 @@ title: N42 Gateway
 addedAt: 2026-04-06
 category: server-app
 tags: kubernetes
-permalink: /haproxy-ingress
+permalink: /n42-gateway
 alternate_urls:
-  - /n42-gateway
+  - /haproxy-ingress
 releasePolicyLink: https://github.com/n42-gateway/n42-gateway/discussions/1538
 changelogTemplate: https://github.com/n42-gateway/n42-gateway/releases/tag/v__LATEST__
 eolColumn: Support
