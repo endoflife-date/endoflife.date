@@ -16,12 +16,21 @@ eolColumn: End of Support Life
 
 auto:
   methods:
+    - json_releases: https://portal.nutanix.com/api/v1/eol/find?type=PC
+      selector: "$.contents[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>(pc\.)?[1-9]\d*\.\d+)$'
+        releaseDate: "$.GENERAL_AVAILABILITY"
+        eoas: "$.END_OF_MAINTENANCE"
+        eol: "$.END_OF_SUPPORT_LIFE"
     - json_versions: https://portal.nutanix.com/api/v1/eol/find?type=PC
-      selector: '$.contents[*]'
+      selector: "$.contents[*]"
       name:
-        selector: '$.version'
+        selector: "$.version"
         regex: '^(?P<value>(pc\.)?[1-9]\d*(\.\d+){0,3})$'
-      date: '$.GENERAL_AVAILABILITY'
+      date: "$.GENERAL_AVAILABILITY"
 
 # Support and EOL dates can be found at https://portal.nutanix.com/page/documents/eol/list?type=pc.
 releases:
@@ -213,7 +222,6 @@ releases:
     eol: 2019-11-30
     latest: "5.10.6"
     latestReleaseDate: 2018-11-30
-
 ---
 
 > [Nutanix Prism](https://www.nutanix.com/uk/products/prism) is the control plane

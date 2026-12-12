@@ -12,10 +12,19 @@ eolColumn: End of Support Life
 
 auto:
   methods:
+    - json_releases: https://portal.nutanix.com/api/v1/eol/find?type=NOS
+      selector: "$.contents[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>(pc\.)?[1-9]\d*\.\d+)$'
+        releaseDate: "$.GENERAL_AVAILABILITY"
+        eoas: "$.END_OF_MAINTENANCE"
+        eol: "$.END_OF_SUPPORT_LIFE"
     - json_versions: https://portal.nutanix.com/api/v1/eol/find?type=NOS
-      selector: '$.contents[*]'
-      name: '$.version'
-      date: '$.GENERAL_AVAILABILITY'
+      selector: "$.contents[*]"
+      name: "$.version"
+      date: "$.GENERAL_AVAILABILITY"
 
 # Releases can be found at https://portal.nutanix.com/page/documents/eol/list?type=aos.
 releases:
@@ -186,7 +195,6 @@ releases:
     lts: true
     latest: "5.5.9.5"
     latestReleaseDate: 2019-08-08
-
 ---
 
 > [Nutanix AOS](https://www.nutanixbible.com/4a-book-of-aos-architecture.html) is an operating system
