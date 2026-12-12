@@ -79,10 +79,8 @@ releases:
 > [Chef InSpec](https://docs.chef.io/inspec/) is an open-source framework for
 > testing and auditing applications and infrastructure.
 
-{: .warning }
-
-> Supported commercial releases of Chef InSpec are documented on the [Chef Documentation website](https://docs.chef.io/versions/#supported-commercial-distributions).
-
-Looking at the published list of supported releases, it seems that Chef InSpec follows an N-1 support strategy, with the
-latest release supported with bug and security fixes, and the previous release marked "deprecated"
-and only supported with security fixes.
+The latest major version of Chef InSpec is Generally Available and receives bug and security fixes.
+Older major versions that are still listed are deprecated: they no longer get scheduled releases,
+but Chef may still ship a release for a critical defect or security vulnerability until their
+end-of-life date. Support status and end-of-life dates are listed on the
+[Chef supported versions page](https://docs.chef.io/versions/#supported-commercial-distributions).
