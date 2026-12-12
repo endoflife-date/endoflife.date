@@ -43,6 +43,7 @@ releases:
     releaseDate: 2026-12-06
     eoas: false
     eol: false
+    lts: 2027-01-17 # might change
     latest: "7.4.2"
     latestReleaseDate: 2026-12-01
     link: https://blog.emberjs.com/ember-released-7-4/
