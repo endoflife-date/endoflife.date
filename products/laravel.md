@@ -27,7 +27,7 @@ identifiers:
 auto:
   methods:
     - git: https://github.com/laravel/framework.git
-    - release_table: https://laravel.com/docs/master/releases
+    - release_table: https://laravel.com/php/docs/releases
       fields:
         releaseCycle:
           column: "Version"
