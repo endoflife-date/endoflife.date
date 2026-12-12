@@ -21,6 +21,12 @@ auto:
         eol: "End-of-servicing date for firmware & drivers"
 
 releases:
+  - releaseCycle: "rtx-spark-dev-box"
+    releaseLabel: "Surface RTX Spark Dev Box"
+    releaseDate: 2026-11-24
+    eol: 2032-11-24
+    link: https://microsoft.com/devbox
+
   - releaseCycle: "laptop-ultra"
     releaseLabel: "Surface Laptop Ultra"
     releaseDate: 2026-10-16
