@@ -49,7 +49,7 @@ releases:
     eoas: 2026-07-11
     eol: 2028-06-30
     eoes: 2033-06-30
-    link: https://www.debian.org/News/2026/2026051602
+    link: https://www.debian.org/News/2026/2026071102
     latest: "12.15"
     latestReleaseDate: 2026-07-11
 
