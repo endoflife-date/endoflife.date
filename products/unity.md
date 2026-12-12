@@ -20,10 +20,19 @@ identifiers:
 # For update release : eol(x) = releaseDate(x+1)
 # For LTS : eol(x) = releaseDate + 2 years
 releases:
+  - releaseCycle: "6000.7"
+    releaseLabel: "6.7"
+    lts: true
+    releaseDate: 2026-12-09
+    eol: 2028-12-09
+    eoes: 2029-12-09
+    latest: "6000.7.0f1"
+    latestReleaseDate: 2026-12-09
+
   - releaseCycle: "6000.6"
     releaseLabel: "6.6"
     releaseDate: 2026-08-31
-    eol: false
+    eol: 2026-12-09
     latest: "6000.6.12f1"
     latestReleaseDate: 2026-12-03
 

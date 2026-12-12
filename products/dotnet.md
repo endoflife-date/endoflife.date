@@ -59,15 +59,15 @@ releases:
   - releaseCycle: "11"
     releaseDate: 2026-11-10
     eol: 2028-11-14
-    latest: "11.0.0"
-    latestReleaseDate: 2026-11-10
+    latest: "11.0.1"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "10"
     releaseDate: 2025-11-11
     lts: true
     eol: 2028-11-14
-    latest: "10.0.15"
-    latestReleaseDate: 2026-11-10
+    latest: "10.0.16"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "9"
     releaseDate: 2024-11-12
@@ -152,6 +152,7 @@ releases:
     eol: 2019-06-27
     latest: "1.0.16"
     latestReleaseDate: 2019-05-15
+
 ---
 
 > [.NET](https://dotnet.microsoft.com/) is a free, cross-platform, open source developer platform

@@ -24,16 +24,23 @@ auto:
 # eol = releaseDate(x+3)
 # eoas and eol on https://github.com/reactwg/react-native-releases/blob/main/docs/support.md
 releases:
+  - releaseCycle: "0.89"
+    releaseDate: 2026-12-09
+    eoas: false
+    eol: false
+    latest: "0.89.0"
+    latestReleaseDate: 2026-12-09
+
   - releaseCycle: "0.88"
     releaseDate: 2026-10-12
     eoas: false
     eol: false
-    latest: "0.88.1"
-    latestReleaseDate: 2026-10-27
+    latest: "0.88.2"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "0.87"
     releaseDate: 2026-08-11
-    eoas: false
+    eoas: 2026-12-09
     eol: false
     latest: "0.87.1"
     latestReleaseDate: 2026-08-26
@@ -41,7 +48,7 @@ releases:
   - releaseCycle: "0.86"
     releaseDate: 2026-06-09
     eoas: 2026-10-12
-    eol: false
+    eol: 2026-12-09
     latest: "0.86.3"
     latestReleaseDate: 2026-08-24
 

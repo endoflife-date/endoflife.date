@@ -46,7 +46,7 @@ releases:
   - releaseCycle: "3.8"
     releaseDate: 2024-09-09
     eol: 2024-12-12
-    eoes: 2025-09-09
+    eoes: 2025-09-11
     latest: "3.8.1"
     latestReleaseDate: 2024-11-18
 
@@ -60,7 +60,7 @@ releases:
   - releaseCycle: "3.6"
     releaseDate: 2024-02-09
     eol: 2024-05-28
-    eoes: 2025-02-15
+    eoes: 2025-02-12
     latest: "3.6.1"
     latestReleaseDate: 2024-03-04
 
@@ -76,21 +76,21 @@ releases:
     lts: true
     releaseDate: 2023-08-09
     eol: false
-    eoes: 2026-08-09
+    eoes: 2026-08-31
     latest: "3.4.2"
     latestReleaseDate: 2023-10-12
 
   - releaseCycle: "3.3"
     releaseDate: 2023-05-18
     eol: 2023-08-09
-    eoes: 2024-05-18
+    eoes: 2024-05-19
     latest: "3.3.1"
     latestReleaseDate: 2023-07-11
 
   - releaseCycle: "3.2"
     releaseDate: 2023-02-20
     eol: 2023-05-18
-    eoes: 2024-02-21
+    eoes: 2024-02-28
     latest: "3.2.2"
     latestReleaseDate: 2023-03-16
 
@@ -104,7 +104,7 @@ releases:
   - releaseCycle: "3.0"
     releaseDate: 2022-09-12
     eol: 2022-12-09
-    eoes: 2023-09-12
+    eoes: 2023-09-09
     latest: "3.0.2"
     latestReleaseDate: 2022-12-09
 
@@ -112,7 +112,7 @@ releases:
     lts: true
     releaseDate: 2022-03-01
     eol: 2024-06-24
-    eoes: 2025-03-01
+    eoes: 2025-03-26
     latest: "2.8.5"
     latestReleaseDate: 2024-06-24
 

@@ -15,9 +15,9 @@ releases:
     releaseDate: 2021-11-02
     eoas: false
     eol: false
-    latest: "16.0.20326.20278"
-    latestReleaseDate: 2026-11-10
-    link: https://support.microsoft.com/help/5002945
+    latest: "16.0.20326.20440"
+    latestReleaseDate: 2026-12-08
+    link: https://support.microsoft.com/help/5002953
 
   - releaseCycle: "2019"
     releaseDate: 2018-10-22

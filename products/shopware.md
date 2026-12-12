@@ -47,16 +47,16 @@ releases:
     releaseDate: 2025-06-17
     eoas: false
     eol: 2031-06-01 # security_eol for 6.7.15.x
-    latest: "6.7.16.2"
-    latestReleaseDate: 2026-11-24
+    latest: "6.7.17.0"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "6.6"
     supportedPhpVersions: 8.2 - 8.5
     releaseDate: 2024-03-21
     eoas: 2025-06-17
     eol: 2029-06-01 # security_eol for 6.6.10.x
-    latest: "6.6.10.32"
-    latestReleaseDate: 2026-11-18
+    latest: "6.6.10.33"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "6.5"
     supportedPhpVersions: 8.1 - 8.3
@@ -171,6 +171,7 @@ releases:
     latest: "5.0.4"
     latestReleaseDate: 2015-09-16
     link: https://github.com/shopware5/shopware/releases/tag/v__LATEST__
+
 ---
 
 > [Shopware](https://shopware.com) is an MIT licensed e-commerce platform written in PHP and

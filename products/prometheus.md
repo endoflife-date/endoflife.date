@@ -57,8 +57,8 @@ releases:
     lts: true
     releaseDate: 2026-07-01
     eol: 2027-07-31
-    latest: "3.13.6"
-    latestReleaseDate: 2026-12-03
+    latest: "3.13.7"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "3.12"
     releaseDate: 2026-05-28

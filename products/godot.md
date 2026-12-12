@@ -29,6 +29,14 @@ auto:
 # Do not forget to remove the link after the first patch release.
 # For 3.x releases, they get deprecated on 3.x+1 release (both 3.5 and 3.6 are LTS)
 releases:
+  - releaseCycle: "4.8"
+    releaseDate: 2026-12-10
+    eoas: false
+    eol: false
+    link: https://godotengine.org/releases/4.8/
+    latest: "4.8"
+    latestReleaseDate: 2026-12-10
+
   - releaseCycle: "4.7"
     releaseDate: 2026-06-18
     eoas: false
@@ -38,7 +46,7 @@ releases:
 
   - releaseCycle: "4.6"
     releaseDate: 2026-01-26
-    eoas: false
+    eoas: 2026-12-10 # https://github.com/godotengine/godot-docs/commit/4aed44e42613ede84af6f58ccecb8951e6f913fa
     eol: false
     latest: "4.6.3"
     latestReleaseDate: 2026-05-20
@@ -46,7 +54,7 @@ releases:
   - releaseCycle: "4.5"
     releaseDate: 2025-09-15
     eoas: 2026-03-19 # https://github.com/godotengine/godot-docs/commit/00873c99a2d3131859cb121ffa31d33f6fafa6d8
-    eol: false
+    eol: 2026-12-10 # https://github.com/godotengine/godot-docs/commit/4aed44e42613ede84af6f58ccecb8951e6f913fa
     latest: "4.5.2"
     latestReleaseDate: 2026-03-18
 

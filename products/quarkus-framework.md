@@ -37,8 +37,8 @@ releases:
   - releaseCycle: "4.0"
     releaseDate: 2026-11-26
     eol: 2027-01-01 # estimated ( releaseDate(4.1) )
-    latest: "4.0.1"
-    latestReleaseDate: 2026-11-25
+    latest: "4.0.2"
+    latestReleaseDate: 2026-12-09
     link: https://quarkus.io/blog/quarkus-4-0-released/
 
   - releaseCycle: "3.40"

@@ -54,8 +54,8 @@ releases:
     releaseDate: 2026-11-02
     eoas: 2027-02-02
     eol: 2027-05-04
-    latest: "8.1"
-    latestReleaseDate: 2026-11-02
+    latest: "8.1.1"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "8.0"
     supportedDjangoVersions: "5.2, 6.0, 6.1"
@@ -63,8 +63,8 @@ releases:
     releaseDate: 2026-08-25
     eoas: 2026-11-03
     eol: 2027-02-02
-    latest: "8.0.1"
-    latestReleaseDate: 2026-10-20
+    latest: "8.0.2"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "7.4"
     supportedDjangoVersions: "5.2, 6.0"
@@ -73,8 +73,8 @@ releases:
     releaseDate: 2026-05-04
     eoas: 2027-11-02
     eol: 2027-11-02
-    latest: "7.4.4"
-    latestReleaseDate: 2026-10-20
+    latest: "7.4.5"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "7.3"
     supportedDjangoVersions: "4.2, 5.2, 6.0"

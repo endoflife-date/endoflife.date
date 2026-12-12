@@ -43,7 +43,7 @@ releases:
 
   - releaseCycle: "43"
     releaseDate: 2025-10-28
-    eol: 2026-12-01
+    eol: 2026-12-02
     latest: "43"
     latestReleaseDate: 2025-10-28
 
@@ -359,6 +359,7 @@ releases:
     latest: "1"
     latestReleaseDate: 2003-11-05
     link: https://docs.fedoraproject.org/en-US/releases/f1/
+
 ---
 
 > [Fedora](https://fedoraproject.org/) is a Linux distribution developed by the community-supported

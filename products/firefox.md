@@ -28,6 +28,12 @@ auto:
 # For LTS version, eol(x) = releaseDate of the next major after the corresponding version last minor LTS on https://whattrainisitnow.com/calendar/, if available.
 # The next ESR / LTS is not yet planned.
 releases:
+  - releaseCycle: "162"
+    releaseDate: 2026-12-08
+    eol: 2027-01-12
+    latest: "162.0"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "161"
     releaseDate: 2026-11-24
     eol: 2026-12-08
@@ -80,8 +86,8 @@ releases:
     lts: true
     releaseDate: 2026-07-21
     eol: false
-    latest: "153.8.0"
-    latestReleaseDate: 2026-11-24
+    latest: "153.9.0"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "152"
     releaseDate: 2026-06-16
@@ -311,8 +317,8 @@ releases:
     lts: true
     releaseDate: 2023-07-04
     eol: 2027-03-31 # https://whattrainisitnow.com/release/?version=esr
-    latest: "115.46.0"
-    latestReleaseDate: 2026-11-24
+    latest: "115.47.0"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "114"
     releaseDate: 2023-06-06
