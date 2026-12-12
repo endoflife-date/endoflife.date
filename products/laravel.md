@@ -56,7 +56,7 @@ releases:
     releaseDate: 2025-02-24
     eoas: 2026-08-13
     eol: 2027-02-24
-    supportedPhpVersions: "8.2 - 8.6"
+    supportedPhpVersions: "8.2 - 8.5"
     latest: "12.77.0"
     latestReleaseDate: 2026-12-10
 
