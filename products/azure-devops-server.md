@@ -21,9 +21,9 @@ releases:
     releaseDate: 2025-12-09
     eoas: false
     eol: false
-    latest: "Patch 9"
-    latestReleaseDate: 2026-10-13
-    link: https://learn.microsoft.com/azure/devops/server/release-notes/azuredevopsserver#azure-devops-server-patch-9-release-date-october-13-2026
+    latest: "Patch 10"
+    latestReleaseDate: 2026-12-08
+    link: https://learn.microsoft.com/azure/devops/server/release-notes/azuredevopsserver#azure-devops-server-patch-10-release-date-december-8-2026
 
   - releaseCycle: "2022.2"
     releaseLabel: "2022 Update 2"
