@@ -138,9 +138,8 @@ releases:
 
 - [**Long-Term-Support (LTS)**](https://developer.hashicorp.com/vault/docs/enterprise/support)
   releases offered extended maintenance for select **Vault Enterprise** 1.x releases (1.16 and 1.19).
-  Maintenance for 1.19 and 1.21 Enterprise ends on April 30, 2027.
 
-- Starting with 2.0 (April 2026), Vault Enterprise follows the IBM Support Cycle-2 (SC2) model
+- Starting with 2.0, Vault Enterprise follows the IBM Support Cycle-2 (SC2) model
   instead of LTS: 2 years of base support, 1 year of critical extended support, and 3 years of
   sustained support without new fixes.
 
