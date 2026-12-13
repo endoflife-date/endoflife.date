@@ -134,8 +134,8 @@ releases:
 
 > The [IBM Semeru Runtimes](https://developer.ibm.com/languages/java/semeru-runtimes/) are free
 > production-ready binaries built with the OpenJDK class libraries and the Eclipse OpenJ9 JVM.
-> Release builds [pass the full suite of open tests that are available from the Eclipse AQAvit
-> project](https://developer.ibm.com/blogs/semeru-runtime-quality-you-can-depend-on/).
+> LTS release builds are listed on the [Adoptium Marketplace](https://adoptium.net/marketplace/),
+> which requires them to [pass the Eclipse AQAvit quality verification suite](https://adoptium.net/docs/marketplace-policy/).
 
 IBM Semeru Runtimes builds are available for LTS as well as non-LTS (feature) JDK releases. Only the
 latest feature release is maintained; earlier feature releases no longer receive security fixes.
