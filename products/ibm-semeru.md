@@ -31,7 +31,9 @@ auto:
         - '^jdk-(?P<version>[\d\.+]+)_openj9-[\d\.]+$'
       template: "{{version}}"
     - github_releases: ibmruntimes/semeru21-binaries
-      regex: '^jdk-(?P<version>[\d\.+]+)_openj9-[\d\.]+$'
+      regex:
+        - '^jdk-(?P<version>[\d\.+]+)$'
+        - '^jdk-(?P<version>[\d\.+]+)_openj9-[\d\.]+$'
       template: "{{version}}"
     - github_releases: ibmruntimes/semeru22-binaries
       regex: '^jdk-(?P<version>[\d\.+]+)_openj9-[\d\.]+$'
@@ -104,8 +106,8 @@ releases:
     lts: true
     releaseDate: 2023-09-22
     eol: 2031-09-30
-    latest: "21.0.10+7.1"
-    latestReleaseDate: 2026-02-26
+    latest: "21.0.13.0"
+    latestReleaseDate: 2026-10-28
 
   - releaseCycle: "17"
     lts: true
@@ -135,8 +137,8 @@ releases:
 > Release builds [pass the full suite of open tests that are available from the Eclipse AQAvit
 > project](https://developer.ibm.com/blogs/semeru-runtime-quality-you-can-depend-on/).
 
-IBM Semeru Runtimes builds are available for LTS as well as non-LTS JDK releases, but only LTS
-builds are supported.
+IBM Semeru Runtimes builds are available for LTS as well as non-LTS (feature) JDK releases. Only the
+latest feature release is maintained; earlier feature releases no longer receive security fixes.
 
 The LTS release cadence is currently one release every 2 years, supported until the upstream OpenJDK
 maintenance ends (at least 2 years, but usually much more). Security updates and bug fixes are
