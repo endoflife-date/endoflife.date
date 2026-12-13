@@ -5,7 +5,7 @@ category: lang
 tags: java-runtime
 permalink: /jruby
 versionCommand: jruby --version
-releasePolicyLink: https://www.jruby.org/download
+releasePolicyLink: https://www.jruby.org/2026/04/21/jruby-10-1-0-0.html#new-policy-for-eol-and-lts-releases
 changelogTemplate: "https://github.com/jruby/jruby/releases/tag/__LATEST__"
 eolColumn: Support
 
@@ -31,7 +31,7 @@ auto:
       template: "{{major}}.{{minor}}.{{patch}}.{{tiny}}"
 
 # Provide a new LTS baseline release every two years, starting in spring of 2027
-# Eol(x) = in_last_3_cycle ?  false  :  latestReleaseDate(x)
+# Eol(x) = date the JRuby team announces EOL, else latestReleaseDate(x) once releases stop
 # LTS Eol(x) = releaseDate(x)+2 years (starting with 2027)
 releases:
   - releaseCycle: "10.1"
@@ -55,7 +55,7 @@ releases:
     releaseDate: 2022-11-23
     minJavaVersion: "8"
     supportedRubyVersion: "3.1"
-    eol: false
+    eol: 2026-04-21 # "soft" EOL with the 10.1 release (https://www.jruby.org/2026/04/21/jruby-10-1-0-0.html)
     latest: "9.4.16.1"
     latestReleaseDate: 2026-12-03
 
@@ -95,8 +95,11 @@ releases:
 
 > [JRuby](https://www.jruby.org/) is a high-performance, stable, fully threaded Java implementation of the Ruby programming language.
 
-JRuby does not publish a formal end-of-life policy.
-In practice, the JRuby team typically focuses maintenance on the most recent major release line,
-with occasional patch releases for the previous line while users migrate.
+JRuby provides a new LTS release every two years, starting in spring 2027. Releases in the
+alternating years are edge or development versions without LTS guarantees. JRuby 10.0 is the
+current LTS release, supported until April 2028.
+
+JRuby 9.4 has been in "soft" EOL since the 10.1 release: it no longer gets regular releases,
+only sponsored and security releases.
 
 Each major JRuby version targets a specific [Ruby MRI language level](https://www.jruby.org/download) documented in the table above.
