@@ -11,10 +11,19 @@ eolColumn: End of Support Life
 
 auto:
   methods:
+    - json_releases: https://portal.nutanix.com/api/v1/eol/find?type=FILES
+      selector: "$.contents[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>(pc\.)?[1-9]\d*\.\d+)$'
+        releaseDate: "$.GENERAL_AVAILABILITY"
+        eoas: "$.END_OF_MAINTENANCE"
+        eol: "$.END_OF_SUPPORT_LIFE"
     - json_versions: https://portal.nutanix.com/api/v1/eol/find?type=FILES
-      selector: '$.contents[*]'
-      name: '$.version'
-      date: '$.GENERAL_AVAILABILITY'
+      selector: "$.contents[*]"
+      name: "$.version"
+      date: "$.GENERAL_AVAILABILITY"
 
 # Releases can be found on https://portal.nutanix.com/page/documents/eol/list?type=files.
 releases:
@@ -115,7 +124,6 @@ releases:
     eol: 2020-10-31
     latest: "3.5.6"
     latestReleaseDate: 2019-12-15
-
 ---
 
 > [Nutanix Files](https://www.nutanix.com/uk/products/files) is a simple, scalable and smart
