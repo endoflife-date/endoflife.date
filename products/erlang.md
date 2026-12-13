@@ -132,8 +132,9 @@ of its principles with a two to four parts version number, `<Major>.<Minor>.<Pat
 
 More information about the versioning scheme can be found in the [Erlang/OTP documentation](https://www.erlang.org/doc/system/versions.html#version-scheme).
 
-The release policy is not documented, but looking at the latest releases, it seems that a new major
-version is released every year in May and supported for approximately 3 years.
+A new major version is released every year in May. Erlang/OTP
+[only supports the last 3 OTP releases](https://github.com/erlang/otp/blob/master/SECURITY.md#supported-versions)
+with security updates and patches.
 
 According to [Erlang/OTP's support policy](https://www.erlang.org/doc/system/misc.html),
 bugs are in general only fixed on the latest release, and new features are introduced in the
