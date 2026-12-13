@@ -19,6 +19,7 @@ auto:
   methods:
     - git: https://github.com/openwrt/openwrt.git
     - release_table: https://openwrt.org/docs/guide-developer/security#support_status
+      disabled: true # source is protected by Anubis bot protection
       fields:
         releaseCycle: "Version"
         releaseDate: "Initial Release"
