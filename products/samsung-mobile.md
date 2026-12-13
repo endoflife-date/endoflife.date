@@ -59,14 +59,14 @@ releases:
 
   - releaseCycle: "galaxy-m08"
     releaseLabel: "Galaxy M08"
-    releaseDate: 2026-10-01 # https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m08-silver-64gb-sm-m085fzsdins/
+    releaseDate: 2026-10-08 # https://www.gsmarena.com/samsung_galaxy_m08-14987.php
     eoas: 2032-09-30 # 6 generations of OS upgrades - https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m08-silver-64gb-sm-m085fzsdins/
     eol: 2032-09-30 # https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m08-silver-64gb-sm-m085fzsdins/
     link: https://doc.samsungmobile.com/SM-M085F/INS/doc.html
 
   - releaseCycle: "galaxy-f08"
     releaseLabel: "Galaxy F08"
-    releaseDate: 2026-10-01 # https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/
+    releaseDate: 2026-10-08 # https://www.gsmarena.com/samsung_galaxy_f08-14988.php
     eoas: 2032-09-30 # 6 generations of OS upgrades - https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/
     eol: 2032-09-30 # https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/
     link: https://doc.samsungmobile.com/SM-E085F/INS/doc.html
