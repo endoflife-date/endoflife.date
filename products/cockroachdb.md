@@ -19,29 +19,32 @@ identifiers:
 auto:
   methods:
     - git: https://github.com/cockroachdb/cockroach.git
-    - release_table: https://www.cockroachlabs.com/docs/releases/release-support-policy#1
+    - release_table: https://docs.cockroachlabs.com/docs/releases
       render_javascript: true
       render_javascript_wait_until: networkidle
       fields:
         releaseCycle:
-          column: "Major Version"
-          regex: '^v?(?P<value>\d+\.\d+).*$'
+          column: "Patch Versions"
+          regex: '^v?(?P<value>\d+\.\d+)\.(?:0\+|0 - .+)$'
         releaseDate: "Initial Release"
         eoas: "Maintenance Support ends"
-        eol: "Assistance Support ends"
-    - release_table: https://www.cockroachlabs.com/docs/releases/release-support-policy#2
+        eol:
+          column: "Assistance Support ends"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+    - release_table: https://docs.cockroachlabs.com/docs/releases
       render_javascript: true
       render_javascript_wait_until: networkidle
       fields:
         releaseCycle:
-          column: "Major Version"
-          regex: '^v?(?P<value>\d+\.\d+).*$'
+          column: "Patch Versions"
+          regex: '^v?(?P<value>\d+\.\d+)\.(?:0\+|0 - .+)$'
         releaseDate: "Initial Release"
         eoas: "Maintenance Support ended"
-        eol: "Assistance Support ended"
-    # LTS rows (e.g. "24.1.6+") share their "Major Version" with the GA rows, so they are processed last to override
-    # eoas and eol, and to record when LTS started.
-    - release_table: https://www.cockroachlabs.com/docs/releases/release-support-policy#3
+        eol:
+          column: "Assistance Support ended"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+    # LTS rows are processed last so they override support dates for the GA row of the same major version.
+    - release_table: https://docs.cockroachlabs.com/docs/releases
       render_javascript: true
       render_javascript_wait_until: networkidle
       fields:
@@ -50,8 +53,10 @@ auto:
           regex: '^v?(?P<value>\d+\.\d+)\.[1-9]\d*\+$'
         lts: "Initial Release"
         eoas: "Maintenance Support ends"
-        eol: "Assistance Support ends"
-    - release_table: https://www.cockroachlabs.com/docs/releases/release-support-policy#4
+        eol:
+          column: "Assistance Support ends"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+    - release_table: https://docs.cockroachlabs.com/docs/releases
       render_javascript: true
       render_javascript_wait_until: networkidle
       fields:
@@ -60,7 +65,9 @@ auto:
           regex: '^v?(?P<value>\d+\.\d+)\.[1-9]\d*\+$'
         lts: "Initial Release"
         eoas: "Maintenance Support ended"
-        eol: "Assistance Support ended"
+        eol:
+          column: "Assistance Support ended"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
 
 # For LTS Releases
 # eoas(x) = lts(x)+1y
