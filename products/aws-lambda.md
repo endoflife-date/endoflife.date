@@ -22,6 +22,20 @@ auto:
 # The custom script will only detect new releases and update support and eol dates based on dates found on https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html.
 # The release dates must be retrieved from announcement blog posts on https://aws.amazon.com/blogs/compute/category/compute/aws-lambda/.
 releases:
+  - releaseCycle: "nodejs26.x"
+    releaseLabel: Node.js 26
+    releaseDate: 2026-11-20
+    eoas: 2029-04-30
+    eol: 2029-07-01
+    link: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-nodejs-26/
+
+  - releaseCycle: "python3.15"
+    releaseLabel: Python 3.15
+    releaseDate: 2026-11-20
+    eoas: 2029-06-30
+    eol: 2029-08-31
+    link: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-python-315/
+
   - releaseCycle: "java17.al2023"
     releaseLabel: Java 17 (AL2023)
     releaseDate: 2026-07-31
