@@ -79,7 +79,7 @@ auto:
 releases:
   - releaseCycle: "27"
     releaseDate: 2026-09-22
-    eol: 2027-03-23 # expected 28 release date (see https://www.java.com/releases/)
+    eol: 2027-03-09 # expected JDK 28 GA (https://openjdk.org/projects/jdk/28/)
     latest: "27.0.1.1+4"
     latestReleaseDate: 2026-11-18
 
