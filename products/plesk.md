@@ -16,7 +16,14 @@ eolColumn: Support
 
 auto:
   methods:
-    - plesk: https://docs.plesk.com/release-notes/obsidian/change-log
+    - xml_versions: https://docs.plesk.com/en/release-notes/
+      features: html5lib
+      selector: 'h2[id^="plesk-obsidian-"], h2[id^="plesk-onyx-"]'
+      name:
+        selector: ':scope'
+        regex: '^Plesk (?:Obsidian|Onyx) (?P<value>\d+(?:\.\d+)+)(?: Update (?P<update>\d+))?\s*#?$'
+        template: "{{value}}{% if update %}.{{update}}{% endif %}"
+      date: ':scope + p'
 
 identifiers:
   - purl: pkg:docker/plesk/plesk
