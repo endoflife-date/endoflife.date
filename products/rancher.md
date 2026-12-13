@@ -34,6 +34,13 @@ auto:
 
 # Support and EOL dates can be found on https://www.suse.com/lifecycle#suse-rancher-prime
 releases:
+  - releaseCycle: "2.16"
+    releaseDate: 2026-11-30
+    eoas: false # not announced yet
+    eol: false # not announced yet
+    latest: "2.16.0"
+    latestReleaseDate: 2026-11-30
+
   - releaseCycle: "2.15"
     releaseDate: 2026-08-27
     eoas: 2027-02-27
