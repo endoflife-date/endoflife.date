@@ -42,15 +42,15 @@ releases:
   - releaseCycle: "0.65"
     releaseDate: 2026-10-12
     eol: 2027-01-01
-    latest: "0.65.9.3"
-    latestReleaseDate: 2026-12-10
+    latest: "0.65.9.4"
+    latestReleaseDate: 2026-12-11
 
   - releaseCycle: "0.64"
     lts: true
     releaseDate: 2026-09-16
     eol: 2027-12-01
-    latest: "0.64.11.1"
-    latestReleaseDate: 2026-12-07
+    latest: "0.64.11.2"
+    latestReleaseDate: 2026-12-11
 
   - releaseCycle: "0.63"
     releaseDate: 2026-07-07
