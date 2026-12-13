@@ -6,11 +6,11 @@ tags: linux-distribution
 iconSlug: truenas
 permalink: /truenas
 versionCommand: cat /etc/os-release
-releasePolicyLink: https://www.truenas.com/docs/softwarestatus/
+releasePolicyLink: https://www.truenas.com/docs/software-status/
 
 auto:
   methods:
-    - xml_versions: https://www.truenas.com/docs/softwarestatus/
+    - xml_versions: https://www.truenas.com/docs/software-status/
       features: html5lib
       selector: "div.major-version-content.truenas-downloads-major-version-content dt"
       name:
@@ -71,7 +71,6 @@ releases:
     link: https://www.truenas.com/docs/scale/23.10/gettingstarted/scalereleasenotes/
     latest: "23.10.2"
     latestReleaseDate: 2024-02-22
-
 ---
 
 > [TrueNAS](https://www.truenas.com/) is a family of enterprise network-attached storage (NAS)
