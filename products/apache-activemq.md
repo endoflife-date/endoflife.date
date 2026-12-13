@@ -35,19 +35,19 @@ releases:
 
   - releaseCycle: "6.3"
     releaseDate: 2026-07-24
-    eol: false # still listed on https://github.com/apache/activemq-website/blame/main/src/_data/current_releases.yml
+    eol: false # listed as Active on https://activemq.apache.org/components/classic/download/
     latest: "6.3.3"
     latestReleaseDate: 2026-10-22
 
   - releaseCycle: "6.2"
     releaseDate: 2025-11-09
-    eol: false # still listed on https://github.com/apache/activemq-website/blame/main/src/_data/current_releases.yml
+    eol: 2026-08-10 # https://github.com/apache/activemq-website/commit/6a25a976902a7f1ce63ef299d9c269a6cbd498f5
     latest: "6.2.10"
     latestReleaseDate: 2026-09-22
 
   - releaseCycle: "5.19"
     releaseDate: 2025-03-07
-    eol: false # still listed on https://github.com/apache/activemq-website/blame/main/src/_data/current_releases.yml
+    eol: false # listed as Active on https://activemq.apache.org/components/classic/download/
     latest: "5.19.12"
     latestReleaseDate: 2026-10-22
 
