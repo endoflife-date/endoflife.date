@@ -96,10 +96,9 @@ releases:
 > [JRuby](https://www.jruby.org/) is a high-performance, stable, fully threaded Java implementation of the Ruby programming language.
 
 JRuby provides a new LTS release every two years, starting in spring 2027. Releases in the
-alternating years are edge or development versions without LTS guarantees. JRuby 10.0 is the
-current LTS release, supported until April 2028.
+alternating years are edge or development versions without LTS guarantees.
 
-JRuby 9.4 has been in "soft" EOL since the 10.1 release: it no longer gets regular releases,
+Release lines that reach end-of-life enter a "soft" EOL: they no longer get regular releases,
 only sponsored and security releases.
 
 Each major JRuby version targets a specific [Ruby MRI language level](https://www.jruby.org/download) documented in the table above.
