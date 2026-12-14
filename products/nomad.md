@@ -29,7 +29,7 @@ auto:
 releases:
   - releaseCycle: "2.1"
     releaseDate: 2026-10-27
-    eol: false
+    eol: 2028-04-30 # October modifications share the April version's lifecycle
     latest: "2.1.1"
     latestReleaseDate: 2026-10-29
 
@@ -124,11 +124,7 @@ releases:
 > [Hashicorp Nomad](https://developer.hashicorp.com/nomad) is a simple and flexible workload orchestrator to
 > deploy and manage containers and non-containerized applications across on-prem and clouds at scale.
 
-Generally Available (GA) releases of active products are supported for up to two (2) years. Eligible
-code-fixes and hot-fixes are provided via a new minor release (Z) on top of the latest "major
-release" branch, for up to two (2) releases from the most current major release.
-
-A major release is identified by a change in the first (X) or second (Y) digit in the following
-versioning nomenclature: `Version X.Y.Z.`
-
-Hashicorp uses the same support period and EoL Policy for all its products.
+Starting with 2.0, [Nomad Community Edition](https://developer.hashicorp.com/nomad/docs/ce-license-support)
+receives important security and bug-fix backports during a two-year base support period. The April
+version starts the support period. The October modification and monthly fixes share that lifecycle.
+Enterprise customers can purchase additional support after the base period ends.
