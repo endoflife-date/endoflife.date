@@ -100,8 +100,8 @@ releases:
     lts: 2026-09-23
     eoas: 2027-09-23
     eol: 2028-09-23
-    latest: "26.2.13"
-    latestReleaseDate: 2026-12-02
+    latest: "26.2.14"
+    latestReleaseDate: 2026-12-05
 
   - releaseCycle: "26.1"
     releaseDate: 2026-02-02
@@ -115,8 +115,8 @@ releases:
     lts: 2026-05-03
     eoas: 2027-05-03
     eol: 2028-05-03
-    latest: "25.4.22"
-    latestReleaseDate: 2026-12-02
+    latest: "25.4.23"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "25.3"
     releaseDate: 2025-08-04
@@ -130,8 +130,8 @@ releases:
     lts: 2025-12-17
     eoas: 2026-12-17
     eol: 2027-12-17
-    latest: "25.2.30"
-    latestReleaseDate: 2026-12-01
+    latest: "25.2.31"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "25.1"
     releaseDate: 2025-02-18

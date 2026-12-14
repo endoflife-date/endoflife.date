@@ -117,7 +117,7 @@ releases:
 
   - releaseCycle: "5.19"
     releaseDate: 2020-12-16
-    eoas: 2021-05-31
+    eoas: 2021-05-30
     eol: 2021-08-31
     latest: "5.19.2"
     latestReleaseDate: 2021-04-27
@@ -184,7 +184,7 @@ releases:
   - releaseCycle: "5.6"
     releaseDate: 2018-04-16
     eoas: 2018-07-31
-    eol: 2018-10-31
+    eol: 2018-10-30
     latest: "5.6.2"
     latestReleaseDate: 2018-07-18
 
@@ -195,6 +195,7 @@ releases:
     lts: true
     latest: "5.5.9.5"
     latestReleaseDate: 2019-08-08
+
 ---
 
 > [Nutanix AOS](https://www.nutanixbible.com/4a-book-of-aos-architecture.html) is an operating system

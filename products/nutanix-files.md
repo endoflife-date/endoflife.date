@@ -44,7 +44,7 @@ releases:
   - releaseCycle: "5.2"
     releaseDate: 2025-07-30
     eoas: 2026-05-31
-    eol: 2027-01-31
+    eol: 2027-01-30
     latest: "5.2.1.2"
     latestReleaseDate: 2026-06-02
 
@@ -124,6 +124,7 @@ releases:
     eol: 2020-10-31
     latest: "3.5.6"
     latestReleaseDate: 2019-12-15
+
 ---
 
 > [Nutanix Files](https://www.nutanix.com/uk/products/files) is a simple, scalable and smart
