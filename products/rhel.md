@@ -55,12 +55,22 @@ releases:
     latest: "10.3"
     latestReleaseDate: 2026-11-10
 
-  - releaseCycle: "10.2"
+  - releaseCycle: "10.3"
     outOfOrder: true
-    releaseDate: 2026-05-19
+    releaseDate: 2026-11-10
     eoas: false
     eol: false
-    eoes: false
+    latest: "10.3"
+    latestReleaseDate: 2026-11-10
+    link: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/10.3_release_notes/index
+
+  - releaseCycle: "10.2"
+    outOfOrder: true
+    releaseLabel: "10.2 (E4S)"
+    releaseDate: 2026-05-19
+    eoas: 2026-11-10
+    eol: 2026-11-10
+    eoes: 2030-05-31
     latest: "10.2"
     latestReleaseDate: 2026-05-19
     link: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/10.2_release_notes/index
@@ -94,12 +104,22 @@ releases:
     latest: "9.9"
     latestReleaseDate: 2026-11-10
 
-  - releaseCycle: "9.8"
+  - releaseCycle: "9.9"
     outOfOrder: true
-    releaseDate: 2026-05-19
+    releaseDate: 2026-11-10
     eoas: false
     eol: false
-    eoes: false
+    latest: "9.9"
+    latestReleaseDate: 2026-11-10
+    link: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/9.9_release_notes/index
+
+  - releaseCycle: "9.8"
+    outOfOrder: true
+    releaseLabel: "9.8 (EUS, E4S)"
+    releaseDate: 2026-05-19
+    eoas: 2026-11-10
+    eol: 2028-05-31
+    eoes: 2030-05-31
     latest: "9.8"
     latestReleaseDate: 2026-05-19
     link: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/9.8_release_notes/index
