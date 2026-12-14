@@ -83,7 +83,7 @@ releases:
   - releaseCycle: "12"
     releaseDate: 2018-09-17
     eoas: 2019-09-24 # releaseDate(13)
-    eol: 2019-09-24 # releaseDate(13)
+    eol: 2026-01-26
     latest: "12.5.8"
     latestReleaseDate: 2026-01-26
     link: https://developer.apple.com/documentation/ios-ipados-release-notes/ios-12-release-notes
