@@ -40,7 +40,7 @@ releases:
     eoas: 2027-06-10 # 6 months bug & security fixes (documented under https://www.drupal.org/about/core/policies/core-release-cycles/release-process-overview#s-minor-versions)
     eol: 2027-08-18 # https://www.drupal.org/about/core/policies/core-release-cycles/schedule
     latest: "11.5.0"
-    latestReleaseDate: 2026-12-10
+    latestReleaseDate: 2026-12-11
 
   - releaseCycle: "11.4"
     releaseDate: 2026-07-01

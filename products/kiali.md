@@ -94,8 +94,8 @@ releases:
     eol: 2026-12-31
     supportedIstioVersions: "1.28 - 1.30"
     ossmVersion: "3.4"
-    latest: "2.27.3"
-    latestReleaseDate: 2026-08-26
+    latest: "2.27.7"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "2.26"
     releaseDate: 2026-05-11
@@ -130,8 +130,8 @@ releases:
     eol: 2026-10-31
     supportedIstioVersions: "1.27 - 1.29"
     ossmVersion: "3.3"
-    latest: "2.22.9"
-    latestReleaseDate: 2026-08-26
+    latest: "2.22.13"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "2.21"
     releaseDate: 2026-01-26
@@ -166,8 +166,8 @@ releases:
     eol: 2026-07-01
     supportedIstioVersions: "1.26 - 1.28"
     ossmVersion: "3.2"
-    latest: "2.17.13"
-    latestReleaseDate: 2026-08-18
+    latest: "2.17.17"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "2.16"
     releaseDate: 2025-09-22
@@ -209,8 +209,8 @@ releases:
     eol: 2025-12-22
     supportedIstioVersions: "1.24 - 1.26"
     ossmVersion: "3.1"
-    latest: "2.11.16"
-    latestReleaseDate: 2026-08-18
+    latest: "2.11.20"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "2.10"
     releaseDate: 2025-05-19
@@ -259,8 +259,8 @@ releases:
     eol: 2025-06-24
     supportedIstioVersions: "1.22 - 1.24"
     ossmVersion: "3.0"
-    latest: "2.4.22"
-    latestReleaseDate: 2026-08-18
+    latest: "2.4.25"
+    latestReleaseDate: 2026-10-07
 
   - releaseCycle: "2.3"
     releaseDate: 2024-12-23
@@ -304,6 +304,7 @@ releases:
     ossmVersion: "2.5 - 2.6"
     latest: "1.73.33"
     latestReleaseDate: 2026-06-18
+
 ---
 
 > [Kiali](https://kiali.io/) is a console for Istio service mesh. Kiali can be quickly installed

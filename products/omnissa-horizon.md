@@ -98,8 +98,8 @@ releases:
 
   - releaseCycle: "8.2312"
     releaseDate: 2024-01-23
-    eol: 2027-01-23
-    technicalGuidance: 2028-01-23
+    eol: 2027-04-23
+    technicalGuidance: 2028-04-23
     lts: true
     latest: "8.2312.2"
     latestReleaseDate: 2025-11-02
@@ -224,6 +224,7 @@ releases:
     latest: "7.13.3"
     latestReleaseDate: 2023-03-21
     link: null
+
 ---
 
 > [Omnissa Horizon](https://www.omnissa.com/products/horizon-8/) (earlier VMWare Horizon)
