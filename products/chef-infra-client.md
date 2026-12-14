@@ -105,5 +105,4 @@ releases:
 Chef Infra Client follows a [Long-Term Support (LTS) model](https://www.chef.io/blog/long-term-support-progress-chef-providing-stability).
 The current LTS major version is Generally Available and receives bug and security fixes. The
 previous major version is deprecated: it no longer gets scheduled releases, but Chef may still ship
-a release for a critical defect or security vulnerability until its end-of-life date. Support
-status and end-of-life dates are listed on the [Chef supported versions page](https://docs.chef.io/versions/#versions-and-status).
+a release for a critical defect or security vulnerability until its end-of-life date.

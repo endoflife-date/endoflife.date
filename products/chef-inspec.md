@@ -82,5 +82,4 @@ releases:
 The latest major version of Chef InSpec is Generally Available and receives bug and security fixes.
 Older major versions that are still listed are deprecated: they no longer get scheduled releases,
 but Chef may still ship a release for a critical defect or security vulnerability until their
-end-of-life date. Support status and end-of-life dates are listed on the
-[Chef supported versions page](https://docs.chef.io/versions/#supported-commercial-distributions).
+end-of-life date.

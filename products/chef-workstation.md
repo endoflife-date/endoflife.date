@@ -85,5 +85,4 @@ releases:
 Chef Workstation major versions are named after the year they were first released. The latest major
 version is Generally Available and receives bug and security fixes. The previous major version is
 deprecated: it no longer gets scheduled releases, but Chef may still ship a release for a critical
-defect or security vulnerability until its end-of-life date. Support status and end-of-life dates
-are listed on the [Chef supported versions page](https://docs.chef.io/versions/#supported-commercial-distributions).
+defect or security vulnerability until its end-of-life date.
