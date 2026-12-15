@@ -1,5 +1,5 @@
 ---
-title: SFTPGo
+title: SFTPGo (OpenSource)
 addedAt: 2026-12-01
 category: server-app
 permalink: /sftpgo
@@ -20,6 +20,8 @@ releases:
 
 > [SFTPGo](https://sftpgo.com) is a full-featured and highly configurable event-driven file transfer solution.
 > It supports SFTP, HTTP/S, FTP/S and WebDAV, with local, S3, GCS, Azure Blob and SFTP storage backends.
+
+This page covers only the open-source (community) edition of SFTPGo. The enterprise/on-premises offering is out of scope here; see https://sftpgo.com/on-premises for details.
 
 SFTPGo follows a feature-driven release cycle with no fixed interval between releases and no LTS versions.
 Per its [security policy](https://github.com/drakkan/sftpgo/blob/main/SECURITY.md), only the latest stable
