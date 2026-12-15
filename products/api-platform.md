@@ -33,8 +33,8 @@ releases:
     releaseDate: 2026-09-16
     eoas: 2026-09-16
     eol: false
-    latest: "4.4.11"
-    latestReleaseDate: 2026-12-04
+    latest: "4.4.12"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "4.3"
     releaseDate: 2026-03-13

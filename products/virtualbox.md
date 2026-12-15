@@ -32,7 +32,7 @@ releases:
     releaseDate: 2025-08-14
     eol: false
     latest: "7.2.22"
-    latestReleaseDate: 2026-10-20
+    latestReleaseDate: 2026-12-13
 
   - releaseCycle: "7.1"
     releaseDate: 2024-09-09
