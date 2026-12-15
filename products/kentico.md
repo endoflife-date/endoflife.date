@@ -1,38 +1,60 @@
 ---
-title: Xperience by Kentico
+title: Kentico
 addedAt: 2026-12-03
 category: server-app
 tags: dotnet-runtime
 iconSlug: kentico
-permalink: /xperience-by-kentico
+permalink: /kentico
 alternate_urls:
+  - /xperience-by-kentico
   - /xbyk
   - /kentico-xperience
+  - /kentico-xperience-13
+  - /kentico-cms
 versionCommand: dotnet list package --include-transitive
-releasePolicyLink: https://docs.kentico.com/documentation/developers-and-admins/installation/support-policy
+releasePolicyLink: https://kentico.com/services/support/support-lifecycle
+releaseLabel: "Xperience by Kentico __RELEASE_CYCLE__"
 eolColumn: Support
 latestColumn: Latest hotfix
 
 identifiers:
   - purl: pkg:nuget/Kentico.Xperience.Core
+  - purl: pkg:nuget/Kentico.Xperience.Libraries
+  - purl: pkg:nuget/Kentico.Libraries
   - cpe: cpe:/a:kentico:xperience
   - cpe: cpe:2.3:a:kentico:xperience
 
-# Each Refresh is tracked as a release cycle, because each Refresh has its own support status.
-# Hotfixes share the support end date of their Refresh.
+# This page covers two products that use the same CPE and do not share version numbers:
+# - Xperience by Kentico (29.0 and newer), where each Refresh is tracked as a release cycle,
+#   because each Refresh has its own support status. Hotfixes share the support end date of their
+#   Refresh.
+# - Kentico CMS and Kentico Xperience (9 to 13), where each major version is a release cycle.
 #
-# Support end dates come from the table on
+# Xperience by Kentico support end dates come from the table on
 # https://docs.kentico.com/documentation/developers-and-admins/installation/support-policy .
 # Release dates are based on the NuGet publish dates (UTC) of the Kentico.Xperience.Core package:
 # releaseDate is the publish date of the Refresh's first version (x.y.0), and latestReleaseDate is
 # the publish date of its latest hotfix.
 # 30.7 is not listed: its only version (30.7.0) is unlisted on NuGet.
+#
+# Support end dates for 9 to 13 come from the table on
+# https://kentico.com/services/support/support-lifecycle . Release dates are the NuGet publish dates
+# (UTC) of the first x.0.0 version of the main package (Kentico.Xperience.Libraries for 13,
+# Kentico.Libraries for 9 to 12), and latest is the last hotfix published there. Versions 8 and
+# older are not listed: they predate the NuGet packages, so there is no reliable release date for
+# them.
 releases:
+  - releaseCycle: "32.0"
+    releaseDate: 2026-12-10
+    eol: 2028-10-31
+    latest: "32.0.1"
+    latestReleaseDate: 2026-12-14
+
   - releaseCycle: "31.11"
     releaseDate: 2026-11-26
     eol: 2028-10-31
-    latest: "31.11.0"
-    latestReleaseDate: 2026-11-26
+    latest: "31.11.1"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "31.10"
     releaseDate: 2026-10-22
@@ -219,10 +241,49 @@ releases:
     eol: 2025-10-31
     latest: "29.0.3"
     latestReleaseDate: 2024-05-09
+
+  - releaseCycle: "13"
+    releaseLabel: "Kentico Xperience 13"
+    releaseDate: 2020-10-27
+    eol: 2026-12-31
+    latest: "13.0.219"
+    latestReleaseDate: 2026-12-03
+
+  # Kentico gives two dates for 12: end of 2022 for MVC sites and end of 2023 for Portal Engine sites.
+  - releaseCycle: "12"
+    releaseLabel: "Kentico 12"
+    releaseDate: 2018-11-27
+    eol: 2023-12-31
+    latest: "12.0.103"
+    latestReleaseDate: 2023-07-03
+
+  - releaseCycle: "11"
+    releaseLabel: "Kentico 11"
+    releaseDate: 2017-12-11
+    eol: 2021-11-30
+    latest: "11.0.49"
+    latestReleaseDate: 2019-04-26
+
+  - releaseCycle: "10"
+    releaseLabel: "Kentico 10"
+    releaseDate: 2016-12-01
+    eol: 2020-10-29
+    latest: "10.0.52"
+    latestReleaseDate: 2019-04-10
+
+  - releaseCycle: "9"
+    releaseLabel: "Kentico 9"
+    releaseDate: 2015-11-25
+    eol: 2018-11-27
+    latest: "9.0.51"
+    latestReleaseDate: 2017-12-15
 ---
 
-> [Xperience by Kentico](https://www.kentico.com/) is a digital experience platform and content
-> management system built on .NET, developed by Kentico.
+> [Kentico](https://www.kentico.com/) is a digital experience platform and content management
+> system built on .NET. Its current product is Xperience by Kentico, which succeeded Kentico
+> Xperience 13.
+
+## Xperience by Kentico
 
 Xperience by Kentico is updated through Refreshes and hotfixes:
 
@@ -253,8 +314,24 @@ compatibility issues.
 Older supported releases do not get support for new versions of third-party dependencies such as
 .NET. Updating to a newer release is required to use them.
 
-Releases older than 29.0 are not listed on this page and are unsupported.
+Xperience by Kentico releases older than 29.0 are not listed on this page and are unsupported. The
+[Xperience by Kentico support policy](https://docs.kentico.com/documentation/developers-and-admins/installation/support-policy)
+has the full details.
 
 The installed version is the version of the `Kentico.Xperience.Core` NuGet package used by the
 project. The [changelog](https://docs.kentico.com/changelog) lists the changes in
 each Refresh and hotfix.
+
+## Kentico Xperience 13 and older
+
+Each major version of Kentico CMS and Kentico Xperience has a fixed end of technical support date.
+After it, Kentico releases no more hotfixes or security fixes. Kentico Xperience 13 gets security
+hotfixes only during 2026, and all support ends on 31 December 2026. Kentico recommends moving to
+Xperience by Kentico.
+
+For version 12, support for sites built with the MVC development model ended at the end of 2022, and
+for sites built with the Portal Engine at the end of 2023.
+
+The installed version is the version of the `Kentico.Xperience.Libraries` NuGet package (13) or the
+`Kentico.Libraries` NuGet package (9 to 12) used by the project. Versions 8 and older are not
+listed on this page and are unsupported.
