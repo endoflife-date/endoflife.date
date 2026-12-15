@@ -48,8 +48,8 @@ releases:
     lts: true
     releaseDate: 2026-05-01
     eol: 2029-05-01
-    latest: "26.0.1.30"
-    latestReleaseDate: 2026-11-26
+    latest: "26.0.1.31"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "14.1"
     releaseDate: 2026-02-28
@@ -67,8 +67,8 @@ releases:
     lts: true
     releaseDate: 2025-09-26
     eol: 2028-09-28
-    latest: "13.5.1.33"
-    latestReleaseDate: 2026-11-26
+    latest: "13.5.1.34"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "13.4"
     releaseDate: 2025-06-27
