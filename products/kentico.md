@@ -13,7 +13,6 @@ alternate_urls:
   - /kentico-cms
 versionCommand: dotnet list package --include-transitive
 releasePolicyLink: https://kentico.com/services/support/support-lifecycle
-releaseLabel: "Xperience by Kentico __RELEASE_CYCLE__"
 eolColumn: Support
 latestColumn: Latest hotfix
 
