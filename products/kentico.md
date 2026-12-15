@@ -44,11 +44,17 @@ identifiers:
 # older are not listed: they predate the NuGet packages, so there is no reliable release date for
 # them.
 releases:
+  - releaseCycle: "32.0"
+    releaseDate: 2026-12-10
+    eol: 2028-10-31
+    latest: "32.0.1"
+    latestReleaseDate: 2026-12-14
+
   - releaseCycle: "31.11"
     releaseDate: 2026-11-26
     eol: 2028-10-31
-    latest: "31.11.0"
-    latestReleaseDate: 2026-11-26
+    latest: "31.11.1"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "31.10"
     releaseDate: 2026-10-22
