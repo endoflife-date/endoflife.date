@@ -45,6 +45,11 @@ auto:
 # eol(x) = releaseDate(x+1) + 3 months (rounded to the end of month)
 # See also https://lists.freebsd.org/archives/freebsd-announce/2024-July/000143.html
 releases:
+  - releaseCycle: "15.2"
+    releaseLabel: "releng/15.2"
+    releaseDate: 2026-12-15
+    eol: 2027-09-30
+
   - releaseCycle: "14.5"
     releaseLabel: "releng/14.5"
     releaseDate: 2026-09-08
