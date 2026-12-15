@@ -32,6 +32,13 @@ auto:
 # eol(x) = eol of the most recent Istio release x was tested against, see
 # https://kiali.io/docs/installation/installation-guide/prerequisites/#version-compatibility.
 releases:
+  - releaseCycle: "2.36"
+    releaseDate: 2026-12-07
+    eol: 2027-06-30
+    supportedIstioVersions: "1.30 - 1.32"
+    latest: "2.36.1"
+    latestReleaseDate: 2026-12-14
+
   - releaseCycle: "2.35"
     releaseDate: 2026-11-15
     eol: 2027-06-30
