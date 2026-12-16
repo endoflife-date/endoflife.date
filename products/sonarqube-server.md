@@ -31,7 +31,6 @@ auto:
 # - eol(x) = releaseDate(x) + 18m
 releases:
   - releaseCycle: "2026.6"
-    lts: false
     releaseDate: 2026-12-10
     eoas: 2027-03-31
     eol: 2027-03-31
