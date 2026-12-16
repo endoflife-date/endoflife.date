@@ -33,8 +33,8 @@ releases:
   - releaseCycle: "3.25"
     releaseDate: 2026-12-03
     eol: 2028-11-01
-    latest: "3.25.0"
-    latestReleaseDate: 2026-12-03
+    latest: "3.25.1"
+    latestReleaseDate: 2026-12-15
     link: https://alpinelinux.org/posts/alpine-3.25.0-released/
 
   - releaseCycle: "3.24"

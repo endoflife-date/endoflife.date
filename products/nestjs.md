@@ -26,15 +26,15 @@ releases:
     releaseDate: 2026-08-27
     eoas: false
     eol: false
-    latest: "12.6.3"
-    latestReleaseDate: 2026-11-26
+    latest: "12.7.0"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "11"
     releaseDate: 2025-01-16
     eoas: 2026-08-27
     eol: false
-    latest: "11.2.12"
-    latestReleaseDate: 2026-11-25
+    latest: "11.2.13"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "10"
     releaseDate: 2023-06-15

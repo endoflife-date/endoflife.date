@@ -39,8 +39,8 @@ releases:
     releaseDate: 2023-12-18
     eoas: 2026-11-23
     eol: 2027-11-23 # https://matomo.org/faq/on-premise/matomo-long-term-support-lts/
-    latest: "5.14.3"
-    latestReleaseDate: 2026-11-17
+    latest: "5.14.4"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "4"
     releaseDate: 2020-11-24
