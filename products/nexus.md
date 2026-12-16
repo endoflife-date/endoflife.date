@@ -45,6 +45,13 @@ auto:
 # eol(x) = releaseDate(x) + 18 months
 # Dates can also be found on https://help.sonatype.com/en/sonatype-nexus-repository-3-versions-status.html
 releases:
+  - releaseCycle: "3.99"
+    releaseDate: 2026-12-01
+    eoas: 2027-12-01
+    eol: 2028-06-01
+    latest: "3.99.2-01"
+    latestReleaseDate: 2026-12-10
+
   - releaseCycle: "3.98"
     releaseDate: 2026-11-03
     eoas: 2027-11-03

@@ -39,7 +39,7 @@ releases:
     codename: "Daedalus"
     releaseDate: 2023-08-14
     lts: 2026-06-10
-    eol: 2028-06-10
+    eol: 2028-06-30
     latest: "5.0.0"
     latestReleaseDate: 2023-08-15
     link: https://www.devuan.org/os/announce/daedalus-release-announce-2023-08-14
@@ -48,7 +48,7 @@ releases:
     codename: "Chimaera"
     releaseDate: 2021-10-14
     lts: 2024-07-01
-    eol: 2026-08-15
+    eol: 2026-08-31
     latest: "4.0.0"
     latestReleaseDate: 2021-10-14
     link: https://www.devuan.org/os/announce/chimaera-release-announce-2021-10-14
@@ -57,7 +57,7 @@ releases:
     codename: "Beowulf"
     releaseDate: 2020-06-01
     lts: 2022-07-01
-    eol: 2024-06-01
+    eol: 2024-06-30
     latest: "3.1.0"
     latestReleaseDate: 2021-02-15
     link: https://www.devuan.org/os/announce/beowulf-point-release-announce-021421

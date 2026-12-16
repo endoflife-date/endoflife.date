@@ -54,7 +54,7 @@ releases:
 
   - releaseCycle: "3.2"
     releaseDate: 2022-12-25
-    eol: 2026-03-31
+    eol: 2026-04-01
     latest: "3.2.11"
     latestReleaseDate: 2026-03-27
 

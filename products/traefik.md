@@ -46,16 +46,16 @@ releases:
     releaseDate: 2026-11-23
     eoas: false
     eol: false
-    latest: "3.8.1"
-    latestReleaseDate: 2026-12-04
+    latest: "3.8.2"
+    latestReleaseDate: 2026-12-10
     link: https://traefik.io/blog/announcing-traefik-proxy-v3-8
 
   - releaseCycle: "3.7"
     releaseDate: 2026-05-05
     eoas: 2026-11-23
     eol: false # https://doc.traefik.io/traefik/deprecation/releases/
-    latest: "3.7.21"
-    latestReleaseDate: 2026-12-04
+    latest: "3.7.22"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "3.6"
     releaseDate: 2025-11-07
@@ -110,8 +110,8 @@ releases:
     releaseDate: 2024-02-12
     eoas: 2025-04-29
     eol: 2026-09-07
-    latest: "2.11.65"
-    latestReleaseDate: 2026-12-04
+    latest: "2.11.66"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "2.10"
     releaseDate: 2023-04-24

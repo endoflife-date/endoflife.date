@@ -12,10 +12,19 @@ eolColumn: End of Support Life
 
 auto:
   methods:
+    - json_releases: https://portal.nutanix.com/api/v1/eol/find?type=NOS
+      selector: "$.contents[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>(pc\.)?[1-9]\d*\.\d+)$'
+        releaseDate: "$.GENERAL_AVAILABILITY"
+        eoas: "$.END_OF_MAINTENANCE"
+        eol: "$.END_OF_SUPPORT_LIFE"
     - json_versions: https://portal.nutanix.com/api/v1/eol/find?type=NOS
-      selector: '$.contents[*]'
-      name: '$.version'
-      date: '$.GENERAL_AVAILABILITY'
+      selector: "$.contents[*]"
+      name: "$.version"
+      date: "$.GENERAL_AVAILABILITY"
 
 # Releases can be found at https://portal.nutanix.com/page/documents/eol/list?type=aos.
 releases:
@@ -28,8 +37,8 @@ releases:
 
   - releaseCycle: "7.5"
     releaseDate: 2025-12-08
-    eoas: 2027-03-31
-    eol: 2027-12-31
+    eoas: 2027-09-30
+    eol: 2028-06-30
     latest: "7.5.2.6"
     latestReleaseDate: 2026-11-30
 
@@ -108,7 +117,7 @@ releases:
 
   - releaseCycle: "5.19"
     releaseDate: 2020-12-16
-    eoas: 2021-05-31
+    eoas: 2021-05-30
     eol: 2021-08-31
     latest: "5.19.2"
     latestReleaseDate: 2021-04-27
@@ -175,7 +184,7 @@ releases:
   - releaseCycle: "5.6"
     releaseDate: 2018-04-16
     eoas: 2018-07-31
-    eol: 2018-10-31
+    eol: 2018-10-30
     latest: "5.6.2"
     latestReleaseDate: 2018-07-18
 

@@ -43,6 +43,55 @@ auto:
 # IMPORTANT: When adding a new model here, add it to the above regex exclude above
 # IF it is not listed at https://security.samsungmobile.com/workScope.smsb
 releases:
+  - releaseCycle: "w27"
+    releaseLabel: "W27"
+    releaseDate: 2026-10-29 # https://www.sammobile.com/2026/10/29/samsung-launches-w27-galaxy-z-fold-8-ultra-premium-version/
+    eoas: false # unknown
+    eol: false # unknown
+    link: null # unknown
+
+  - releaseCycle: "galaxy-f70-5g"
+    releaseLabel: "Galaxy F70 5G"
+    releaseDate: 2026-10-18 # https://www.notebookcheck.net/Samsung-launches-affordable-5G-phone-with-90Hz-AMOLED-display-50MP-OIS-camera-and-2TB-storage-expansion.1427871.0.html
+    eoas: 2030-10-18 # 4 Android upgrades, 5 years of security updates - https://www.notebookcheck.net/Samsung-launches-affordable-5G-phone-with-90Hz-AMOLED-display-50MP-OIS-camera-and-2TB-storage-expansion.1427871.0.html
+    eol: 2031-10-18 # 4 Android upgrades, 5 years of security updates - https://www.notebookcheck.net/Samsung-launches-affordable-5G-phone-with-90Hz-AMOLED-display-50MP-OIS-camera-and-2TB-storage-expansion.1427871.0.html
+    link: null # unknown
+
+  - releaseCycle: "galaxy-m08"
+    releaseLabel: "Galaxy M08"
+    releaseDate: 2026-10-08 # https://www.gsmarena.com/samsung_galaxy_m08-14987.php
+    eoas: 2032-09-30 # 6 generations of OS upgrades - https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m08-silver-64gb-sm-m085fzsdins/
+    eol: 2032-09-30 # https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m08-silver-64gb-sm-m085fzsdins/
+    link: https://doc.samsungmobile.com/SM-M085F/INS/doc.html
+
+  - releaseCycle: "galaxy-f08"
+    releaseLabel: "Galaxy F08"
+    releaseDate: 2026-10-08 # https://www.gsmarena.com/samsung_galaxy_f08-14988.php
+    eoas: 2032-09-30 # 6 generations of OS upgrades - https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/
+    eol: 2032-09-30 # https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/
+    link: https://doc.samsungmobile.com/SM-E085F/INS/doc.html
+
+  - releaseCycle: "galaxy-a08"
+    releaseLabel: "Galaxy A08"
+    releaseDate: 2026-09-21 # https://news.samsung.com/th/%e0%b8%8b%e0%b8%b1%e0%b8%a1%e0%b8%8b%e0%b8%b8%e0%b8%87-%e0%b8%a2%e0%b8%81%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%aa%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3-2
+    eoas: 2032-09-30 # 6 generations of OS upgrades - https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a08-dark-blue-128gb-sm-a085fdbgmea/
+    eol: 2032-09-30 # https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a08-dark-blue-128gb-sm-a085fdbgmea/
+    link: https://doc.samsungmobile.com/SM-A085F/INS/doc.html
+
+  - releaseCycle: "galaxy-a07s"
+    releaseLabel: "Galaxy A07s"
+    releaseDate: 2026-09-21 # https://news.samsung.com/th/%e0%b8%8b%e0%b8%b1%e0%b8%a1%e0%b8%8b%e0%b8%b8%e0%b8%87-%e0%b8%a2%e0%b8%81%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%aa%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3-2
+    eoas: 2032-08-31 # 6 generations of OS upgrades - https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a07s-light-violet-64gb-sm-a077flvdmea/
+    eol: 2032-08-31 # https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a07s-light-violet-64gb-sm-a077flvdmea/
+    link: https://doc.samsungmobile.com/SM-A077F/XSG/doc.html
+
+  - releaseCycle: "galaxy-a18"
+    releaseLabel: "Galaxy A18"
+    releaseDate: 2026-09-15 # https://news.samsung.com/fr/samsung-annonce-le-galaxy-a18-un-smartphone-dote-dia-qui-accompagne-les-usages-du-quotidien
+    eoas: 2032-10-31 # 6 generations of OS upgrades - https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a18-black-128gb-sm-a185fzkdeub/
+    eol: 2032-10-31 # https://www.samsung.com/ie/smartphones/galaxy-a/galaxy-a18-black-128gb-sm-a185fzkdeub/
+    link: https://doc.samsungmobile.com/SM-A185F/EUX/doc.html
+
   - releaseCycle: "galaxy-s26-fe"
     releaseLabel: "Galaxy S26 FE"
     releaseDate: 2026-09-04 # https://www.sammobile.com/news/samsung-galaxy-s26-fe-price-release-date/

@@ -49,14 +49,14 @@ releases:
   - releaseCycle: "9.0"
     releaseDate: 2026-09-30
     eol: 2031-10-31
-    latest: "9.0.8"
-    latestReleaseDate: 2026-11-11
+    latest: "9.0.9"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "8.3"
     releaseDate: 2026-05-31
     eol: 2029-10-31
-    latest: "8.3.17"
-    latestReleaseDate: 2026-11-11
+    latest: "8.3.18"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "8.2"
     releaseLabel: "8.2 (Rapid Release)"
@@ -76,8 +76,8 @@ releases:
   - releaseCycle: "8.0"
     releaseDate: 2024-10-31
     eol: 2029-10-31
-    latest: "8.0.38"
-    latestReleaseDate: 2026-11-10
+    latest: "8.0.40"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "7.3"
     releaseLabel: "7.3 (Rapid Release)"
@@ -106,8 +106,8 @@ releases:
   - releaseCycle: "7.0"
     releaseDate: 2023-08-31
     eol: 2027-08-31
-    latest: "7.0.48"
-    latestReleaseDate: 2026-11-10
+    latest: "7.0.50"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "6.3"
     releaseLabel: "6.3 (Rapid Release)"

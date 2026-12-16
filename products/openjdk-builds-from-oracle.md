@@ -22,7 +22,7 @@ identifiers:
 releases:
   - releaseCycle: "27"
     releaseDate: 2026-09-15
-    eol: 2027-03-23 # attempted EOL date as per JDK 28 release date on https://www.java.com/releases/
+    eol: 2027-03-09 # expected JDK 28 GA (https://openjdk.org/projects/jdk/28/)
     latest: "27"
     latestReleaseDate: 2026-09-15
 

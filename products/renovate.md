@@ -27,8 +27,8 @@ releases:
   - releaseCycle: "45"
     releaseDate: 2026-11-26
     eol: false
-    latest: "45.23.0"
-    latestReleaseDate: 2026-12-08
+    latest: "45.38.0"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "44"
     releaseDate: 2026-07-29

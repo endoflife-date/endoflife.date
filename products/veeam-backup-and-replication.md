@@ -37,8 +37,8 @@ releases:
     eoas: 2025-11-30
     eol: 2027-02-28
     link: "https://www.veeam.com/kb4420"
-    latest: "12.3.2.4934"
-    latestReleaseDate: 2026-09-29
+    latest: "12.3.2.5029"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "11"
     releaseDate: 2021-02-11

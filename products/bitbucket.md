@@ -39,9 +39,15 @@ auto:
 # Release dates from https://www.atlassian.com/software/bitbucket/download-archives.
 # LTS/EOL dates can be found on https://confluence.atlassian.com/support/atlassian-support-end-of-life-policy-201851003.html
 releases:
+  - releaseCycle: "11.0"
+    releaseDate: 2026-12-08
+    eol: 2028-12-08
+    latest: "11.0.0"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "10.5"
     releaseDate: 2026-09-28
-    eol: false
+    eol: 2028-09-29
     latest: "10.5.2"
     latestReleaseDate: 2026-11-03
 

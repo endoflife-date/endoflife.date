@@ -60,6 +60,7 @@ module EndOfLifeHooks
     'https://dragonwell-jdk.io/': SUPPRESSED_BECAUSE_UNAVAILABLE,
     'https://docs-cortex.paloaltonetworks.com/': SUPPRESSED_BECAUSE_TIMEOUT,
     'https://en.opensuse.org': SUPPRESSED_BECAUSE_403,
+    'https://en-us.support.motorola.com/': SUPPRESSED_BECAUSE_403,
     'https://euro-linux.com': SUPPRESSED_BECAUSE_403,
     'https://ffmpeg.org': SUPPRESSED_BECAUSE_TIMEOUT,
     'https://ftpdocs.broadcom.com/WebInterface/phpdocs/0/MSPSaccount/COMPAT/AllProdDates.HTML': SUPPRESSED_BECAUSE_CONN_FAILED,
@@ -148,7 +149,16 @@ module EndOfLifeHooks
     'https://www.virtualbox.org': SUPPRESSED_BECAUSE_402,
     'https://www.zentyal.com': SUPPRESSED_BECAUSE_403,
   }
-  USER_AGENT = 'Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0'
+  USER_AGENT = 'Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0'
+  URL_CHECK_HEADERS = {
+    'User-Agent' => USER_AGENT,
+    'Accept' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Language' => 'en-US,en;q=0.5',
+    'Sec-Fetch-Dest' => 'document',
+    'Sec-Fetch-Mode' => 'navigate',
+    'Sec-Fetch-Site' => 'none',
+    'Upgrade-Insecure-Requests' => '1',
+  }.freeze
   URL_CHECK_OPEN_TIMEOUT = 6
   URL_CHECK_TIMEOUT = 10
   URL_CHECK_MAX_RETRY = 3
@@ -473,7 +483,8 @@ module EndOfLifeHooks
       retries = 0
       begin
         Jekyll.logger.debug TOPIC, "Checking URL #{url}..."
-        URI.open(url, 'User-Agent' => USER_AGENT, :open_timeout => URL_CHECK_OPEN_TIMEOUT, :read_timeout => URL_CHECK_TIMEOUT) do |response|
+        options = URL_CHECK_HEADERS.merge(:open_timeout => URL_CHECK_OPEN_TIMEOUT, :read_timeout => URL_CHECK_TIMEOUT)
+        URI.open(url, options) do |response|
           Jekyll.logger.debug TOPIC, "URL #{url} successfully checked, response code is #{response.status[0]}"
         end
       rescue OpenURI::HTTPError => e

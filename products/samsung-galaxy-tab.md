@@ -34,6 +34,20 @@ auto:
 # - https://security.samsungmobile.com/workScope.smsb (eol status)
 # - https://doc.samsungmobile.com/ (link - search on Google with "<model> site:doc.samsungmobile.com")
 releases:
+  - releaseCycle: "galaxy-tab-s12-ultra"
+    releaseLabel: "Galaxy Tab S12 Ultra"
+    releaseDate: 2026-10-07 # https://news.samsung.com/us/productivity-powered-galaxy-tab-s12-series-now-available/
+    eoas: 2033-09-30 # 7 OS upgrades - https://www.samsung.com/ie/tablets/galaxy-tab-s/galaxy-tab-s12-ultra-grey-256gb-sm-x940nzareub/
+    eol: 2033-09-30 # https://www.samsung.com/ie/tablets/galaxy-tab-s/galaxy-tab-s12-ultra-grey-256gb-sm-x940nzareub/
+    link: https://doc.samsungmobile.com/SM-X940/EUX/doc.html
+
+  - releaseCycle: "galaxy-tab-s12+"
+    releaseLabel: "Galaxy Tab S12+"
+    releaseDate: 2026-10-07 # https://news.samsung.com/us/productivity-powered-galaxy-tab-s12-series-now-available/
+    eoas: 2033-09-30 # 7 OS upgrades - https://www.samsung.com/ie/tablets/galaxy-tab-s/galaxy-tab-s12-plus-grey-256gb-sm-x840nzareub/
+    eol: 2033-09-30 # https://www.samsung.com/ie/tablets/galaxy-tab-s/galaxy-tab-s12-plus-grey-256gb-sm-x840nzareub/
+    link: https://doc.samsungmobile.com/SM-X840/EUX/doc.html
+
   - releaseCycle: "galaxy-tab-a11+"
     releaseLabel: "Galaxy Tab A11+"
     releaseDate: 2025-12-30 # https://news.samsung.com/us/samsung-welcomes-galaxy-a17-5g-galaxy-tab-a11-galaxy-ecosystem/
@@ -88,7 +102,7 @@ releases:
     releaseDate: 2025-04-03 # https://news.samsung.com/global/galaxy-tab-s10-fe-series-brings-intelligent-experiences-to-the-forefront-with-premium-versatile-design
     eoas: 2032-04-03 # https://samlover.com/2025/04/07/samsung-support-seven-years-of-support-for-galaxy-tab-s10-fe/
     eol: false      # https://samlover.com/2025/04/07/samsung-support-seven-years-of-support-for-galaxy-tab-s10-fe/
-    link: https://doc.samsungmobile.com/SM-X520/EUX/doc.html
+    link: https://doc.samsungmobile.com/SM-X620/EUX/doc.html
 
   - releaseCycle: "galaxy-tab-s10-fe"
     releaseLabel: "Galaxy Tab S10 FE"

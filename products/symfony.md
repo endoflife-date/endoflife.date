@@ -31,15 +31,15 @@ releases:
     releaseDate: 2026-11-28
     eoas: 2027-07-31
     eol: 2027-07-31
-    latest: "8.2.0"
-    latestReleaseDate: 2026-11-28
+    latest: "8.2.1"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "8.1"
     releaseDate: 2026-05-29
     eoas: 2027-01-31
     eol: 2027-01-31
-    latest: "8.1.13"
-    latestReleaseDate: 2026-11-27
+    latest: "8.1.14"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "8.0"
     releaseDate: 2025-11-27
@@ -53,8 +53,8 @@ releases:
     releaseDate: 2025-11-27
     eoas: 2028-11-30
     eol: 2029-11-30
-    latest: "7.4.25"
-    latestReleaseDate: 2026-11-27
+    latest: "7.4.26"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "7.3"
     releaseDate: 2025-05-29

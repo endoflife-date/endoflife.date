@@ -74,14 +74,14 @@ releases:
   - releaseCycle: "2.49"
     releaseDate: 2025-03-14
     eoas: 2025-06-16 # releaseDate(2.50)
-    eol: false
+    eol: 2026-11-10 # https://www.openwall.com/lists/oss-security/2026/11/11/10
     latest: "2.49.1"
     latestReleaseDate: 2025-06-13
 
   - releaseCycle: "2.48"
     releaseDate: 2025-01-10
     eoas: 2025-03-14 # releaseDate(2.49)
-    eol: false
+    eol: 2026-11-10 # https://www.openwall.com/lists/oss-security/2026/11/11/10
     latest: "2.48.2"
     latestReleaseDate: 2025-06-13
 

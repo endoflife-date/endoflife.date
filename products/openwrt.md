@@ -20,6 +20,7 @@ auto:
   methods:
     - git: https://github.com/openwrt/openwrt.git
     - release_table: https://openwrt.org/docs/guide-developer/security#support_status
+      disabled: true # source is protected by Anubis bot protection
       fields:
         releaseCycle: "Version"
         releaseDate: "Initial Release"
@@ -31,7 +32,7 @@ releases:
   - releaseCycle: "25.12"
     releaseDate: 2026-03-06
     eoas: false
-    eol: false
+    eol: 2027-02-28
     latest: "25.12.6"
     latestReleaseDate: 2026-10-18
 
@@ -83,26 +84,12 @@ releases:
     releaseDate: 2017-02-22
     latestReleaseDate: 2019-06-21
     latest: "17.01.7"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ---
 
 > [OpenWrt](https://openwrt.org/) is a highly extensible GNU/Linux distribution for embedded devices
 > (typically wireless routers).
 
-The latest major release is fully supported with updates for the core packages, fixing security and other issues.
-The previous major release only receives security fixes till the End-of-Life date.
-Each major release becomes EoL 6 months after the release
-of the next major version, with a minimum of 1 year from its own release.
+Each major release is supported until the next major release is published.
+OpenWrt provides security maintenance only for the main development branch and one stable release series at a time.
+
+The [security support policy was updated in December 2026](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html).

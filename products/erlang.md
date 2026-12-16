@@ -28,22 +28,22 @@ releases:
     releaseDate: 2026-05-11
     eoas: false
     eol: 2029-05-11 # projected
-    latest: "29.1.3"
-    latestReleaseDate: 2026-11-23
+    latest: "29.2"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "28"
     releaseDate: 2025-05-20
     eoas: 2026-05-11
     eol: 2028-05-20 # projected
-    latest: "28.5.0.9"
-    latestReleaseDate: 2026-11-23
+    latest: "28.5.0.10"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "27"
     releaseDate: 2024-05-17
     eoas: 2025-05-20
     eol: 2027-05-20 # projected
-    latest: "27.3.4.20"
-    latestReleaseDate: 2026-11-23
+    latest: "27.3.4.21"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "26"
     releaseDate: 2023-05-15
@@ -133,8 +133,9 @@ of its principles with a two to four parts version number, `<Major>.<Minor>.<Pat
 
 More information about the versioning scheme can be found in the [Erlang/OTP documentation](https://www.erlang.org/doc/system/versions.html#version-scheme).
 
-The release policy is not documented, but looking at the latest releases, it seems that a new major
-version is released every year in May and supported for approximately 3 years.
+A new major version is released every year in May. Erlang/OTP
+[only supports the last 3 OTP releases](https://github.com/erlang/otp/blob/master/SECURITY.md#supported-versions)
+with security updates and patches.
 
 According to [Erlang/OTP's support policy](https://www.erlang.org/doc/system/misc.html),
 bugs are in general only fixed on the latest release, and new features are introduced in the

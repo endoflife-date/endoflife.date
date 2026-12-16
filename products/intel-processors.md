@@ -99,7 +99,7 @@ releases:
     releaseLabel: "Comet Lake"
     releaseDate: 2019-08-21
     discontinued: 2022-09-30 # https://en.wikipedia.org/wiki/Comet_Lake
-    eol: false
+    eol: 2027-06-30
     link: https://ark.intel.com/content/www/us/en/ark/products/codename/90354/products-formerly-comet-lake.html
 
   - releaseCycle: "cannon-lake"

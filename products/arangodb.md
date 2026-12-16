@@ -21,8 +21,8 @@ releases:
   - releaseCycle: "3.12"
     releaseDate: 2024-03-21
     eol: false
-    latest: "3.12.14"
-    latestReleaseDate: 2026-11-19
+    latest: "3.12.15"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "3.11"
     releaseDate: 2023-05-23

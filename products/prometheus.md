@@ -35,6 +35,12 @@ auto:
 # eol(x) = releaseDate(x) + 6w (non-LTS)
 # For LTS, as per https://prometheus.io/docs/introduction/release-cycle/#long-term-support
 releases:
+  - releaseCycle: "3.17"
+    releaseDate: 2026-12-11
+    eol: 2027-01-22
+    latest: "3.17.0"
+    latestReleaseDate: 2026-12-11
+
   - releaseCycle: "3.16"
     releaseDate: 2026-11-04
     eol: 2026-12-16
@@ -57,8 +63,8 @@ releases:
     lts: true
     releaseDate: 2026-07-01
     eol: 2027-07-31
-    latest: "3.13.6"
-    latestReleaseDate: 2026-12-03
+    latest: "3.13.7"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "3.12"
     releaseDate: 2026-05-28

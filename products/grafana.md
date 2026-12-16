@@ -39,9 +39,16 @@ auto:
 # - eoas(x) = releaseDate(x+1)
 # - eol(x) on https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/#what-to-know-about-version-support
 releases:
+  - releaseCycle: "13.4"
+    releaseDate: 2026-12-08
+    eoas: false # releaseDate(14.0)
+    eol: 2028-03-08
+    latest: "13.4.0"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "13.3"
     releaseDate: 2026-10-20
-    eoas: false # releaseDate(13.4)
+    eoas: 2026-12-08
     eol: 2027-07-20
     latest: "13.3.3"
     latestReleaseDate: 2026-12-08

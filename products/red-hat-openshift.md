@@ -38,8 +38,8 @@ releases:
     eoas: 2026-12-31
     eol: 2027-12-31
     eoes: 2028-06-30
-    latest: "4.22.22"
-    latestReleaseDate: 2026-11-05
+    latest: "4.22.24"
+    latestReleaseDate: 2026-11-30
 
   - releaseCycle: "4.21"
     releaseDate: 2026-02-03
@@ -53,8 +53,8 @@ releases:
     eoas: 2026-05-03
     eol: 2027-04-21
     eoes: 2027-10-21
-    latest: "4.20.46"
-    latestReleaseDate: 2026-11-09
+    latest: "4.20.48"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "4.19"
     releaseDate: 2025-06-17
@@ -68,8 +68,8 @@ releases:
     eoas: 2025-09-17
     eol: 2026-08-25
     eoes: 2027-02-25
-    latest: "4.18.60"
-    latestReleaseDate: 2026-11-09
+    latest: "4.18.61"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "4.17"
     releaseDate: 2024-10-01
@@ -83,8 +83,8 @@ releases:
     eoas: 2025-01-01
     eol: 2025-12-27
     eoes: 2026-06-27
-    latest: "4.16.75"
-    latestReleaseDate: 2026-11-09
+    latest: "4.16.76"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "4.15"
     releaseDate: 2024-02-27
@@ -98,8 +98,8 @@ releases:
     eoas: 2024-05-27
     eol: 2025-05-01
     eoes: 2025-10-31
-    latest: "4.14.78"
-    latestReleaseDate: 2026-11-09
+    latest: "4.14.79"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "4.13"
     releaseDate: 2023-05-17
@@ -113,8 +113,8 @@ releases:
     eoas: 2023-08-17
     eol: 2024-07-17
     eoes: 2025-01-17
-    latest: "4.12.103"
-    latestReleaseDate: 2026-11-09
+    latest: "4.12.104"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "4.11"
     releaseDate: 2022-08-10

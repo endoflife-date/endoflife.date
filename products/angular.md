@@ -35,8 +35,8 @@ releases:
     eoas: 2027-06-30 # no date yet on https://angular.dev/reference/releases#actively-supported-versions
     eol: 2028-06-30 # no date yet on https://angular.dev/reference/releases#actively-supported-versions
     eoes: false
-    latest: "22.3.2"
-    latestReleaseDate: 2026-12-01
+    latest: "22.3.3"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "21"
     releaseDate: 2025-11-19
