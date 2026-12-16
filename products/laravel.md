@@ -49,8 +49,8 @@ releases:
     eoas: 2027-09-30 #estimated, no dates yet on https://laravel.com/docs/13.x/releases#support-policy
     eol: 2028-03-17
     supportedPhpVersions: "8.3 - 8.6"
-    latest: "13.46.0"
-    latestReleaseDate: 2026-12-08
+    latest: "13.47.0"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "12"
     releaseDate: 2025-02-24
