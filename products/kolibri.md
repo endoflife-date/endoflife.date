@@ -58,7 +58,7 @@ releases:
 
 > [KoliBri](https://public-ui.github.io/) is an accessible web component library developed by
 > ITZBund, the Federal Information Technology Center of Germany. It provides semantically
-> accessible UI components certified against WCAG 2.1 and BITV 2.0 and works with any web framework.
+> accessible UI components certified against WCAG 2.2 and BITV 2.0 and works with any web framework.
 
 KoliBri follows [Semantic Versioning](https://semver.org/). The library is built primarily for
 government agencies and public institutions but is open source under the
@@ -77,7 +77,8 @@ KoliBri ships a dual support model, documented upstream in
 
 ## Release Cycle
 
-New major versions ship as needed, not on a fixed calendar. With the dual model in place,
-even-numbered majors are LTS (2, 4) and odd-numbered majors are STS (3), so version 6 will
-continue that pattern as the next LTS release. Minor and patch releases ship continuously to
-every maintained line.
+From version 5 on, major versions follow a fixed December schedule: one year of STS, then three
+years of LTS. Version 5 (December 2026) is an STS release supported until December 2027.
+Version 6 (December 2027) is the next LTS, supported until December 2030. Earlier majors shipped
+as needed (3.0 in June 2025, 4.0 in January 2026) under the 15-month STS window of ADR-010.
+Minor and patch releases ship continuously to every maintained line.
