@@ -12,6 +12,7 @@ versionCommand: omd version
 
 releasePolicyLink: https://docs.checkmk.com/latest/en/cmk_versions.html
 changelogTemplate: "https://docs.checkmk.com/__RELEASE_CYCLE__.0/en/release_notes.html"
+eoasColumn: true
 
 auto:
   methods:
@@ -25,12 +26,14 @@ identifiers:
 releases:
   - releaseCycle: "2.5"
     releaseDate: 2026-04-28
+    eoas: 2028-04-28
     eol: 2028-04-28
     latest: "2.5.0p24"
     latestReleaseDate: 2026-12-14
 
   - releaseCycle: "2.4"
     releaseDate: 2025-05-06
+    eoas: 2027-05-06
     eol: 2027-05-06
     latest: "2.4.0p44"
     latestReleaseDate: 2026-12-14
@@ -38,6 +41,7 @@ releases:
 
   - releaseCycle: "2.3"
     releaseDate: 2024-04-29
+    eoas: 2025-11-06
     eol: 2026-10-29
     latest: "2.3.0p52"
     latestReleaseDate: 2026-10-26
@@ -45,12 +49,14 @@ releases:
 
   - releaseCycle: "2.2"
     releaseDate: 2023-05-23
+    eoas: 2024-10-29
     eol: 2025-11-23
     latest: "2.2.0p46"
     latestReleaseDate: 2026-06-12
 
   - releaseCycle: "2.1"
     releaseDate: 2022-05-24
+    eoas: 2023-11-23
     eol: 2024-11-24
     latest: "2.1.0p49"
     latestReleaseDate: 2024-11-20
@@ -58,6 +64,7 @@ releases:
 
   - releaseCycle: "2.0"
     releaseDate: 2021-03-09
+    eoas: 2022-11-24
     eol: 2023-09-09
     latest: "2.0.0p39"
     latestReleaseDate: 2023-09-25
