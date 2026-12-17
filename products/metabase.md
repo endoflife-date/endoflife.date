@@ -42,8 +42,8 @@ releases:
   - releaseCycle: "0.65"
     releaseDate: 2026-10-12
     eol: 2027-01-01
-    latest: "0.65.10"
-    latestReleaseDate: 2026-12-14
+    latest: "0.65.10.2"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "0.64"
     lts: true

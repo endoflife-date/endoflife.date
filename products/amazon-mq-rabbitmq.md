@@ -31,11 +31,12 @@ releases:
 
   - releaseCycle: "3.13"
     releaseDate: 2024-07-02
-    eol: false
+    eol: 2027-06-15
 
   - releaseCycle: "3.12"
     releaseDate: 2023-05-09
     eol: 2025-03-17
+
 ---
 
 > [Amazon MQ for RabbitMQ](https://aws.amazon.com/amazon-mq/) is Amazon's managed broker service for running RabbitMQ.

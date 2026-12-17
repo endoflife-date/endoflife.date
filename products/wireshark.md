@@ -38,15 +38,15 @@ releases:
     releaseDate: 2026-12-02
     eoas: false
     eol: false # releaseDate(5.2)
-    latest: "5.0.0"
-    latestReleaseDate: 2026-12-02
+    latest: "5.0.1"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "4.6"
     releaseDate: 2025-10-08
     eoas: 2026-12-02
     eol: false # releaseDate(5.1)
-    latest: "4.6.10"
-    latestReleaseDate: 2026-11-18
+    latest: "4.6.11"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "4.4"
     releaseDate: 2024-08-28

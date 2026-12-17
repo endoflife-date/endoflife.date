@@ -25,8 +25,8 @@ releases:
   - releaseCycle: "25.08"
     releaseDate: 2025-09-01
     eol: 2027-09-01
-    latest: "25.08.20"
-    latestReleaseDate: 2026-11-16
+    latest: "25.08.21"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "24.08"
     releaseDate: 2024-09-08

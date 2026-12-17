@@ -33,8 +33,8 @@ releases:
     releaseDate: 2025-10-28
     eol: false
     link: https://www.truenas.com/docs/scale/25.10/gettingstarted/versionnotes/
-    latest: "25.10.8"
-    latestReleaseDate: 2026-11-05
+    latest: "25.10.9"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "25.04"
     releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
@@ -71,6 +71,7 @@ releases:
     link: https://www.truenas.com/docs/scale/23.10/gettingstarted/scalereleasenotes/
     latest: "23.10.2"
     latestReleaseDate: 2024-02-22
+
 ---
 
 > [TrueNAS](https://www.truenas.com/) is a family of enterprise network-attached storage (NAS)
