@@ -32,9 +32,9 @@ releases:
   - releaseCycle: "12.2"
     releaseDate: 2026-07-30
     eol: 2029-07-30
-    latest: "12.2.4-h5"
-    latestReleaseDate: 2026-12-07
-    link: https://docs.paloaltonetworks.com/ngfw/release-notes/12-2/pan-os-12-2-4-known-and-addressed-issues/pan-os-12-2-4-h5-addressed-issues
+    latest: "12.2.5"
+    latestReleaseDate: 2026-12-16
+    link: https://docs.paloaltonetworks.com/ngfw/release-notes/12-2/pan-os-12-2-5-known-and-addressed-issues/pan-os-12-2-5-addressed-issues
 
   - releaseCycle: "12.1"
     releaseDate: 2025-08-28
