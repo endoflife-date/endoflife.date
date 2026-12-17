@@ -30,7 +30,7 @@ releases:
     eoas: 2027-01-21 # releaseDate(19.8)
     eol: 2027-03-18 # releaseDate(19.10)
     latest: "19.7.0"
-    latestReleaseDate: 2026-12-17
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "19.6"
     releaseDate: 2026-11-19

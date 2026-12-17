@@ -37,8 +37,8 @@ releases:
     codename: "2026"
     releaseDate: 2026-12-08
     eol: false # releaseDate(19.0 or 18.14)
-    latest: "18.13.1"
-    latestReleaseDate: 2026-12-14
+    latest: "18.13.2"
+    latestReleaseDate: 2026-12-16
     link: https://learn.microsoft.com/visualstudio/releases/__CODENAME__/release-notes#__LATEST__
 
   - releaseCycle: "18.12"

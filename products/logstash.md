@@ -30,8 +30,8 @@ releases:
   - releaseCycle: "9.5"
     releaseDate: 2026-08-04
     eol: false # releaseDate(9.7) until 10.0 is released
-    latest: "9.5.7"
-    latestReleaseDate: 2026-11-23
+    latest: "9.5.8"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "9.4"
     releaseDate: 2026-05-05

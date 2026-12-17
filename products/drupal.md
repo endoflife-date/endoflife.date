@@ -32,22 +32,22 @@ releases:
     releaseDate: 2026-12-11
     eoas: 2027-06-11 # 6 months bug & security fixes (documented under https://www.drupal.org/about/core/policies/core-release-cycles/release-process-overview#s-minor-versions)
     eol: 2027-08-18 # https://www.drupal.org/about/core/policies/core-release-cycles/schedule
-    latest: "12.0.0"
-    latestReleaseDate: 2026-12-11
+    latest: "12.0.1"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "11.5"
     releaseDate: 2026-12-10
     eoas: 2027-06-10 # 6 months bug & security fixes (documented under https://www.drupal.org/about/core/policies/core-release-cycles/release-process-overview#s-minor-versions)
     eol: 2027-08-18 # https://www.drupal.org/about/core/policies/core-release-cycles/schedule
-    latest: "11.5.0"
-    latestReleaseDate: 2026-12-11
+    latest: "11.5.1"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "11.4"
     releaseDate: 2026-07-01
     eoas: 2027-01-01 # 6 months bug & security fixes (documented under https://www.drupal.org/about/core/policies/core-release-cycles/release-process-overview#s-minor-versions)
     eol: 2027-04-21 # 8 months of overlapping security coverage from 2027 (https://www.drupal.org/node/3633990, https://www.drupal.org/about/core/policies/core-release-cycles/schedule)
-    latest: "11.4.14"
-    latestReleaseDate: 2026-11-25
+    latest: "11.4.15"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "11.3"
     releaseDate: 2025-12-17
@@ -60,8 +60,8 @@ releases:
     releaseDate: 2025-12-17
     eoas: 2026-06-16
     eol: 2026-12-11 # Drupal 10 end-of-life (https://www.drupal.org/about/core/policies/core-release-cycles/schedule)
-    latest: "10.6.23"
-    latestReleaseDate: 2026-11-25
+    latest: "10.6.24"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "11.2"
     releaseDate: 2025-06-18

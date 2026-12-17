@@ -29,21 +29,21 @@ releases:
     eoas: 2027-01-21 # releaseDate(19.8)
     eol: 2027-03-18 # releaseDate(19.10)
     latest: "19.7.0"
-    latestReleaseDate: 2026-12-17
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "19.6"
     releaseDate: 2026-11-19
     eoas: 2026-12-17 # releaseDate(19.7)
     eol: 2027-02-18 # releaseDate(19.9)
-    latest: "19.6.2"
-    latestReleaseDate: 2026-12-02
+    latest: "19.6.3"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "19.5"
     releaseDate: 2026-10-15
     eoas: 2026-11-19 # releaseDate(19.6)
     eol: 2027-01-21 # releaseDate(19.8)
-    latest: "19.5.5"
-    latestReleaseDate: 2026-12-02
+    latest: "19.5.6"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "19.4"
     releaseDate: 2026-09-17
