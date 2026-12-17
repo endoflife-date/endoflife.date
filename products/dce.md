@@ -14,9 +14,9 @@ releases:
     releaseDate: 2023-06-01
     eol: 2029-01-31
     eoes: 2031-01-31
-    latest: "5.0-20261031"
-    latestReleaseDate: 2026-10-31
-    link: https://docs.daocloud.io/en/dce/dce-rn/20261031/
+    latest: "5.0-20261130"
+    latestReleaseDate: 2026-11-30
+    link: https://docs.daocloud.io/en/dce/dce-rn/20261130/
 
   - releaseCycle: "4.0"
     releaseDate: 2020-03-31
