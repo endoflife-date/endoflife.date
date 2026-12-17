@@ -8,7 +8,8 @@ alternate_urls:
   - /public-ui
   - /public-ui-kolibri
 versionCommand: npm list @public-ui/components
-releasePolicyLink: https://github.com/public-ui/kolibri/blob/main/docs/arc42/09-architecture-decisions.md#adr-010-ltssts-release-model
+iconUrl: https://cdn.jsdelivr.net/gh/public-ui/kolibri@develop/kolibri.logo.colorful.svg
+releasePolicyLink: https://github.com/public-ui/kolibri/blob/develop/docs/arc42/09-architecture-decisions.md#adr-010-ltssts-release-model
 changelogTemplate: https://github.com/public-ui/kolibri/releases/tag/__LATEST__
 eoasColumn: Active Development
 eolColumn: Security Support
@@ -56,18 +57,18 @@ releases:
 
 ---
 
-> [KoliBri](https://public-ui.github.io/) is an accessible web component library developed by
+> [KoliBri](https://public-ui.github.io/en/) is an accessible web component library developed by
 > ITZBund, the Federal Information Technology Center of Germany. It provides semantically
 > accessible UI components certified against WCAG 2.2 and BITV 2.0 and works with any web framework.
 
 KoliBri follows [Semantic Versioning](https://semver.org/). The library is built primarily for
 government agencies and public institutions but is open source under the
-[EUPL-1.2 license](https://github.com/public-ui/kolibri/blob/main/LICENSE).
+[EUPL-1.2 license](https://github.com/public-ui/kolibri/blob/develop/LICENSE).
 
 ## Support Policy
 
 KoliBri ships a dual support model, documented upstream in
-[ADR-010](https://github.com/public-ui/kolibri/blob/main/docs/arc42/09-architecture-decisions.md#adr-010-ltssts-release-model):
+[ADR-010](https://github.com/public-ui/kolibri/blob/develop/docs/arc42/09-architecture-decisions.md#adr-010-ltssts-release-model):
 
 - **Short-Term Support** releases are supported for 15 months. STS releases receive active
   development with new features. Recommended for projects that want the latest capabilities.
