@@ -15,7 +15,7 @@ releases:
 
   - releaseCycle: "5.18"
     releaseDate: 2023-03-18
-    eol: false
+    eol: 2027-03-15
 
   - releaseCycle: "5.17"
     releaseDate: 2022-03-09
