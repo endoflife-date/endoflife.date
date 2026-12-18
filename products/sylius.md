@@ -33,15 +33,15 @@ releases:
     releaseDate: 2026-09-28
     eoas: 2027-06-30
     eol: 2027-12-31
-    latest: "2.3.4"
-    latestReleaseDate: 2026-12-08
+    latest: "2.3.5"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "2.2"
     releaseDate: 2025-12-17
     eoas: 2027-12-31
     eol: 2028-12-31
-    latest: "2.2.14"
-    latestReleaseDate: 2026-12-08
+    latest: "2.2.15"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "2.1"
     releaseDate: 2025-06-04

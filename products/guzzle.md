@@ -28,16 +28,16 @@ releases:
   - releaseCycle: "8"
     eol: false
     supportedPHPVersions: ">=7.4,<8.7"
-    latest: "8.8.0"
+    latest: "8.8.1"
     releaseDate: 2026-07-20
-    latestReleaseDate: 2026-12-15
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "7"
     eol: false
     supportedPHPVersions: ">=7.2.5, <8.7"
-    latest: "7.19.0"
+    latest: "7.19.1"
     releaseDate: 2020-06-27
-    latestReleaseDate: 2026-12-15
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "6"
     eol: 2023-10-31

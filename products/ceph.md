@@ -41,8 +41,8 @@ releases:
     codename: "Umbrella"
     releaseDate: 2026-10-28
     eol: 2028-06-01
-    latest: "21.2.0"
-    latestReleaseDate: 2026-10-26
+    latest: "21.2.1"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "20"
     codename: "Tentacle"

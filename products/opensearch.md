@@ -53,8 +53,8 @@ releases:
     releaseDate: 2022-05-26
     eoas: 2025-05-06
     eol: false
-    latest: "2.19.8"
-    latestReleaseDate: 2026-11-24
+    latest: "2.19.9"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "1"
     releaseDate: 2021-07-12

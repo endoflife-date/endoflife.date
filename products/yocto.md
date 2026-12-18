@@ -65,8 +65,8 @@ releases:
     lts: true
     releaseDate: 2024-04-29
     eol: 2028-04-30
-    latest: "5.0.21"
-    latestReleaseDate: 2026-10-28
+    latest: "5.0.22"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "4.3"
     codename: "Nanbield"

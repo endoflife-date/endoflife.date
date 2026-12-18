@@ -32,8 +32,8 @@ releases:
     releaseDate: 2026-11-24
     eol: 2029-11-24
     supportedPhpVersions: 8.3 - 8.6
-    latest: "6.0.2"
-    latestReleaseDate: 2026-12-09
+    latest: "6.0.3"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "5"
     codename: ""

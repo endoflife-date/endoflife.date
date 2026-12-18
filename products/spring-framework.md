@@ -64,8 +64,8 @@ releases:
     releaseDate: 2026-11-30
     eol: 2027-12-31
     eoes: 2028-12-31
-    latest: "7.1.0"
-    latestReleaseDate: 2026-11-19
+    latest: "7.1.1"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "7.0"
     supportedJavaVersions: "17 - 25"
@@ -73,8 +73,8 @@ releases:
     releaseDate: 2025-11-30
     eol: 2027-07-31
     eoes: 2028-07-31
-    latest: "7.0.11"
-    latestReleaseDate: 2026-11-19
+    latest: "7.0.12"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "6.2"
     supportedJavaVersions: "17 - 25"
