@@ -46,8 +46,8 @@ releases:
     releaseDate: 2026-11-19
     eol: 2027-12-31
     eoes: 2028-12-31
-    latest: "2026.0.0"
-    latestReleaseDate: 2026-11-19
+    latest: "2026.0.1"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "2025.1"
     codename: Oakwood
@@ -55,8 +55,8 @@ releases:
     releaseDate: 2025-11-24
     eol: 2027-07-31
     eoes: 2028-07-31
-    latest: "2025.1.5"
-    latestReleaseDate: 2026-11-19
+    latest: "2025.1.6"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "2025.0"
     codename: Northfields

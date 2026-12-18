@@ -76,8 +76,8 @@ releases:
     releaseDate: 2026-01-30 # https://community.sonarsource.com/t/sonarqube-server-2026-release-1-lta/177042
     eoas: 2027-01-30
     eol: 2027-08-02
-    latest: "2026.1.9"
-    latestReleaseDate: 2026-11-25
+    latest: "2026.1.10"
+    latestReleaseDate: 2026-12-17
     link: https://community.sonarsource.com/t/sonarqube-server-2026-release-1-4-lta/186558
 
   - releaseCycle: "2025.6"

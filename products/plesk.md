@@ -35,14 +35,14 @@ releases:
   - releaseCycle: "18.0.83"
     releaseDate: 2026-12-08
     eol: 2027-03-02
-    latest: "18.0.83.1"
-    latestReleaseDate: 2026-12-15
+    latest: "18.0.83.2"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "18.0.82"
     releaseDate: 2026-10-27
     eol: 2027-01-19
-    latest: "18.0.82.7"
-    latestReleaseDate: 2026-12-15
+    latest: "18.0.82.8"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "18.0.81"
     releaseDate: 2026-09-15

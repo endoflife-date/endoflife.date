@@ -20,8 +20,8 @@ releases:
   - releaseCycle: "1.60"
     releaseDate: 2026-12-07
     eol: false
-    latest: "1.60.1"
-    latestReleaseDate: 2026-12-10
+    latest: "1.60.2"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "1.59"
     releaseDate: 2026-11-30
