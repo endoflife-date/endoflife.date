@@ -14,7 +14,8 @@ eolColumn: Support
 # or from Microsoft's retirement notices where those give an exact date, and can differ from the
 # language's own end of life. Stacks no longer on that page come from archived copies of it.
 # Retirement notices and archived copies are noted above each release they are used for.
-# Where Microsoft gives only a month, the last day of that month is used.
+# Where Microsoft gives only a month, the first day of that month is used: later retirement notices
+# for Java 8, 11 and 17 and for Python 3.10 put the end on the 1st, and an early date is the safer error.
 # Release dates are those of Microsoft's general availability announcements, linked from each release.
 # Preview stacks (such as Node.js 26 and Python 3.15) are left out until they are generally available.
 releases:
@@ -33,7 +34,7 @@ releases:
   - releaseCycle: "python-3.14"
     releaseLabel: Python 3.14
     releaseDate: 2026-07-17
-    eol: 2029-04-30
+    eol: 2029-04-01
     link: https://azure.microsoft.com/updates?id=567646
 
   - releaseCycle: "node-24"
@@ -45,7 +46,7 @@ releases:
   - releaseCycle: "java-25"
     releaseLabel: Java 25
     releaseDate: 2026-04-30
-    eol: 2029-05-31
+    eol: 2029-05-01
     link: https://azure.microsoft.com/updates?id=560879
 
   - releaseCycle: "dotnet-isolated-10"
@@ -57,7 +58,7 @@ releases:
   - releaseCycle: "python-3.13"
     releaseLabel: Python 3.13
     releaseDate: 2025-10-17
-    eol: 2029-10-31
+    eol: 2029-10-01
     link: https://azure.microsoft.com/updates?id=512374
 
   - releaseCycle: "node-22"
@@ -69,13 +70,13 @@ releases:
   - releaseCycle: "java-21"
     releaseLabel: Java 21
     releaseDate: 2025-05-19
-    eol: 2028-09-30
+    eol: 2028-09-01
     link: https://techcommunity.microsoft.com/blog/appsonazureblog/azure-functions-%E2%80%93-build-2025/4414655
 
   - releaseCycle: "python-3.12"
     releaseLabel: Python 3.12
     releaseDate: 2025-04-28
-    eol: 2028-10-31
+    eol: 2028-10-01
     link: https://azure.microsoft.com/updates?id=490532
 
   - releaseCycle: "dotnet-isolated-9"
@@ -114,7 +115,7 @@ releases:
   - releaseCycle: "python-3.11"
     releaseLabel: Python 3.11
     releaseDate: 2023-09-27
-    eol: 2027-10-31
+    eol: 2027-10-01
     link: https://azure.microsoft.com/updates?id=ga-support-for-python-311-in-azure-functions
 
   # Support date from https://azure.microsoft.com/updates?id=545771
@@ -204,7 +205,7 @@ releases:
   - releaseCycle: "python-3.8"
     releaseLabel: Python 3.8
     releaseDate: 2020-03-13
-    eol: 2024-10-31
+    eol: 2024-10-01
     link: https://azure.microsoft.com/updates?id=announcing-general-availability-python-3-8-support
 
   # Support date from https://web.archive.org/web/20231127161132/https://learn.microsoft.com/en-us/azure/azure-functions/supported-languages
