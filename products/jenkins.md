@@ -10,6 +10,7 @@ changelogTemplate: https://github.com/jenkinsci/jenkins/releases/tag/jenkins-__L
 eolColumn: Support
 
 identifiers:
+  - purl: pkg:github/jenkinsci/jenkins
   - repology: jenkins
   - cpe: cpe:/a:jenkins:jenkins
   - cpe: cpe:2.3:a:jenkins:jenkins

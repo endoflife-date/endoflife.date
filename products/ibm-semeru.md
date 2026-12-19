@@ -12,6 +12,18 @@ versionCommand: java -version
 releasePolicyLink: https://www.ibm.com/support/pages/node/6451203
 eolColumn: End of Service (EOS)
 
+identifiers:
+  - purl: pkg:github/ibmruntimes/semeru8-binaries
+  - purl: pkg:github/ibmruntimes/semeru11-binaries
+  - purl: pkg:github/ibmruntimes/semeru17-binaries
+  - purl: pkg:github/ibmruntimes/semeru21-binaries
+  - purl: pkg:github/ibmruntimes/semeru22-binaries
+  - purl: pkg:github/ibmruntimes/semeru23-binaries
+  - purl: pkg:github/ibmruntimes/semeru24-binaries
+  - purl: pkg:github/ibmruntimes/semeru25-binaries
+  - purl: pkg:github/ibmruntimes/semeru26-binaries
+  - purl: pkg:github/ibmruntimes/semeru27-binaries
+
 # There is one repository for each major release (except for 15 and 16).
 auto:
   methods:
@@ -62,6 +74,7 @@ auto:
         releaseCycle: "IBM Semeru Runtimes version"
         eol: "EoA2"
 
+# When adding a new release, do not forget to update the identifiers and auto configuration.
 # For LTS releases, EOL dates can be found on https://www.ibm.com/support/pages/node/6451203.
 # For non-LTS releases, EOL dates is the release date plus 6 months.
 releases:

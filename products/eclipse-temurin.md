@@ -12,6 +12,20 @@ releasePolicyLink: https://adoptium.net/support/
 changelogTemplate: https://github.com/adoptium/temurin__RELEASE_CYCLE__-binaries/releases/tag/jdk-__LATEST__
 
 identifiers:
+  - purl: pkg:github/adoptium/temurin8-binaries
+  - purl: pkg:github/adoptium/temurin11-binaries
+  - purl: pkg:github/adoptium/temurin16-binaries
+  - purl: pkg:github/adoptium/temurin17-binaries
+  - purl: pkg:github/adoptium/temurin18-binaries
+  - purl: pkg:github/adoptium/temurin19-binaries
+  - purl: pkg:github/adoptium/temurin20-binaries
+  - purl: pkg:github/adoptium/temurin21-binaries
+  - purl: pkg:github/adoptium/temurin22-binaries
+  - purl: pkg:github/adoptium/temurin23-binaries
+  - purl: pkg:github/adoptium/temurin24-binaries
+  - purl: pkg:github/adoptium/temurin25-binaries
+  - purl: pkg:github/adoptium/temurin26-binaries
+  - purl: pkg:github/adoptium/temurin27-binaries
   - repology: temurin-bin
   - repology: temurin-jre-bin
   - cpe: cpe:/a:eclipse:temurin

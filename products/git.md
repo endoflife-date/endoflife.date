@@ -13,6 +13,7 @@ identifiers:
   - cpe: cpe:2.3:a:git-scm:git
   - cpe: cpe:2.3:a:git:git
   - purl: pkg:generic/git
+  - purl: pkg:github/git/git
 
 auto:
   methods:

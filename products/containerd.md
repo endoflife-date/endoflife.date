@@ -12,6 +12,7 @@ eolColumn: Extended Support
 changelogTemplate: "https://github.com/containerd/containerd/releases/tag/v__LATEST__"
 
 identifiers:
+  - purl: pkg:github/containerd/containerd
   - repology: containerd
   - cpe: cpe:2.3:a:linuxfoundation:containerd
   - cpe: cpe:/a:linuxfoundation:containerd

@@ -9,6 +9,7 @@ changelogTemplate: https://github.com/contao/contao/blob/__LATEST__/CHANGELOG.md
 eoasColumn: true
 
 identifiers:
+  - purl: pkg:github/contao/contao
   - repology: contao
   - cpe: cpe:/a:contao:contao
   - cpe: cpe:2.3:a:contao:contao

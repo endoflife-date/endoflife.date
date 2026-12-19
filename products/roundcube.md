@@ -11,6 +11,7 @@ eoasColumn: true
 eolColumn: Security Support
 
 identifiers:
+  - purl: pkg:github/roundcube/roundcubemail
   - repology: roundcube
   - cpe: cpe:2.3:a:roundcube:webmail
 

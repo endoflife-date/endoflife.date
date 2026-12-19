@@ -14,6 +14,7 @@ eoasColumn: Maintenance Support
 eolColumn: Assistance Support
 
 identifiers:
+  - purl: pkg:github/cockroachdb/cockroach
   - repology: cockroachdb
 
 auto:

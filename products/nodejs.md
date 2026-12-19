@@ -21,6 +21,7 @@ identifiers:
   - purl: pkg:docker/bitnami/node
   - purl: pkg:rpm/redhat/nodejs
   - purl: pkg:rpm/redhat/nodejs24
+  - purl: pkg:github/nodejs/node
   - cpe: cpe:2.3:a:nodejs:node.js
   - repology: nodejs
 

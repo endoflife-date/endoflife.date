@@ -13,6 +13,7 @@ eolColumn: Critical, Security and Platform support
 eoasColumn: true
 
 identifiers:
+  - purl: pkg:github/godotengine/godot
   - repology: godot
   - cpe: cpe:/a:godotengine:godot
   - cpe: cpe:2.3:a:godotengine:godot

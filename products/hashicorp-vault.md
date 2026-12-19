@@ -14,6 +14,7 @@ eoesColumn: Extended Maintenance
 versionCommand: vault --version
 
 identifiers:
+  - purl: pkg:github/hashicorp/vault
   - repology: vault
   - cpe: cpe:/a:hashicorp:vault
   - cpe: cpe:2.3:a:hashicorp:vault

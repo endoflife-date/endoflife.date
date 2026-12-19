@@ -14,6 +14,8 @@ eoasColumn: Current Releases
 eolColumn: Maintenance Releases
 
 identifiers:
+  - purl: pkg:github/scala/scala
+  - purl: pkg:github/lampepfl/dotty
   - repology: scala
   - cpe: cpe:/a:scala-lang:scala
   - cpe: cpe:2.3:a:scala-lang:scala

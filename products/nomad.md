@@ -10,6 +10,7 @@ releasePolicyLink: https://developer.hashicorp.com/nomad/docs/ce-license-support
 changelogTemplate: https://github.com/hashicorp/nomad/blob/v__LATEST__/CHANGELOG.md
 
 identifiers:
+  - purl: pkg:github/hashicorp/nomad
   - repology: nomad-scheduler
   - cpe: cpe:/a:hashicorp:nomad
   - cpe: cpe:2.3:a:hashicorp:nomad

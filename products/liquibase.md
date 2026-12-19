@@ -9,6 +9,7 @@ versionCommand: liquibase --version
 changelogTemplate: https://github.com/liquibase/liquibase/releases/tag/v__LATEST__
 
 identifiers:
+  - purl: pkg:github/liquibase/liquibase
   - repology: liquibase
   - cpe: cpe:2.3:a:liquibase:liquibase
 

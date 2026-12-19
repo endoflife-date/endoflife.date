@@ -9,6 +9,7 @@ alternate_urls:
 changelogTemplate: https://github.com/LDAPAccountManager/lam/releases/tag/__LATEST__
 
 identifiers:
+  - purl: pkg:github/ldapaccountmanager/lam
   - repology: ldap-account-manager
   - cpe: cpe:2.3:a:ldap-account-manager:ldap_account_manager
 

@@ -19,6 +19,7 @@ changelogTemplate: "https://www.elastic.co/guide/en/beats/libbeat/{{'__LATEST__'
 eolColumn: Support
 
 identifiers:
+  - purl: pkg:github/elastic/beats
   - repology: filebeat
   - cpe: cpe:/a:elastic:filebeat
   - cpe: cpe:2.3:a:elastic:filebeat

@@ -16,6 +16,7 @@ customFields:
     description: Supported Python versions range
 
 identifiers:
+  - purl: pkg:github/plone/products.cmfplone
   - repology: plone
   - cpe: cpe:2.3:a:plone:plone
 

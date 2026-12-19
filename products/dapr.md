@@ -8,6 +8,9 @@ releasePolicyLink: https://docs.dapr.io/operations/support/support-release-polic
 changelogTemplate: "https://github.com/dapr/dapr/releases/tag/v__LATEST__"
 releaseLabel: "Dapr Runtime __RELEASE_CYCLE__"
 
+identifiers:
+  - purl: pkg:github/dapr/dapr
+
 auto:
   methods:
     - github_releases: dapr/dapr

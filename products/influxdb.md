@@ -13,6 +13,7 @@ changelogTemplate: https://github.com/influxdata/influxdb/releases/tag/v__LATEST
 eoasColumn: false
 
 identifiers:
+  - purl: pkg:github/influxdata/influxdb
   - repology: influxdb
   - cpe: cpe:2.3:a:influxdata:influxdb
 

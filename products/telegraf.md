@@ -13,6 +13,7 @@ auto:
     - git: https://github.com/influxdata/telegraf
 
 identifiers:
+  - purl: pkg:github/influxdata/telegraf
   - repology: telegraf
 
 # eol(x) = releaseDate(x+2)

@@ -7,6 +7,7 @@ versionCommand: postconf mail_version
 releasePolicyLink: https://www.postfix.org/announcements.html
 
 identifiers:
+  - purl: pkg:github/vdukhovni/postfix
   - repology: postfix
   - cpe: cpe:/a:postfix:postfix
   - cpe: cpe:2.3:a:postfix:postfix

@@ -11,6 +11,7 @@ eolColumn: Security Support
 eoasColumn: Active Support
 
 identifiers:
+  - purl: pkg:github/dovecot/core
   - repology: dovecot
   - cpe: cpe:2.3:a:dovecot:dovecot
 
