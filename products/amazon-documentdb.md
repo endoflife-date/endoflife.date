@@ -8,7 +8,7 @@ permalink: /amazon-documentdb
 latestColumn: false
 eolColumn: Standard Support
 eoesColumn: Extended Support
-staleReleaseThresholdDays: 2200
+staleReleaseThresholdDays: 2500
 
 auto:
   methods:
