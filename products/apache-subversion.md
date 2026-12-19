@@ -40,6 +40,7 @@ releases:
     latestReleaseDate: 2026-10-08
 
   - releaseCycle: "1.14"
+    staleReleaseThresholdDays: 1095 # still listed under supported releases on https://subversion.apache.org/download.cgi#source-releases
     lts: true
     releaseDate: 2020-05-27
     eol: false # listed under "Older still supported Releases"
