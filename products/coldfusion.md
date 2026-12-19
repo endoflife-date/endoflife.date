@@ -17,9 +17,6 @@ identifiers:
 auto:
   disabled: true # helpx.adobe.com time out when running from a GHA runner
   methods:
-    - coldfusion: https://helpx.adobe.com/coldfusion/kb/coldfusion-10-updates.html
-    - coldfusion: https://helpx.adobe.com/coldfusion/kb/coldfusion-11-updates.html
-    - coldfusion: https://helpx.adobe.com/coldfusion/kb/coldfusion-2016-updates.html
     - coldfusion: https://helpx.adobe.com/coldfusion/kb/coldfusion-2018-updates.html
     - coldfusion: https://helpx.adobe.com/coldfusion/kb/coldfusion-2021-updates.html
     - coldfusion: https://helpx.adobe.com/coldfusion/kb/coldfusion-2023-updates.html
