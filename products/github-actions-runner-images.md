@@ -170,7 +170,7 @@ releases:
     eoas: false
     eol: false
     link: https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md
-    staleReleaseThresholdDays: 1825 # still not announced
+    staleReleaseThresholdDays: 2190 # still listed on https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md
 
   - releaseCycle: "ubuntu-20.04"
     releaseLabel: "Ubuntu 20.04"
