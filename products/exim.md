@@ -13,6 +13,7 @@ identifiers:
 auto:
   methods:
     - git: https://code.exim.org/exim/exim
+      use_git_user_agent: true # code.exim.org rejects the endoflife.date bot user agent
       # https://regex101.com/r/jDuVex/1
       regex: ^exim-(?P<major>[3-9])(\.|_)(?P<minor>\d+)((\.|_)(?P<patch>\d+)((\.|_)(?P<tiny>\d+))?)?$
 
