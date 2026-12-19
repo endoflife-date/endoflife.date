@@ -16,6 +16,7 @@ identifiers:
 auto:
   methods:
     - version_table: https://docs.jfrog.com/releases/docs/artifactory-end-of-life
+      disabled: true # JFrog docs pages now require authentication
       name_column: "Version"
       regex: '^(?P<version>\d+\.\d+\.\d+)$'
       template: "{{version}}"
