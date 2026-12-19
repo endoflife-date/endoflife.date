@@ -58,8 +58,8 @@ releases:
     eol: 2027-03-31
     supportedIstioVersions: "1.29 - 1.31"
     ossmVersion: "3.5"
-    latest: "2.33.2"
-    latestReleaseDate: 2026-11-25
+    latest: "2.33.3"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "2.32"
     releaseDate: 2026-09-13
@@ -101,8 +101,8 @@ releases:
     eol: 2026-12-31
     supportedIstioVersions: "1.28 - 1.30"
     ossmVersion: "3.4"
-    latest: "2.27.7"
-    latestReleaseDate: 2026-12-01
+    latest: "2.27.8"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2.26"
     releaseDate: 2026-05-11
@@ -137,8 +137,8 @@ releases:
     eol: 2026-10-31
     supportedIstioVersions: "1.27 - 1.29"
     ossmVersion: "3.3"
-    latest: "2.22.13"
-    latestReleaseDate: 2026-12-01
+    latest: "2.22.14"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "2.21"
     releaseDate: 2026-01-26
@@ -173,8 +173,8 @@ releases:
     eol: 2026-07-01
     supportedIstioVersions: "1.26 - 1.28"
     ossmVersion: "3.2"
-    latest: "2.17.17"
-    latestReleaseDate: 2026-12-01
+    latest: "2.17.18"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "2.16"
     releaseDate: 2025-09-22
@@ -216,8 +216,8 @@ releases:
     eol: 2025-12-22
     supportedIstioVersions: "1.24 - 1.26"
     ossmVersion: "3.1"
-    latest: "2.11.20"
-    latestReleaseDate: 2026-12-01
+    latest: "2.11.21"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "2.10"
     releaseDate: 2025-05-19
