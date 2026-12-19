@@ -69,10 +69,9 @@ releases:
     latestReleaseDate: 2023-11-08
 
   - releaseCycle: "3.4"
-    staleReleaseThresholdDays: 1095 # LTS, still supported for enterprise, see https://developer.konghq.com/gateway/version-support-policy/
     lts: true
     releaseDate: 2023-08-09
-    eol: 2023-11-08 # Community Edition support ended with the 3.5 release; LTS applies to Enterprise
+    eol: 2023-11-08
     eoes: 2026-08-31
     latest: "3.4.2"
     latestReleaseDate: 2023-10-12
