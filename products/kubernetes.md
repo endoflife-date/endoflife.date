@@ -25,6 +25,13 @@ auto:
 
 # Support and EOL dates can be found on https://kubernetes.io/releases/patch-releases/#detailed-release-history-for-active-branches
 releases:
+  - releaseCycle: "1.38"
+    releaseDate: 2026-12-16
+    eoas: 2027-12-28
+    eol: 2028-02-28
+    latest: "1.38.0"
+    latestReleaseDate: 2026-12-16
+
   - releaseCycle: "1.37"
     releaseDate: 2026-08-26
     eoas: 2027-08-28
