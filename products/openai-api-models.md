@@ -30,6 +30,22 @@ auto:
     - openai_deprecations: https://developers.openai.com/api/docs/deprecations
 
 releases:
+  - releaseCycle: "gpt-live-1.2"
+    releaseLabel: "GPT-Live-1.2"
+    aliases: []
+    releaseDate: 2026-12-18 # https://openai.com/index/introducing-gpt-live-1-2/
+    eoas: false
+    eol: false
+    link: "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+
+  - releaseCycle: "gpt-6.3-astra"
+    releaseLabel: "GPT-6.3 Astra"
+    aliases: []
+    releaseDate: 2026-12-11 # https://openai.com/index/introducing-gpt-6-3-astra/
+    eoas: false
+    eol: false
+    link: "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+
   - releaseCycle: "gpt-live-1.1"
     releaseLabel: "GPT-Live-1.1"
     aliases:
@@ -638,7 +654,7 @@ releases:
     eoas: 2026-06-11
     eol: 2026-12-11
     link: "https://developers.openai.com/api/docs/models/gpt-5-pro"
-    recommendedReplacement: 'gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API'
+    recommendedReplacement: "gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API"
 
   - releaseCycle: "gpt-oss-120b"
     releaseLabel: "gpt-oss-120b"
@@ -688,7 +704,7 @@ releases:
     eoas: 2026-06-11
     eol: 2026-12-11
     link: "https://developers.openai.com/api/docs/models/o3-pro"
-    recommendedReplacement: 'gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API'
+    recommendedReplacement: "gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API"
 
   - releaseCycle: "o4-mini"
     releaseLabel: "o4-mini"
@@ -790,7 +806,7 @@ releases:
     eoas: 2026-04-22
     eol: 2026-10-23
     link: "https://developers.openai.com/api/docs/models/o1-pro"
-    recommendedReplacement: 'gpt-5.6-sol ( reasoning.mode: pro )'
+    recommendedReplacement: "gpt-5.6-sol ( reasoning.mode: pro )"
 
   - releaseCycle: "o3-deep-research"
     releaseLabel: "o3-deep-research"
@@ -1017,13 +1033,13 @@ releases:
     eol: false
     link: "https://developers.openai.com/api/docs/models/text-embedding-ada-002"
     recommendedReplacement: N/A
-
 ---
 
 > [OpenAI models](https://developers.openai.com/api/docs/models) are large language, image,
 > audio, transcription, embedding, and open-weight models available through the OpenAI API.
 
 {: .warning }
+
 > This page tracks stable model availability in the OpenAI API.
 > It does not include models in preview or available only through ChatGPT or third-party platforms.
 > OpenAI Daybreak Blue and OpenAI Daybreak Red models are also not documented on this page.
@@ -1031,7 +1047,8 @@ releases:
 OpenAI uses the following terms to describe the model lifecycle:
 
 - **Active**: The model is fully supported and recommended for use.
-- **Deprecated**: The model has been announced for retirement and is no longer recommended for new work. Requests to deprecated models will continue to work until retirement.
+- **Deprecated**: The model has been announced for retirement and is no longer recommended for new work.
+  Requests to deprecated models will continue to work until retirement.
 - **Shut down** or **sunsetted**: The model is no longer accessible. Requests to retired models will fail.
 
 Before shutting down a model, OpenAI generally provides at least six months' notice for generally available models
