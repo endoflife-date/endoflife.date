@@ -14,9 +14,9 @@ identifiers:
   - cpe: cpe:2.3:a:splunk:splunk
 
 auto:
-  disabled: true # there are anti-bot protection measures on https://docs.splunk.com
   methods:
-    - splunk: https://docs.splunk.com/Documentation/Splunk
+    - splunk: https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes
+      user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0"
 
 # EOL dates can be found on https://www.splunk.com/en_us/legal/splunk-software-support-policy.html.
 releases:
