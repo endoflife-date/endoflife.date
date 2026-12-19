@@ -18,6 +18,12 @@ auto:
 
 # EOL dates can be found on https://arangodb.com/subscriptions/end-of-life-notice/.
 releases:
+  - releaseCycle: "4.0"
+    releaseDate: 2026-12-14
+    eol: false
+    latest: "4.0.0"
+    latestReleaseDate: 2026-12-14
+
   - releaseCycle: "3.12"
     releaseDate: 2024-03-21
     eol: false
@@ -102,7 +108,6 @@ releases:
     latest: "2.8.11"
     latestReleaseDate: 2016-07-13
     link: null
-
 ---
 
 > [ArangoDB](https://arangodb.com/) is a graph database system developed by ArangoDB Inc. ArangoDB
