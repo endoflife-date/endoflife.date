@@ -17,15 +17,21 @@ identifiers:
 
 # eol(x) = releaseDate(x+2)
 releases:
+  - releaseCycle: "1.41"
+    releaseDate: 2026-12-14
+    eol: false
+    latest: "1.41.0"
+    latestReleaseDate: 2026-12-14
+
   - releaseCycle: "1.40"
     releaseDate: 2026-09-07
-    eol: false # releaseDate(1.42)
+    eol: false
     latest: "1.40.4"
     latestReleaseDate: 2026-11-23
 
   - releaseCycle: "1.39"
     releaseDate: 2026-06-08
-    eol: false # releaseDate(1.41)
+    eol: 2026-12-14
     latest: "1.39.3"
     latestReleaseDate: 2026-08-10
 
@@ -37,7 +43,7 @@ releases:
 
   - releaseCycle: "1.37"
     releaseDate: 2025-12-08
-    eol: 2026-06-08 # releaseDate(1.39)
+    eol: 2026-06-08
     latest: "1.37.3"
     latestReleaseDate: 2026-02-23
 
@@ -73,13 +79,13 @@ releases:
 
   - releaseCycle: "1.31"
     releaseDate: 2024-06-10
-    eol: 2024-12-09 # releaseDate(1.33)
+    eol: 2024-12-09
     latest: "1.31.3"
     latestReleaseDate: 2024-08-12
 
   - releaseCycle: "1.30"
     releaseDate: 2024-03-11
-    eol: 2024-09-09 # releaseDate(1.32)
+    eol: 2024-09-09
     latest: "1.30.3"
     latestReleaseDate: 2024-05-20
 
