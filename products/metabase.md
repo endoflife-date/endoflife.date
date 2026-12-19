@@ -41,22 +41,22 @@ auto:
 releases:
   - releaseCycle: "0.66"
     releaseDate: 2026-12-01
-    eol: 2027-02-01
-    latest: "0.66.1.2"
-    latestReleaseDate: 2026-12-17
+    eol: 2027-03-01
+    latest: "0.66.2"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "0.65"
     releaseDate: 2026-10-12
-    eol: 2027-01-01
-    latest: "0.65.10.4"
-    latestReleaseDate: 2026-12-17
+    eol: 2027-02-01
+    latest: "0.65.11.1"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "0.64"
     lts: true
     releaseDate: 2026-09-16
     eol: 2027-12-01
-    latest: "0.64.12"
-    latestReleaseDate: 2026-12-14
+    latest: "0.64.13"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "0.63"
     releaseDate: 2026-07-07
@@ -92,8 +92,8 @@ releases:
     lts: true
     releaseDate: 2025-12-17
     eol: 2027-02-17
-    latest: "0.58.46"
-    latestReleaseDate: 2026-12-14
+    latest: "0.58.47"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "0.57"
     releaseDate: 2025-11-01
