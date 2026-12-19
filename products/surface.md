@@ -25,7 +25,7 @@ releases:
     releaseLabel: "Surface RTX Spark Dev Box"
     releaseDate: 2026-11-24
     eol: 2032-11-24
-    link: https://microsoft.com/devbox
+    link: https://support.microsoft.com/en-us/surface/models/surface-rtx-spark-dev-box-features
 
   - releaseCycle: "laptop-ultra"
     releaseLabel: "Surface Laptop Ultra"
