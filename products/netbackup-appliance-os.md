@@ -12,6 +12,7 @@ auto:
   methods:
     - version_table: https://sort.veritas.com/eosl?prod=58991
       render_javascript: true
+      user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0"
       render_javascript_wait_for: "#eosl_tbl tbody tr"
       name_column: "Version"
       date_column: "Release Date(GA)"
@@ -19,6 +20,7 @@ auto:
       template: "{{value}}"
     - release_table: https://sort.veritas.com/eosl?prod=58991
       render_javascript: true
+      user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0"
       render_javascript_wait_for: "#eosl_tbl tbody tr"
       selector: "#eosl_tbl"
       fields:
