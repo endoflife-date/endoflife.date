@@ -109,6 +109,7 @@ releases:
     latestReleaseDate: 2021-09-01
 
   - releaseCycle: "2.13"
+    staleReleaseThresholdDays: 730 # still listed on https://www.scala-lang.org/download/all.html
     releaseDate: 2019-06-07
     eoas: false
     eol: false
@@ -126,7 +127,7 @@ releases:
     link: https://github.com/scala/scala/releases/tag/v__LATEST__
 
   - releaseCycle: "2.11"
-    staleReleaseThresholdDays: 3285 # still listed on https://www.scala-lang.org/download/all.html
+    staleReleaseThresholdDays: 3650 # still listed on https://www.scala-lang.org/download/all.html
     releaseDate: 2014-04-16
     eoas: 2016-11-03
     eol: false
@@ -135,14 +136,13 @@ releases:
     link: https://github.com/scala/scala/releases/tag/v__LATEST__
 
   - releaseCycle: "2.10"
-    staleReleaseThresholdDays: 3285 # still listed on https://www.scala-lang.org/download/all.html
+    staleReleaseThresholdDays: 3650 # still listed on https://www.scala-lang.org/download/all.html
     releaseDate: 2012-12-19
     eoas: 2014-04-17
     eol: false
     latest: "2.10.7"
     latestReleaseDate: 2017-11-09
     link: https://github.com/scala/scala/releases/tag/v__LATEST__
-
 ---
 
 > [Scala](https://www.scala-lang.org/) is a strong statically typed general-purpose programming
