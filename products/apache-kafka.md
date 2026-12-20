@@ -9,7 +9,7 @@ alternate_urls:
   - /kafka
 changelogTemplate: https://archive.apache.org/dist/kafka/__LATEST__/RELEASE_NOTES.html
 eolColumn: Support
-eoesColumn: Confluent Community software End of Support
+eoesColumn: Confluent Enterprise Standard End of Support
 # https://stackoverflow.com/a/51782038/374236
 versionCommand: ${KAFKA_HOME}/bin/kafka-topics.sh --version
 
@@ -42,10 +42,10 @@ releases:
   - releaseCycle: "4.3"
     releaseDate: 2026-05-20
     eol: false
+    eoes: 2028-06-17
     latest: "4.3.2"
     latestReleaseDate: 2026-10-20
 
-    eoes: 2028-06-17
   - releaseCycle: "4.2"
     releaseDate: 2026-02-17
     eol: false
@@ -55,7 +55,7 @@ releases:
 
   - releaseCycle: "4.1"
     releaseDate: 2025-09-02
-    eol: false
+    eol: 2026-10-26 # archive date from https://github.com/apache/kafka-site/commit/242456fde7fa2384339b9fbb0e91673e5d2859e2
     eoes: 2027-10-15
     latest: "4.1.2"
     latestReleaseDate: 2026-03-16
