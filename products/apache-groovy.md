@@ -60,7 +60,7 @@ releases:
     latestReleaseDate: 2026-12-19
 
   - releaseCycle: "3.0"
-    staleReleaseThresholdDays: 500 # still listed on https://github.com/apache/groovy?tab=security-ov-file#readme
+    staleReleaseThresholdDays: 730 # still listed on https://groovy.apache.org/download.html
     releaseDate: 2020-02-10
     eoas: 2022-01-25
     eol: false
