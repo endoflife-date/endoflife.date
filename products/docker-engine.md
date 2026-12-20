@@ -4,6 +4,8 @@ addedAt: 2021-11-01
 category: app
 iconSlug: docker
 permalink: /docker-engine
+alternate_urls:
+  - /docker
 versionCommand: docker version --format '{{.Server.Version}}'
 releasePolicyLink: https://github.com/moby/moby/blob/master/project/BRANCHES-AND-TAGS.md
 changelogTemplate: |
