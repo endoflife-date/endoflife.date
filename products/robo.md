@@ -43,6 +43,7 @@ releases:
     latestReleaseDate: 2026-11-20
 
   - releaseCycle: "4"
+    staleReleaseThresholdDays: 1460 # still listed as Stable on https://github.com/consolidation/robo#branches
     supportedPHPVersions: "8.0 - 8.3"
     releaseDate: 2022-04-21
     eoas: false
@@ -73,7 +74,6 @@ releases:
     eol: true # https://github.com/consolidation/robo/pull/1154#issuecomment-1989610031
     latest: "1.5.0"
     latestReleaseDate: 2021-10-07
-
 ---
 
 > [Robo](https://robo.li/) is a task runner written in PHP.
