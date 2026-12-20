@@ -9,6 +9,16 @@ releasePolicyLink: https://www.phpmyadmin.net/downloads/#versions
 changelogTemplate: "https://github.com/phpmyadmin/phpmyadmin/blob/QA_{{'__RELEASE_CYCLE__'|replace:'.','_'}}/ChangeLog"
 eoasColumn: true
 
+customFields:
+  - name: supportedPhpVersions
+    display: after-release-column
+    label: PHP
+    description: Supported PHP versions
+  - name: supportedMysqlMariadbVersions
+    display: after-release-column
+    label: MySQL/MariaDB
+    description: Supported MySQL/MariaDB versions
+
 auto:
   methods:
     - git: https://github.com/phpmyadmin/phpmyadmin.git
@@ -28,6 +38,8 @@ identifiers:
 
 releases:
   - releaseCycle: "5.2"
+    supportedPhpVersions: ">=7.2"
+    supportedMysqlMariadbVersions: ">=5.5"
     staleReleaseThresholdDays: 545 # https://www.phpmyadmin.net/downloads/#versions
     releaseDate: 2022-05-11
     eoas: false
@@ -36,6 +48,8 @@ releases:
     latestReleaseDate: 2025-10-07
 
   - releaseCycle: "5.1"
+    supportedPhpVersions: ">=7.1"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2021-02-24
     eoas: 2022-05-11
     eol: 2022-05-11
@@ -43,6 +57,8 @@ releases:
     latestReleaseDate: 2022-05-11
 
   - releaseCycle: "5.0"
+    supportedPhpVersions: ">=7.1"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2019-12-26
     eoas: 2021-02-24
     eol: 2021-02-24
@@ -50,6 +66,8 @@ releases:
     latestReleaseDate: 2020-10-15
 
   - releaseCycle: "4.9"
+    supportedPhpVersions: ">=5.5, <=7.4"
+    supportedMysqlMariadbVersions: ">=5.5"
     staleReleaseThresholdDays: 1460 # https://www.phpmyadmin.net/downloads/#versions
     lts: true
     releaseDate: 2019-06-04
@@ -59,6 +77,8 @@ releases:
     latestReleaseDate: 2023-02-07
 
   - releaseCycle: "4.8"
+    supportedPhpVersions: ">=5.5, <=7.2"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2018-04-07
     eoas: 2019-06-04
     eol: 2019-06-04
@@ -66,6 +86,8 @@ releases:
     latestReleaseDate: 2019-01-25
 
   - releaseCycle: "4.7"
+    supportedPhpVersions: ">=5.5, <=7.1"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2017-03-29
     eoas: 2018-04-07
     eol: 2018-04-07
@@ -73,6 +95,8 @@ releases:
     latestReleaseDate: 2018-03-05
 
   - releaseCycle: "4.6"
+    supportedPhpVersions: ">=5.5, <=7.1"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2016-03-17
     eoas: 2017-04-01
     eol: 2017-04-01
@@ -80,6 +104,8 @@ releases:
     latestReleaseDate: 2017-01-23
 
   - releaseCycle: "4.5"
+    supportedPhpVersions: ">=5.5, <=7.0"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2015-09-23
     eoas: 2016-04-01
     eol: 2016-04-01
@@ -88,6 +114,8 @@ releases:
     latestReleaseDate: 2016-02-29
 
   - releaseCycle: "4.4"
+    supportedPhpVersions: ">=5.3, <=7.0"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2015-04-01
     eoas: 2016-10-01
     eol: 2016-10-01
@@ -96,6 +124,8 @@ releases:
     latestReleaseDate: 2017-01-23
 
   - releaseCycle: "4.3"
+    supportedPhpVersions: ">=5.3, <=5.6"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2014-12-05
     eoas: 2015-10-01
     eol: 2015-10-01
@@ -104,6 +134,8 @@ releases:
     latestReleaseDate: 2015-09-09
 
   - releaseCycle: "4.2"
+    supportedPhpVersions: ">=5.3, <=5.6"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2014-05-08
     eoas: 2015-07-01
     eol: 2015-07-01
@@ -112,6 +144,8 @@ releases:
     latestReleaseDate: 2015-05-13
 
   - releaseCycle: "4.1"
+    supportedPhpVersions: ">=5.3, <=5.6"
+    supportedMysqlMariadbVersions: ">=5.5"
     releaseDate: 2013-12-11
     eoas: 2015-01-01
     eol: 2015-01-01
@@ -120,6 +154,8 @@ releases:
     latestReleaseDate: 2014-12-03
 
   - releaseCycle: "4.0"
+    supportedPhpVersions: ">=5.2, <=5.4"
+    supportedMysqlMariadbVersions: ">=5"
     lts: true
     releaseDate: 2013-05-03
     eoas: 2013-12-31
@@ -136,17 +172,3 @@ releases:
 
 Only the last release is usually supported. LTS branches are also maintained (security fixes only)
 to support older PHP versions.
-
-## Compatibility Matrix
-
-| PHPMyAdmin | PHP          | MySQL/MariaDB |
-| ---------- | ------------ | :------------ |
-| 5.2        | >=7.2        | >= 5.5        |
-| 5.0 - 5.1  | >=7.1        | >= 5.5        |
-| 4.9        | >=5.5, <=7.4 | >= 5.5        |
-| 4.8        | >=5.5, <=7.2 | >= 5.5        |
-| 4.6 - 4.7  | >=5.5, <=7.1 | >= 5.5        |
-| 4.5        | >=5.5, <=7.0 | >= 5.5        |
-| 4.4        | >=5.3, <=7.0 | >= 5.5        |
-| 4.1 - 4.3  | >=5.3, <=5.6 | >= 5.5        |
-| 4.0        | >=5.2, <=5.4 | >= 5          |
