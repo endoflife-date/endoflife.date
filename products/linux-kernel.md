@@ -29,6 +29,12 @@ identifiers:
 # LTS 2-year projected EOL see https://www.kernel.org/category/releases.html
 # non-LTS: releaseDate(x)+4 months
 releases:
+  - releaseCycle: "7.4"
+    releaseDate: 2026-12-20
+    eol: false
+    latest: "7.4"
+    latestReleaseDate: 2026-12-20
+
   - releaseCycle: "7.3"
     releaseDate: 2026-10-18
     eol: false
