@@ -20,15 +20,15 @@ releases:
   - releaseCycle: "5.2"
     releaseDate: 2026-07-14
     eol: 2029-07-31
-    latest: "5.2.1"
-    latestReleaseDate: 2026-10-08
+    latest: "5.2.2"
+    latestReleaseDate: 2026-11-25
     link: https://www.suse.com/releasenotes/x86_64/multi-linux-manager/__RELEASE_CYCLE__
 
   - releaseCycle: "5.1"
     releaseDate: 2025-07-31
     eol: 2027-07-31
-    latest: "5.1.5"
-    latestReleaseDate: 2026-08-24
+    latest: "5.1.6"
+    latestReleaseDate: 2026-11-25
     link: https://www.suse.com/releasenotes/x86_64/multi-linux-manager/__RELEASE_CYCLE__
 
   - releaseCycle: "5.0"
