@@ -190,6 +190,104 @@ releases:
     latest: "1.16.15"
     latestReleaseDate: 2020-09-02
 
+  - releaseCycle: "1.15"
+    releaseDate: 2019-06-19
+    eoas: true
+    eol: 2020-05-06
+    latest: "1.15.12"
+    latestReleaseDate: 2020-05-06
+
+  - releaseCycle: "1.14"
+    releaseDate: 2019-03-25
+    eoas: true
+    eol: 2019-12-11
+    latest: "1.14.10"
+    latestReleaseDate: 2019-12-11
+
+  - releaseCycle: "1.13"
+    releaseDate: 2018-12-03
+    eoas: true
+    eol: 2019-10-15
+    latest: "1.13.12"
+    latestReleaseDate: 2019-10-15
+
+  - releaseCycle: "1.12"
+    releaseDate: 2018-09-27
+    eoas: true
+    eol: 2019-07-08
+    latest: "1.12.10"
+    latestReleaseDate: 2019-07-08
+
+  - releaseCycle: "1.11"
+    releaseDate: 2018-06-27
+    eoas: true
+    eol: 2019-05-01
+    latest: "1.11.10"
+    latestReleaseDate: 2019-05-01
+
+  - releaseCycle: "1.10"
+    releaseDate: 2018-03-26
+    eoas: true
+    eol: 2019-02-13
+    latest: "1.10.13"
+    latestReleaseDate: 2019-02-13
+
+  - releaseCycle: "1.9"
+    releaseDate: 2017-12-15
+    eoas: true
+    eol: 2018-09-29
+    latest: "1.9.11"
+    latestReleaseDate: 2018-10-01
+
+  - releaseCycle: "1.8"
+    releaseDate: 2017-09-29
+    eoas: true
+    eol: 2018-07-12
+    latest: "1.8.15"
+    latestReleaseDate: 2018-07-11
+
+  - releaseCycle: "1.7"
+    releaseDate: 2017-06-30
+    eoas: true
+    eol: 2018-04-04
+    latest: "1.7.16"
+    latestReleaseDate: 2018-04-04
+
+  - releaseCycle: "1.6"
+    releaseDate: 2017-03-28
+    eoas: true
+    eol: 2017-11-23
+    latest: "1.6.13"
+    latestReleaseDate: 2017-11-22
+
+  - releaseCycle: "1.5"
+    releaseDate: 2016-12-13
+    eoas: true
+    eol: 2017-10-01
+    latest: "1.5.8"
+    latestReleaseDate: 2017-10-01
+
+  - releaseCycle: "1.4"
+    releaseDate: 2016-09-26
+    eoas: true
+    eol: 2017-04-21
+    latest: "1.4.12"
+    latestReleaseDate: 2017-04-20
+
+  - releaseCycle: "1.3"
+    releaseDate: 2016-07-01
+    eoas: true
+    eol: 2016-11-01
+    latest: "1.3.10"
+    latestReleaseDate: 2016-10-31
+
+  - releaseCycle: "1.2"
+    releaseDate: 2016-03-16
+    eoas: true
+    eol: 2016-10-23
+    latest: "1.2.7"
+    latestReleaseDate: 2016-10-22
+
 ---
 
 > [Kubernetes](https://kubernetes.io/) is an open-source container-orchestration system for
