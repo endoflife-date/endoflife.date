@@ -9,11 +9,17 @@ changelogTemplate: https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/har
 eolColumn: End of general support
 
 releases:
+  - releaseCycle: "2.16"
+    releaseDate: 2026-12-15
+    eol: false
+    latest: "2.16.0"
+    latestReleaseDate: 2026-12-15
+
   - releaseCycle: "2.15"
     releaseDate: 2026-04-23
     eol: false
-    latest: "2.15.7"
-    latestReleaseDate: 2026-11-18
+    latest: "2.15.8"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "2.14"
     releaseDate: 2026-01-20
