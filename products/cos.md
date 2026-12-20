@@ -51,29 +51,29 @@ releases:
     lts: true
     releaseDate: 2026-09-28
     eol: 2028-11-01
-    latest: "cos-133-19999-372-37"
-    latestReleaseDate: 2026-12-15
+    latest: "cos-133-19999-372-45"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "cos-129"
     lts: true
     releaseDate: 2026-05-21
     eol: 2028-07-01
-    latest: "cos-129-19506-739-31"
-    latestReleaseDate: 2026-12-15
+    latest: "cos-129-19506-739-41"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "cos-125"
     lts: true
     releaseDate: 2025-10-09
     eol: 2028-02-01
-    latest: "cos-125-19216-903-38"
-    latestReleaseDate: 2026-12-15
+    latest: "cos-125-19216-903-47"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "cos-121"
     lts: true
     releaseDate: 2025-04-14
     eol: 2027-03-01
-    latest: "cos-121-18867-757-30"
-    latestReleaseDate: 2026-12-15
+    latest: "cos-121-18867-757-35"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "cos-117"
     lts: true
