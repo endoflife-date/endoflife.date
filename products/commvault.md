@@ -11,15 +11,15 @@ identifiers:
   - cpe: cpe:2.3:a:commvault:commvault
 
 auto:
-  disabled: true # due to product is fetching versions from future, disable until 2026-12-01
   methods:
     - release_table: https://documentation.commvault.com/11.44/software/commvault_software_releases_release_types_and_release_tracks.html
       fields:
         releaseCycle: "Release"
         releaseDate: "Initial release date"
         eol: "End-of-life date"
-        latest: "Latest maintenance release"
-        latestReleaseDate: "Maintenance release date"
+    - version_table: https://documentation.commvault.com/11.44/software/commvault_software_releases_release_types_and_release_tracks.html
+      name_column: "Latest maintenance release"
+      date_column: "Maintenance release date"
 
 releases:
   - releaseCycle: "11.46"
