@@ -32,8 +32,8 @@ releases:
   - releaseCycle: "7.3"
     releaseDate: 2026-10-18
     eol: false
-    latest: "7.3.9"
-    latestReleaseDate: 2026-12-14
+    latest: "7.3.10"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "7.2"
     releaseDate: 2026-08-16
@@ -63,8 +63,8 @@ releases:
     lts: true
     releaseDate: 2025-11-30
     eol: 2028-12-31 # announced https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.18.68"
-    latestReleaseDate: 2026-12-14
+    latest: "6.18.69"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "6.17"
     releaseDate: 2025-09-28
@@ -100,8 +100,8 @@ releases:
     lts: true
     releaseDate: 2024-11-17
     eol: 2028-12-31 # Projected EOL from https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.12.122"
-    latestReleaseDate: 2026-12-14
+    latest: "6.12.123"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "6.11"
     releaseDate: 2024-09-15
@@ -137,8 +137,8 @@ releases:
     lts: true
     releaseDate: 2023-10-30
     eol: 2027-12-31 # Projected EOL from https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.6.165"
-    latestReleaseDate: 2026-12-14
+    latest: "6.6.166"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "6.5"
     releaseDate: 2023-08-27
@@ -168,8 +168,8 @@ releases:
     lts: true
     releaseDate: 2022-12-11
     eol: 2027-12-31 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=e6083565a79c3d711c1a76d9312b8c00e06b826b
-    latest: "6.1.195"
-    latestReleaseDate: 2026-12-14
+    latest: "6.1.196"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "6.0"
     releaseDate: 2022-10-02
