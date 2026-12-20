@@ -19,6 +19,19 @@ auto:
     - google-kubernetes-engine: https://cloud.google.com/kubernetes-engine/docs/release-notes-nochannel
       regex: '^(?P<version>\d+\.\d+\.\d+-gke\.\d+).*$'
       template: "{{version}}"
+    - release_table: https://docs.cloud.google.com/kubernetes-engine/docs/release-schedule
+      selector: "table.gke-release-schedule"
+      fields:
+        releaseCycle: "Minor version (release date)"
+        releaseDate:
+          column: 4
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})$'
+        eol:
+          column: 10
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})$'
+        eoes:
+          column: 11
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})$'
 
 # As per https://cloud.google.com/kubernetes-engine/docs/release-schedule:
 # - releaseDate = availability date of the of the Regular release channel,
