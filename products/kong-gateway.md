@@ -15,6 +15,7 @@ eoesColumn: Enterprise Support
 auto:
   methods:
     - git: https://github.com/Kong/kong.git
+      regex_exclude: '^v?0\.'
     - release_table: https://developer.konghq.com/gateway/version-support-policy/#older-versions
       selector: "#older-versions + .content table"
       fields:
