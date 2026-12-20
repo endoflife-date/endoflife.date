@@ -27,6 +27,18 @@ auto:
           regex: '^(?P<value>.+\s+\d+).*$'
 
 releases:
+  - releaseCycle: "1.37"
+    releaseDate: 2026-10-31
+    eol: 2027-10-31
+
+  - releaseCycle: "1.36"
+    releaseDate: 2026-05-31
+    eol: 2027-05-30
+
+  - releaseCycle: "1.35"
+    releaseDate: 2026-02-28
+    eol: 2027-02-28
+
   - releaseCycle: "1.34"
     releaseDate: 2025-09-30
     eol: 2026-09-30
@@ -94,7 +106,8 @@ release cycle, iterating through the creation, maintenance, and discontinuation 
 
 Starting from v1.31, ACK has expanded its support for Kubernetes versions from only even-numbered minor releases,
 such as v1.28 and v1.30, to include all minor versions. Additionally, for Kubernetes minor versions 1.31 and later,
-the ACK support cycle has been adjusted to one year.
+the standard support cycle is one year. For Kubernetes 1.34 and later, ACK Managed Pro clusters can optionally receive
+12 months of extended support after standard support ends. The EOL dates listed here are the standard support end dates.
 
 ## Upgrading
 
