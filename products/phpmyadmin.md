@@ -11,11 +11,11 @@ eoasColumn: true
 
 customFields:
   - name: supportedPhpVersions
-    display: after-release-column
+    display: api-only
     label: PHP
     description: Supported PHP versions
   - name: supportedMysqlMariadbVersions
-    display: after-release-column
+    display: api-only
     label: MySQL/MariaDB
     description: Supported MySQL/MariaDB versions
 
@@ -172,3 +172,11 @@ releases:
 
 Only the last release is usually supported. LTS branches are also maintained (security fixes only)
 to support older PHP versions.
+
+## Compatibility Matrix
+
+{% include table.html
+labels="phpMyAdmin,PHP,MySQL/MariaDB"
+fields="releaseCycle,supportedPhpVersions,supportedMysqlMariadbVersions"
+types="string,string,string"
+rows=page.releases %}
