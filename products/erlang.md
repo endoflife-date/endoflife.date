@@ -11,6 +11,7 @@ changelogTemplate: https://github.com/erlang/otp/releases/tag/OTP-__LATEST__
 eoasColumn: true
 
 identifiers:
+  - purl: pkg:github/erlang/otp
   - repology: erlang
   - cpe: cpe:2.3:a:erlang:erlang\/otp
 

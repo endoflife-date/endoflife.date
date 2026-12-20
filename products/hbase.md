@@ -13,6 +13,7 @@ changelogTemplate: https://github.com/apache/hbase/blob/rel/__LATEST__/RELEASENO
 eolColumn: Service Status
 
 identifiers:
+  - purl: pkg:github/apache/hbase
   - repology: hbase
   - cpe: cpe:/a:apache:hbase
   - cpe: cpe:2.3:a:apache:hbase

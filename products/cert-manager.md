@@ -12,6 +12,7 @@ changelogTemplate: https://github.com/cert-manager/cert-manager/releases/tag/v__
 eolColumn: Support
 
 identifiers:
+  - purl: pkg:github/cert-manager/cert-manager
   - repology: cert-manager
 
 auto:

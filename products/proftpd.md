@@ -10,6 +10,7 @@ eolColumn: Maintenance Support
 eoasColumn: Stable Support
 
 identifiers:
+  - purl: pkg:github/proftpd/proftpd
   - repology: proftpd
   - cpe: cpe:2.3:a:proftpd:proftpd
 

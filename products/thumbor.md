@@ -8,6 +8,7 @@ versionCommand: thumbor --version
 changelogTemplate: https://github.com/thumbor/thumbor/releases/tag/__LATEST__
 
 identifiers:
+  - purl: pkg:github/thumbor/thumbor
   - repology: thumbor
 
 auto:

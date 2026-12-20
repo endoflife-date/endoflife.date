@@ -16,6 +16,7 @@ auto:
         - '^v6\.7\.[0-5]'
 
 identifiers:
+  - purl: pkg:github/notepad-plus-plus/notepad-plus-plus
   - repology: notepad%2B%2B
 
 # eol(x) = releaseDate(x+1)

@@ -18,6 +18,7 @@ auto:
     - git: https://github.com/rust-lang/rust.git
 
 identifiers:
+  - purl: pkg:github/rust-lang/rust
   - repology: rust
   - cpe: cpe:2.3:a:rust-lang:rust
 

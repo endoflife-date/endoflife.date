@@ -249,6 +249,7 @@ identifiers:
   - purl: pkg:rpm/bellsoft-java8-lite?repository_url=https://yum.bell-sw.com
   - purl: pkg:rpm/bellsoft-java8-runtime?repository_url=https://yum.bell-sw.com
   - purl: pkg:rpm/bellsoft-java8-runtime-full?repository_url=https://yum.bell-sw.com
+  - purl: pkg:github/bell-sw/liberica
 
 # There is one repository for each major release (except for 15 and 16).
 auto:

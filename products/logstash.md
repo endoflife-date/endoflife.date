@@ -10,6 +10,7 @@ changelogTemplate: https://www.elastic.co/docs/release-notes/logstash#logstash-_
 eolColumn: Support
 
 identifiers:
+  - purl: pkg:github/elastic/logstash
   - repology: logstash
   - cpe: cpe:/a:elastic:logstash
   - cpe: cpe:2.3:a:elastic:logstash

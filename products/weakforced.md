@@ -16,6 +16,7 @@ auto:
     - git: https://github.com/PowerDNS/weakforced.git
 
 identifiers:
+  - purl: pkg:github/powerdns/weakforced
   - repology: weakforced
 
 releases:

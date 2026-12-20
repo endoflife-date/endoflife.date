@@ -9,6 +9,7 @@ alternate_urls:
 changelogTemplate: https://theforeman.org/manuals/__RELEASE_CYCLE__/index.html#Releasenotesfor__RELEASE_CYCLE__
 
 identifiers:
+  - purl: pkg:github/theforeman/foreman
   - repology: foreman
   - cpe: cpe:2.3:a:theforeman:foreman
 

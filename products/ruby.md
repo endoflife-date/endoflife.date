@@ -29,6 +29,7 @@ identifiers:
   - purl: pkg:rpm/fedora/ruby
   - purl: pkg:rpm/redhat/ruby
   - purl: pkg:rpm/centos/ruby
+  - purl: pkg:github/ruby/ruby
   - cpe: cpe:/a:ruby-lang:ruby
   - cpe: cpe:2.3:a:ruby-lang:ruby
 

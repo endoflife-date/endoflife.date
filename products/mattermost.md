@@ -25,6 +25,7 @@ auto:
           regex: '^(?P<value>\d+\-\d+-\d+).*$'
 
 identifiers:
+  - purl: pkg:github/mattermost/mattermost-server
   - repology: mattermost
   - cpe: cpe:2.3:a:mattermost:mattermost_server
 

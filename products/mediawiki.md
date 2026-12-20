@@ -10,6 +10,7 @@ changelogTemplate: https://www.mediawiki.org/wiki/Release_notes/__RELEASE_CYCLE_
 eolColumn: End-of-Life
 
 identifiers:
+  - purl: pkg:github/wikimedia/mediawiki
   - repology: mediawiki
   - cpe: cpe:/a:mediawiki:mediawiki
   - cpe: cpe:2.3:a:mediawiki:mediawiki

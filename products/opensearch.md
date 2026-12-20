@@ -38,6 +38,7 @@ auto:
 identifiers:
   - repology: opensearch
   - purl: pkg:docker/opensearchproject/opensearch
+  - purl: pkg:github/opensearch-project/opensearch
   - cpe: cpe:2.3:a:amazon:opensearch
 
 releases:

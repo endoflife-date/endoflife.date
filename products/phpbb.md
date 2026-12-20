@@ -8,6 +8,7 @@ permalink: /phpbb
 eoasColumn: true
 
 identifiers:
+  - purl: pkg:github/phpbb/phpbb
   - repology: phpbb
   - cpe: cpe:/a:phpbb:phpbb
   - cpe: cpe:2.3:a:phpbb:phpbb

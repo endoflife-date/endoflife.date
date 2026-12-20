@@ -11,6 +11,7 @@ eolColumn: Support
 
 identifiers:
   - purl: pkg:docker/sourcegraph/sg
+  - purl: pkg:github/sourcegraph/deploy-sourcegraph-docker
   - cpe: cpe:2.3:a:sourcegraph:sourcegraph
 
 auto:

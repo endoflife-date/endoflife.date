@@ -10,6 +10,8 @@ eolColumn: OSS Support
 eoesColumn: Commercial Support
 
 identifiers:
+  - purl: pkg:github/centreon/centreon
+  - purl: pkg:github/centreon/centreon-archived
   - cpe: cpe:2.3:a:centreon:centreon
 
 auto:

@@ -12,6 +12,7 @@ eolColumn: Community Support
 eoesColumn: Extended Commercial Support
 
 identifiers:
+  - purl: pkg:github/rabbitmq/rabbitmq-server
   - repology: rabbitmq-server
   - cpe: cpe:/a:pivotal_software:rabbitmq
   - cpe: cpe:2.3:a:pivotal_software:rabbitmq

@@ -11,6 +11,7 @@ auto:
     - git: https://github.com/PrivateBin/PrivateBin.git
 
 identifiers:
+  - purl: pkg:github/privatebin/privatebin
   - repology: privatebin
   - cpe: cpe:2.3:a:privatebin:privatebin
 

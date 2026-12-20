@@ -8,6 +8,7 @@ releasePolicyLink: https://arango.ai/arangodb-product-support-end-of-life-announ
 changelogTemplate: "https://docs.arango.ai/arangodb/stable/release-notes/version-__RELEASE_CYCLE__/"
 
 identifiers:
+  - purl: pkg:github/arangodb/arangodb
   - repology: arangodb
   - cpe: cpe:/a:arangodb:arangodb
   - cpe: cpe:2.3:a:arangodb:arangodb

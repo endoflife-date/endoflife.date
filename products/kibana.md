@@ -10,6 +10,7 @@ changelogTemplate: "https://www.elastic.co/guide/en/kibana/{{'__LATEST__'|split:
 eolColumn: Support
 
 identifiers:
+  - purl: pkg:github/elastic/kibana
   - repology: kibana
   - cpe: cpe:/a:elastic:kibana
   - cpe: cpe:2.3:a:elastic:kibana

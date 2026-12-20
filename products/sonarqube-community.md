@@ -13,6 +13,7 @@ changelogTemplate: https://github.com/SonarSource/sonarqube/releases/tag/__LATES
 eolColumn: Support
 
 identifiers:
+  - purl: pkg:github/sonarsource/sonarqube
   - repology: sonarqube
   - cpe: cpe:2.3:a:sonarsource:sonarqube
 

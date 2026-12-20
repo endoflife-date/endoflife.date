@@ -9,6 +9,7 @@ releasePolicyLink: https://www.redmine.org/projects/redmine/news
 changelogTemplate: "https://www.redmine.org/projects/redmine/wiki/Changelog_{{'__RELEASE_CYCLE__'|replace:'.','_'}}"
 
 identifiers:
+  - purl: pkg:github/redmine/redmine
   - repology: redmine
   - cpe: cpe:/a:redmine:redmine
   - cpe: cpe:2.3:a:redmine:redmine

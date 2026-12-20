@@ -10,6 +10,7 @@ changelogTemplate: "https://github.com/podman-container-tools/podman/releases/ta
 releasePolicyLink: https://github.com/podman-container-tools/community/blob/main/SUPPORT.md
 
 identifiers:
+  - purl: pkg:github/podman-container-tools/podman
   - repology: podman
   - cpe: cpe:2.3:a:podman_project:podman
 
