@@ -11,15 +11,15 @@ identifiers:
   - cpe: cpe:2.3:a:commvault:commvault
 
 auto:
-  disabled: true # due to product is fetching versions from future, disable until 2026-12-01
   methods:
     - release_table: https://documentation.commvault.com/11.44/software/commvault_software_releases_release_types_and_release_tracks.html
       fields:
         releaseCycle: "Release"
         releaseDate: "Initial release date"
         eol: "End-of-life date"
-        latest: "Latest maintenance release"
-        latestReleaseDate: "Maintenance release date"
+    - version_table: https://documentation.commvault.com/11.44/software/commvault_software_releases_release_types_and_release_tracks.html
+      name_column: "Latest maintenance release"
+      date_column: "Maintenance release date"
 
 releases:
   - releaseCycle: "11.46"
@@ -33,8 +33,8 @@ releases:
     lts: true
     releaseDate: 2026-06-15
     eol: 2028-12-15
-    latest: "11.44.30"
-    latestReleaseDate: 2026-11-03
+    latest: "11.44.37"
+    latestReleaseDate: 2026-12-01
     link: https://documentation.commvault.com/11.44/software/maintenance_release_in_11_44.html
 
   - releaseCycle: "11.42"
@@ -48,8 +48,8 @@ releases:
     lts: true
     releaseDate: 2025-06-15
     eol: 2027-12-15
-    latest: "11.40.83"
-    latestReleaseDate: 2026-11-03
+    latest: "11.40.88"
+    latestReleaseDate: 2026-12-01
     link: https://documentation.commvault.com/11.40/software/list_of_maintenance_releases_in_11_40.html
 
   - releaseCycle: "11.38"
@@ -64,8 +64,8 @@ releases:
     releaseLabel: "2024E"
     releaseDate: 2024-08-15
     eol: 2027-06-15
-    latest: "11.36.130"
-    latestReleaseDate: 2026-11-03
+    latest: "11.36.134"
+    latestReleaseDate: 2026-12-01
     link: https://documentation.commvault.com/2024e/software/list_of_maintenance_releases_for_commvault_platform_release_2024e.html
 
   - releaseCycle: "11.32"

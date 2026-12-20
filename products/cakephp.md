@@ -21,6 +21,7 @@ customFields:
     link: https://github.com/cakephp/cakephp/wiki#version-map
 
 identifiers:
+  - purl: pkg:composer/cakephp/cakephp
   - purl: pkg:github/cakephp/cakephp
   - repology: cakephp
   - cpe: cpe:/a:cakephp:cakephp

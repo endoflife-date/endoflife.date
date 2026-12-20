@@ -32,8 +32,8 @@ releases:
     releaseDate: 2026-03-06
     eoas: false
     eol: 2027-02-28
-    latest: "25.12.6"
-    latestReleaseDate: 2026-10-18
+    latest: "25.12.7"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "24.10"
     releaseDate: 2025-02-06
@@ -83,6 +83,7 @@ releases:
     releaseDate: 2017-02-22
     latestReleaseDate: 2019-06-21
     latest: "17.01.7"
+
 ---
 
 > [OpenWrt](https://openwrt.org/) is a highly extensible GNU/Linux distribution for embedded devices

@@ -41,23 +41,23 @@ releases:
     releaseDate: 2026-10-22
     eol: 2029-10-22
     technicalGuidance: 2030-10-22
-    latest: "8.2609"
-    latestReleaseDate: 2026-10-22
+    latest: "8.2609.1"
+    latestReleaseDate: 2026-11-26
 
   - releaseCycle: "8.2606"
     releaseDate: 2026-08-24
     eol: 2029-08-24
     technicalGuidance: 2030-08-24
-    latest: "8.2606"
-    latestReleaseDate: 2026-08-24
+    latest: "8.2606.1"
+    latestReleaseDate: 2026-11-26
 
   - releaseCycle: "8.2603"
     releaseDate: 2026-04-14
     eol: 2029-04-14
     technicalGuidance: 2030-04-14
     lts: true
-    latest: "8.2603"
-    latestReleaseDate: 2026-04-14
+    latest: "8.2603.1"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "8.2512"
     releaseDate: 2025-12-16
@@ -79,8 +79,8 @@ releases:
     eol: 2028-04-15
     technicalGuidance: 2029-04-15
     lts: true
-    latest: "8.2503.2"
-    latestReleaseDate: 2026-07-09
+    latest: "8.2503.3"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "8.2412"
     releaseDate: 2025-01-28
@@ -101,8 +101,8 @@ releases:
     eol: 2027-04-23
     technicalGuidance: 2028-04-23
     lts: true
-    latest: "8.2312.2"
-    latestReleaseDate: 2025-11-02
+    latest: "8.2312.4"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "8.2309"
     releaseDate: 2023-10-26
