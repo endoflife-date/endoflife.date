@@ -86,6 +86,7 @@ releases:
     releaseDate: 2024-07-31
     eoas: 2025-07-31
     eol: 2025-09-30
+    eoes: 2026-07-30
     latest: "1.30.14-gke.2866000"
     latestReleaseDate: 2026-07-30
 
@@ -93,6 +94,7 @@ releases:
     releaseDate: 2024-01-26
     eoas: 2025-02-28
     eol: 2025-04-12
+    eoes: 2026-01-25
     latest: "1.29.15-gke.2725000"
     latestReleaseDate: 2026-01-29
 
@@ -100,6 +102,7 @@ releases:
     releaseDate: 2023-12-04
     eoas: 2024-12-31
     eol: 2025-02-04
+    eoes: 2026-01-09
     latest: "1.28.15-gke.3290000"
     latestReleaseDate: 2026-01-07
 
@@ -107,6 +110,7 @@ releases:
     releaseDate: 2023-06-15
     eoas: 2024-07-31
     eol: 2024-10-01
+    eoes: 2025-06-14
     latest: "1.27.16-gke.2894000"
     latestReleaseDate: 2025-06-18
 
@@ -187,8 +191,7 @@ releases:
 {: .warning }
 
 > This page uses release information from the _No Channel (Static)_ channel.
-> Releases only present in the _Rapid_ channel are not considered stable
-> because they are excluded from [GKE SLA](https://cloud.google.com/kubernetes-engine/sla).
+> Releases only present in the _Rapid_ channel are not considered stable because they are excluded from [GKE SLA](https://cloud.google.com/kubernetes-engine/sla).
 
 GKE offers [two modes of operations](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/autopilot-overview#comparison):
 
@@ -200,10 +203,8 @@ GKE offers [two modes of operations](https://docs.cloud.google.com/kubernetes-en
 GKE performs automatic upgrades of your cluster control plane, regardless of whether your cluster is enrolled in a release channel or not.
 Control plane upgrades cannot be disabled.
 
-[GKE provides about 14 months of standard support](https://docs.cloud.google.com/kubernetes-engine/versioning) for each Kubernetes minor version
-once the version has been made available in the Regular channel.
-Nodes and node pool versions can be up to two minor versions older than the control plane
-as per the [Kubernetes version skew policy](https://kubernetes.io/releases/version-skew-policy/).
+[GKE provides about 14 months of standard support](https://docs.cloud.google.com/kubernetes-engine/versioning) for each Kubernetes minor version once the version has been made available in the Regular channel.
+Nodes and node pool versions can be up to two minor versions older than the control plane as per the [Kubernetes version skew policy](https://kubernetes.io/releases/version-skew-policy/).
 
 New GKE Standard clusters are created with a default version, a stable release of a recent Kubernetes minor version or patch release.
 Versions newer than the default are also generally available weekly.
@@ -213,12 +214,12 @@ Autopilot clusters are enrolled in a release channel (defaults to standard) inst
 
 GKE offers [four release channels](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/release-channels):
 Rapid, Regular (default), Stable, and Extended.
+
 GKE automatically manages the version and upgrade cadence for a cluster and its node pools if it is enrolled in a release channel.
 All channels offer supported releases of GKE and are considered generally available (GA).
-Clusters enrolled in the Extended channel can stay on a minor version beyond the end of standard
-support. They continue to receive security patches during the extended support period, for up to
-24 months of total support from availability in the Regular channel. Google publishes both dates in
-the [GKE release schedule](https://docs.cloud.google.com/kubernetes-engine/docs/release-schedule).
+
+Clusters enrolled in the Extended channel can stay on a minor version beyond the end of standard support.
+They continue to receive security patches during the extended support period, for up to 24 months of total support from availability in the Regular channel.
 
 ## No Channel (Static)
 
@@ -228,7 +229,6 @@ They must still adhere to the Kubernetes version and version skew support policy
 
 Google may automatically [upgrade your nodes for security and compatibility purposes](https://docs.cloud.google.com/kubernetes-engine/upgrades#automatic_node_upgrades_for_security_and_compatibility) in select cases.
 
-[Security bulletins for GKE](https://docs.cloud.google.com/kubernetes-engine/security-bulletins)
-are published along with an [RSS Feed](https://docs.cloud.google.com/static/feeds/gke-security-bulletins.xml).
+[Security bulletins for GKE](https://docs.cloud.google.com/kubernetes-engine/security-bulletins) are published along with an [RSS Feed](https://docs.cloud.google.com/static/feeds/gke-security-bulletins.xml).
 Please consult the [upgrade guide](https://docs.cloud.google.com/kubernetes-engine/upgrades) before upgrading.
 [Upgrade notifications](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/cluster-notifications) are available over Pub/Sub as well.
