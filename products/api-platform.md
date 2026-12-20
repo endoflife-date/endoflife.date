@@ -22,9 +22,16 @@ identifiers:
 # eoas(x) = releaseDate(x+1)
 # eol(x) = releaseDate(x+2)
 releases:
+  - releaseCycle: "5.1"
+    releaseDate: 2026-12-19
+    eoas: false
+    eol: false
+    latest: "5.1.0"
+    latestReleaseDate: 2026-12-19
+
   - releaseCycle: "5.0"
     releaseDate: 2026-09-16
-    eoas: false
+    eoas: 2026-12-19
     eol: false
     latest: "5.0.15"
     latestReleaseDate: 2026-12-18
