@@ -18,6 +18,13 @@ auto:
 
 # EOL dates can be found on https://arangodb.com/subscriptions/end-of-life-notice/.
 releases:
+  - releaseCycle: "4.0"
+    releaseDate: 2026-12-14
+    eol: false
+    latest: "4.0.0"
+    latestReleaseDate: 2026-12-14
+    link: https://github.com/arangodb/arangodb/blob/v4.0.0/CHANGELOG
+
   - releaseCycle: "3.12"
     releaseDate: 2024-03-21
     eol: false
