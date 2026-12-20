@@ -66,8 +66,7 @@ auto:
         releaseDate: "$.phases[?(@.name == 'General availability')].date"
         eol: "$.phases[?(@.name == 'Full support')].date"
         eoes: "$.phases[?(@.name == 'Extended life cycle support (ELS) 1')].date"
-    # Versions are retrieved from the errata of the RPM packages. Release cycles 7 and 6 are
-    # not updated anymore.
+    # Versions are retrieved from the errata of the RPM packages.
     - red-hat-build-of-openjdk: "https://access.redhat.com/hydra/rest/securitydata/csaf.json"
       packages:
         "25": java-25-openjdk
@@ -75,6 +74,8 @@ auto:
         "17": java-17-openjdk
         "11": java-11-openjdk
         "8": java-1.8.0-openjdk
+        "7": java-1.7.0-openjdk
+        "6": java-1.6.0-openjdk
 
 # EOL dates can be found on https://access.redhat.com/articles/1299013.
 releases:
@@ -83,32 +84,32 @@ releases:
     eol: 2030-12-31
     eoes: 2033-09-30
     # https://access.redhat.com/downloads/content/java-25-openjdk/x86_64/package-latest
-    latest: "25.0.5.0.8-1.0"
-    latestReleaseDate: 2026-10-27
+    latest: "25.0.5.1.2-1.1"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "21"
     releaseDate: 2023-11-14
     eol: 2029-12-31
     eoes: 2031-09-30
     # https://access.redhat.com/downloads/content/java-21-openjdk/x86_64/package-latest
-    latest: "21.0.13.0.9-1.2"
-    latestReleaseDate: 2026-10-29
+    latest: "21.0.13.1.2-1.2"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "17"
     releaseDate: 2021-11-11 # RHEL 8.4
     eol: 2027-12-31
     eoes: 2029-01-31
     # https://access.redhat.com/downloads/content/java-17-openjdk/x86_64/package-latest
-    latest: "17.0.21.0.9-2.2"
-    latestReleaseDate: 2026-10-31
+    latest: "17.0.21.1.2-2.2"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "11"
     releaseDate: 2018-10-01 # RHEL 7.6
     eol: 2024-10-31
     eoes: 2032-01-31
     # https://access.redhat.com/downloads/content/java-11-openjdk/x86_64/package-latest
-    latest: "11.0.33.0.10-1"
-    latestReleaseDate: 2026-11-05
+    latest: "11.0.33.1.1-1"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "8"
     releaseLabel: "OpenJDK 8 (1.8)"
@@ -116,8 +117,8 @@ releases:
     eol: 2026-11-30
     eoes: 2032-12-31
     # https://access.redhat.com/downloads/content/java-1.8.0-openjdk/x86_64/package-latest
-    latest: "1.8.0.504.b01-1.2"
-    latestReleaseDate: 2026-08-20
+    latest: "1.8.0.514.b01-1.2"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "7"
     releaseLabel: "OpenJDK 7 (1.7)"
@@ -126,7 +127,7 @@ releases:
     eoes: false
     # https://access.redhat.com/downloads/content/java-1.7.0-openjdk/x86_64/package-latest
     latest: "1.7.0.261-2.6.22.2"
-    latestReleaseDate: 2020-04-15
+    latestReleaseDate: 2020-04-21
     link: null
 
   - releaseCycle: "6"
@@ -136,8 +137,9 @@ releases:
     eoes: false
     # https://access.redhat.com/downloads/content/java-1.6.0-openjdk/x86_64/package-latest
     latest: "1.6.0.41-1.13.13.1"
-    latestReleaseDate: 2017-01-04
+    latestReleaseDate: 2017-01-13
     link: null
+
 ---
 
 > [Red Hat build of OpenJDK](https://access.redhat.com/products/openjdk/) is a build of the Open
