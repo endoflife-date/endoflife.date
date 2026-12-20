@@ -19,7 +19,9 @@ auto:
   disabled: true # Don't work in headless mode, probably due to anti-bot measures ?
   methods:
     - release_table: https://www.sony.co.uk/electronics/support/articles/SX243901
+      user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0"
       render_javascript: true
+      render_javascript_headless: false
       render_javascript_wait_for: "table"
       header_selector: "tr:nth-of-type(1)"
       fields:
