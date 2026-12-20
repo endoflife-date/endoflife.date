@@ -51,6 +51,7 @@ auto:
           selector: "$.elts_until"
           regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
 
+# Release cycle numbers correspond to TYPO3 major versions listed at https://get.typo3.org/.
 releases:
   - releaseCycle: "14"
     supportedPhpVersions: "8.2 - 8.5"
