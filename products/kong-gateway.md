@@ -112,6 +112,69 @@ releases:
     latest: "2.8.5"
     latestReleaseDate: 2024-06-24
 
+  - releaseCycle: "2.7"
+    releaseDate: 2021-12-15
+    eol: 2022-04-06
+    eoes: 2024-08-24
+    latest: "2.7.2"
+    latestReleaseDate: 2022-04-06
+
+  - releaseCycle: "2.6"
+    releaseDate: 2021-09-27
+    eol: 2022-04-06
+    eoes: 2024-08-24
+    latest: "2.6.1"
+    latestReleaseDate: 2022-04-06
+
+  - releaseCycle: "2.5"
+    releaseDate: 2021-07-13
+    eol: 2022-04-25
+    eoes: 2023-08-24
+    latest: "2.5.2"
+    latestReleaseDate: 2022-04-25
+
+  - releaseCycle: "2.4"
+    releaseDate: 2021-04-13
+    eol: 2022-05-23
+    eoes: 2023-08-24
+    latest: "2.4.2"
+    latestReleaseDate: 2022-05-23
+
+  - releaseCycle: "2.3"
+    releaseDate: 2021-01-12
+    eol: 2022-05-23
+    eoes: 2023-08-24
+    latest: "2.3.4"
+    latestReleaseDate: 2022-05-23
+
+  - releaseCycle: "2.2"
+    releaseDate: 2020-10-29
+    eol: 2021-03-05
+    eoes: 2023-08-24
+    latest: "2.2.2"
+    latestReleaseDate: 2021-03-05
+
+  - releaseCycle: "2.1"
+    releaseDate: 2020-07-16
+    eol: 2020-10-29
+    eoes: 2023-08-24
+    latest: "2.1.4"
+    latestReleaseDate: 2020-09-18
+
+  - releaseCycle: "1.5"
+    releaseDate: 2020-01-20
+    eol: 2020-03-20
+    eoes: 2022-04-09
+    latest: "1.5.1"
+    latestReleaseDate: 2020-03-20
+
+  - releaseCycle: "1.3"
+    releaseDate: 2019-08-21
+    eol: 2020-01-20
+    eoes: 2021-11-04
+    latest: "1.3.1"
+    latestReleaseDate: 2020-01-09
+
 ---
 
 > [Kong Gateway](https://konghq.com/products/kong-gateway) (also known as _Kong_ or
