@@ -28,12 +28,9 @@ identifiers:
 # Policy is not clear, maybe a more precise answer will be available someday on
 # https://discuss.konghq.com/t/question-about-the-support-policy-on-kong-community/11891.
 #
-# For now, for non-LTS releases:
+# For now, Community Edition release lines (including LTS-designated releases) are considered
+# supported until the next minor release; LTS support periods apply to Enterprise Edition.
 # - eol(x) = MAX(latestReleaseDate, releaseDate(X+1))
-# - eoes(x) = End of Full Support date from https://developer.konghq.com/gateway/version-support-policy/#older-versions.
-#
-# For now, for LTS releases:
-# - eol(x) = true / false (the rule is still unclear)
 # - eoes(x) = End of Full Support date from https://developer.konghq.com/gateway/version-support-policy/#older-versions.
 releases:
   - releaseCycle: "3.9"
@@ -72,10 +69,9 @@ releases:
     latestReleaseDate: 2023-11-08
 
   - releaseCycle: "3.4"
-    staleReleaseThresholdDays: 1095 # LTS, still supported for enterprise, see https://developer.konghq.com/gateway/version-support-policy/
     lts: true
     releaseDate: 2023-08-09
-    eol: false
+    eol: 2023-11-08
     eoes: 2026-08-31
     latest: "3.4.2"
     latestReleaseDate: 2023-10-12
@@ -131,7 +127,8 @@ of the Enterprise Edition.
 Kong Gateway follows [Semantic Versioning](https://semver.org/).
 The Community Edition does not have a clearly defined release policy but, looking at the
 recent history, minor versions are released every 10 weeks and supported until the next minor
-release. Some minor versions are also designated LTS and supported much longer.
+release. The LTS designation and longer support periods apply to the Enterprise Edition and do
+not extend Community Edition support beyond the next minor release.
 
 Extended support by Kong Inc. is also available with [Kong Gateway Enterprise Edition](https://developer.konghq.com/gateway/version-support-policy/).
 With this edition there is 1 year of support for minor versions and 3 years for LTS versions.
