@@ -127,6 +127,22 @@ releases:
     latest: "7.6.58"
     latestReleaseDate: 2022-09-12
 
+  - releaseCycle: "6"
+    releaseDate: 2012-11-27
+    eoas: true
+    eol: 2017-04-04
+    eoes: 2021-03-31
+    latest: "6.2.31"
+    latestReleaseDate: 2017-04-18
+
+  - releaseCycle: "4"
+    releaseDate: 2006-04-07
+    eoas: true
+    eol: 2012-11-27
+    eoes: 2015-11-27
+    latest: "4.7.20"
+    latestReleaseDate: 2014-10-22
+
 ---
 
 > [TYPO3](https://typo3.org/) is a free and open-source content management system written in PHP.
