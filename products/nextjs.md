@@ -22,15 +22,15 @@ auto:
   methods:
     - npm: next
 
-# eoas(x) = releaseDate(x) + 1y
+# eoas(x) = releaseDate(x+1)
 # eol(x) = releaseDate(x) + 2y
 
 releases:
   - releaseCycle: "16"
     lts: true
     releaseDate: 2025-10-22
-    eoas: 2026-10-22
-    eol: 2027-10-22
+    eoas: false # releaseDate(17)
+    eol: false
     latest: "16.5.3"
     latestReleaseDate: 2026-12-17
 
@@ -92,14 +92,19 @@ releases:
 > developers to build performant and scalable web applications. It is designed to be
 > developer-friendly, with a focus on fast refresh and an optimized production build.
 
-Releases are supported for 2 years: 
-- One year as "Active LTS", where they get new features alongside bug and security updates.
-- One more year as "Maintenance LTS", where they only receive critical bug fixes and essential security updates.
-  Updates land as semver-minor releases, even if they are breaking changes.
+Major versions go through two support phases:
+
+- "Active LTS" until the next major version is released, where they get new features alongside bug
+  and security updates.
+- "Maintenance LTS" until 2 years after their initial release, where they only receive critical bug
+  fixes and essential security updates. Updates land as semver-minor releases, even if they are
+  breaking changes.
 
 {: .note }
-> To give teams more time to upgrade, Maintenance LTS for Next.js 15 was extended from 
-> from Oct 2026 to January 31, 2027.
+> To give teams more time to upgrade, Maintenance LTS was extended for:
+>
+> - Next.js 16: from Oct 2027 to at least 18 months after the release of Next.js 17, through late 2028.
+> - Next.js 15: from Oct 2026 to January 31, 2027.
 
 In rare circumstances, depending on the severity of the underlying bug, fixes may be backported
 beyond the supported releases.
