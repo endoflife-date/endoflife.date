@@ -130,16 +130,16 @@ releases:
   - releaseCycle: "6"
     releaseDate: 2012-11-27
     eoas: true
-    eol: 2017-04-04
-    eoes: 2021-03-31
-    latest: "6.2.31"
-    latestReleaseDate: 2017-04-18
+    eol: 2013-04-30
+    eoes: 2016-04-30
+    latest: "6.2.57"
+    latestReleaseDate: 2021-03-16
 
   - releaseCycle: "4"
     releaseDate: 2006-04-07
     eoas: true
-    eol: 2012-11-27
-    eoes: 2015-11-27
+    eol: 2009-07-03
+    eoes: 2012-07-03
     latest: "4.7.20"
     latestReleaseDate: 2014-10-22
 

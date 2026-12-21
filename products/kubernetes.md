@@ -237,7 +237,7 @@ releases:
     eoas: true
     eol: 2018-09-29
     latest: "1.9.11"
-    latestReleaseDate: 2018-10-01
+    latestReleaseDate: 2018-09-28
 
   - releaseCycle: "1.8"
     releaseDate: 2017-09-29
@@ -265,7 +265,7 @@ releases:
     eoas: true
     eol: 2017-10-01
     latest: "1.5.8"
-    latestReleaseDate: 2017-10-01
+    latestReleaseDate: 2017-09-30
 
   - releaseCycle: "1.4"
     releaseDate: 2016-09-26

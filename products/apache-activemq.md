@@ -31,8 +31,8 @@ releases:
   - releaseCycle: "6.4"
     releaseDate: 2026-10-22
     eol: false # listed as Active on https://activemq.apache.org/components/classic/download/
-    latest: "6.4.0"
-    latestReleaseDate: 2026-10-22
+    latest: "6.4.1"
+    latestReleaseDate: 2026-12-20
 
   - releaseCycle: "6.3"
     releaseDate: 2026-07-24
@@ -49,8 +49,8 @@ releases:
   - releaseCycle: "5.19"
     releaseDate: 2025-03-07
     eol: false # listed as Active on https://activemq.apache.org/components/classic/download/
-    latest: "5.19.12"
-    latestReleaseDate: 2026-10-22
+    latest: "5.19.13"
+    latestReleaseDate: 2026-12-20
 
   - releaseCycle: "6.1"
     releaseDate: 2024-03-11

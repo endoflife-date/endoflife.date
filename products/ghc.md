@@ -36,8 +36,8 @@ releases:
     releaseDate: 2024-11-15
     eoas: false
     eol: false
-    latest: "9.12.4"
-    latestReleaseDate: 2026-03-27
+    latest: "9.12.5"
+    latestReleaseDate: 2026-12-13
 
   - releaseCycle: "9.10"
     staleReleaseThresholdDays: 730 # Still "suitable for use" with 9.10.4 planned on https://gitlab.haskell.org/ghc/ghc/-/wikis/GHC-status
