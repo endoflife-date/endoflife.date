@@ -42,12 +42,12 @@ auto:
 
 releases:
   - releaseCycle: "claude-opus-5-6"
-    releaseLabel: Claude Opuus 5.6
+    releaseLabel: Claude Opus 5.6
     releaseDate: 2026-12-21
     eoas: false
     eol: 2027-12-21
     recommendedReplacement: "N/A"
-    link: https://www.anthropic.com/claude-opus-5-6
+    link: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
 
   - releaseCycle: "claude-sonnet-5-6"
     releaseLabel: Claude Sonnet 5.6
@@ -55,7 +55,23 @@ releases:
     eoas: false
     eol: 2027-12-21
     recommendedReplacement: "N/A"
-    link: https://www.anthropic.com/claude-sonnet-5-6
+    link: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+  - releaseCycle: "claude-mythos-5-2"
+    releaseLabel: Claude Mythos 5.2
+    releaseDate: 2026-11-09
+    eoas: false
+    eol: 2027-11-09
+    recommendedReplacement: "N/A"
+    link: https://www.anthropic.com/claude-fable-and-mythos-5-2
+
+  - releaseCycle: "claude-fable-5-2"
+    releaseLabel: Claude Fable 5.2
+    releaseDate: 2026-11-09
+    eoas: false
+    eol: 2027-11-09
+    recommendedReplacement: "N/A"
+    link: https://www.anthropic.com/claude-fable-and-mythos-5-2
 
   - releaseCycle: "claude-haiku-5-5"
     releaseLabel: Claude Haiku 5.5
@@ -158,9 +174,9 @@ releases:
   - releaseCycle: "claude-opus-4-5-20251101"
     releaseLabel: Claude Opus 4.5
     releaseDate: 2025-11-24
-    eoas: false
-    eol: 2026-11-24
-    recommendedReplacement: "N/A"
+    eoas: 2026-11-23
+    eol: 2027-01-22
+    recommendedReplacement: "claude-opus-5-6"
     link: https://www.anthropic.com/news/claude-opus-4-5
 
   - releaseCycle: "claude-haiku-4-5-20251001"
@@ -176,7 +192,7 @@ releases:
     releaseDate: 2025-09-29
     eoas: 2026-09-30
     eol: 2026-11-30
-    recommendedReplacement: "claude-sonnet-5-5"
+    recommendedReplacement: "claude-sonnet-5-6"
     link: https://platform.claude.com/docs/en/about-claude/model-deprecations
 
   - releaseCycle: "claude-opus-4-1-20250805"
