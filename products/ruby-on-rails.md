@@ -29,15 +29,15 @@ auto:
 releases:
   - releaseCycle: "8.1"
     releaseDate: 2025-10-22
-    eoas: 2026-10-10
+    eoas: 2027-07-01
     eol: 2027-10-10
     latest: "8.1.4.1"
     latestReleaseDate: 2026-11-03
 
   - releaseCycle: "8.0"
     releaseDate: 2024-11-07
-    eoas: 2026-05-07
-    eol: 2026-11-07
+    eoas: 2027-01-31
+    eol: 2027-01-31
     latest: "8.0.5.2"
     latestReleaseDate: 2026-11-03
 
