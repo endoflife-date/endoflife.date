@@ -25,6 +25,13 @@ auto:
     - git: https://github.com/apache/grails-core.git
 
 releases:
+  - releaseCycle: "8.1"
+    releaseDate: 2026-12-13
+    eoas: false
+    eol: false
+    latest: "8.1.1"
+    latestReleaseDate: 2026-12-17
+
   - releaseCycle: "8.0"
     releaseDate: 2026-10-04
     eoas: false
