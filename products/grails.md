@@ -25,7 +25,7 @@ auto:
     - git: https://github.com/apache/grails-core.git
 
 releases:
-  - releaseCycle: "8.0"
+  - releaseCycle: "8"
     releaseDate: 2026-10-04
     eoas: false
     eol: false
@@ -80,7 +80,6 @@ releases:
     eol: 2012-05-01
     latest: "1.3.9"
     latestReleaseDate: 2015-01-16
-
 ---
 
 > [Apache Grails](https://grails.apache.org/) is a powerful [Apache Groovy](https://groovy-lang.org/)-based web application framework for the JVM
