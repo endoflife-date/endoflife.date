@@ -28,15 +28,15 @@ releases:
     releaseDate: 2026-05-11
     eoas: false
     eol: 2029-05-11 # projected
-    latest: "29.2"
-    latestReleaseDate: 2026-12-09
+    latest: "29.2.1"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "28"
     releaseDate: 2025-05-20
     eoas: 2026-05-11
     eol: 2028-05-20 # projected
-    latest: "28.5.0.10"
-    latestReleaseDate: 2026-12-08
+    latest: "28.5.0.11"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "27"
     releaseDate: 2024-05-17
