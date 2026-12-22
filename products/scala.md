@@ -127,19 +127,17 @@ releases:
     link: https://github.com/scala/scala/releases/tag/v__LATEST__
 
   - releaseCycle: "2.11"
-    staleReleaseThresholdDays: 3650 # still listed on https://www.scala-lang.org/download/all.html
     releaseDate: 2014-04-16
     eoas: 2016-11-03
-    eol: false
+    eol: 2016-11-03
     latest: "2.11.12"
     latestReleaseDate: 2017-11-09
     link: https://github.com/scala/scala/releases/tag/v__LATEST__
 
   - releaseCycle: "2.10"
-    staleReleaseThresholdDays: 3650 # still listed on https://www.scala-lang.org/download/all.html
     releaseDate: 2012-12-19
     eoas: 2014-04-17
-    eol: false
+    eol: 2015-09-18
     latest: "2.10.7"
     latestReleaseDate: 2017-11-09
     link: https://github.com/scala/scala/releases/tag/v__LATEST__
