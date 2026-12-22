@@ -71,7 +71,7 @@ releases:
   - releaseCycle: "17-pro"
     releaseLabel: "17 Pro"
     releaseDate: 2025-09-19
-    discontinued: 2025-09-09
+    discontinued: 2026-09-09
     eol: false
     link: https://support.apple.com/en-us/125090
     supportedIosVersions: "26 - 27"
@@ -79,7 +79,7 @@ releases:
   - releaseCycle: "17-pro-max"
     releaseLabel: "17 Pro Max"
     releaseDate: 2025-09-19
-    discontinued: 2025-09-09
+    discontinued: 2026-09-09
     eol: false
     link: https://support.apple.com/en-us/125091
     supportedIosVersions: "26 - 27"
