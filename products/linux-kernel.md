@@ -37,7 +37,8 @@ releases:
 
   - releaseCycle: "7.3"
     releaseDate: 2026-10-18
-    eol: false
+    lts: true
+    eol: 2028-10-31 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=5e27fae6ccecb8d85221c87e600e028eec755dcb
     latest: "7.3.10"
     latestReleaseDate: 2026-12-19
 
