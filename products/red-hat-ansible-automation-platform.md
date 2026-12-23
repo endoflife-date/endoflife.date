@@ -49,11 +49,11 @@ releases:
     eol: 2028-06-02
     eoes: 2029-06-02
     ansibleCoreVersion: "2.16"
-    platformGatewayVersion: "2.7.20260603"
-    automationControllerVersion: "4.8.12"
-    automationHubVersion: "4.12.10"
-    eventDrivenAnsibleVersion: "1.3.13"
-    automationPortalVersion: "2.3.0"
+    platformGatewayVersion: "2.7.20261214"
+    automationControllerVersion: "4.8.16"
+    automationHubVersion: "4.12.14"
+    eventDrivenAnsibleVersion: "1.3.17"
+    automationPortalVersion: "2.3.4"
     aapPlatformUIVersion: "2.7.0"
     link: https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/whats_new-async_updates
 
@@ -63,10 +63,10 @@ releases:
     eol: 2027-10-01
     eoes: 2028-10-01
     ansibleCoreVersion: "2.16"
-    platformGatewayVersion: "2.6.20251001"
-    automationControllerVersion: "4.7.18"
-    automationHubVersion: "4.11.15"
-    eventDrivenAnsibleVersion: "1.2.14"
+    platformGatewayVersion: "2.6.20261214"
+    automationControllerVersion: "4.7.21"
+    automationHubVersion: "4.11.17"
+    eventDrivenAnsibleVersion: "1.2.16"
     automationPortalVersion: "N/A"
     aapPlatformUIVersion: "2.6.1"
     link: https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.6/whats_new-async_updates
@@ -78,7 +78,7 @@ releases:
     eoes: 2027-10-02
     ansibleCoreVersion: "2.16"
     platformGatewayVersion: "N/A"
-    automationControllerVersion: "4.6.33"
+    automationControllerVersion: "4.6.36"
     automationHubVersion: "4.10.19"
     eventDrivenAnsibleVersion: "1.1.23"
     automationPortalVersion: "N/A"
@@ -92,7 +92,7 @@ releases:
     eoes: 2026-06-30
     ansibleCoreVersion: "2.15"
     platformGatewayVersion: "N/A"
-    automationControllerVersion: "4.5.37"
+    automationControllerVersion: "4.5.39"
     automationHubVersion: "4.9.8"
     eventDrivenAnsibleVersion: "1.0.11"
     automationPortalVersion: "N/A"
