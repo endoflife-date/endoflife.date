@@ -7,6 +7,9 @@ releasePolicyLink: https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/
 latestColumn: false
 eolColumn: Support Status
 
+identifiers:
+  - cpe: cpe:2.3:a:microfocus:visual_cobol
+
 auto:
   methods:
     - release_table: https://docs.rocketsoftware.com/r/product_lifecycle_v1/en-us/product-lifecycle.html

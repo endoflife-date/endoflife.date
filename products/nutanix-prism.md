@@ -14,6 +14,9 @@ releasePolicyLink: "https://www.nutanix.com/support-services/support-policies-an
 eoasColumn: End of Maintenance
 eolColumn: End of Support Life
 
+identifiers:
+  - cpe: cpe:2.3:a:nutanix:prism
+
 auto:
   methods:
     - json_releases: https://portal.nutanix.com/api/v1/eol/find?type=PC

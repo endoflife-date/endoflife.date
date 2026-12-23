@@ -10,6 +10,7 @@ changelogTemplate: https://github.com/backdrop/backdrop/releases/tag/__LATEST__
 identifiers:
   - purl: pkg:github/backdrop/backdrop
   - cpe: cpe:2.3:a:backdropcms:backdrop_cms
+  - cpe: cpe:2.3:a:backdropcms:backdrop
 
 auto:
   methods:

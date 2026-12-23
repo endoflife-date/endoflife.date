@@ -36,6 +36,9 @@ auto:
           column: "EOTG"
           type: date
 
+identifiers:
+  - cpe: cpe:2.3:a:vmware:horizon
+
 releases:
   - releaseCycle: "8.2609"
     releaseDate: 2026-10-22
