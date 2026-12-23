@@ -42,7 +42,7 @@ releases:
 
   - releaseCycle: "26.9"
     releaseDate: 2026-09-21
-    eol: false
+    eol: 2026-12-19
     latest: "26.9.59.12"
     latestReleaseDate: 2026-12-17
 
