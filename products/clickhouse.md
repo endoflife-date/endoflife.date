@@ -22,6 +22,12 @@ auto:
 # Non-LTS : eol(x) = releaseDate(x+3)
 # LTS : eol(x) = releaseDate(x) + 1 year
 releases:
+  - releaseCycle: "26.12"
+    releaseDate: 2026-12-19
+    eol: false
+    latest: "26.12.1.2964"
+    latestReleaseDate: 2026-12-19
+
   - releaseCycle: "26.11"
     releaseDate: 2026-11-24
     eol: false
@@ -36,7 +42,7 @@ releases:
 
   - releaseCycle: "26.9"
     releaseDate: 2026-09-21
-    eol: false
+    eol: 2026-12-19
     latest: "26.9.59.12"
     latestReleaseDate: 2026-12-17
 
