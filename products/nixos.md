@@ -20,13 +20,13 @@ identifiers:
 releases:
   - releaseCycle: "26.11"
     codename: "Zokor"
-    releaseDate: 2026-11-30
-    eol: 2027-07-11
+    releaseDate: 2026-12-03
+    eol: 2027-06-30
 
   - releaseCycle: "26.05"
     codename: "Yarara"
     releaseDate: 2026-05-30
-    eol: 2027-01-11
+    eol: 2026-12-31
 
   - releaseCycle: "25.11"
     codename: "Xantusia"
