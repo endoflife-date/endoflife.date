@@ -129,7 +129,7 @@ releases:
   - releaseCycle: "2.11"
     releaseDate: 2014-04-16
     eoas: 2016-11-03
-    eol: 2016-11-03
+    eol: 2017-11-09
     latest: "2.11.12"
     latestReleaseDate: 2017-11-09
     link: https://github.com/scala/scala/releases/tag/v__LATEST__
@@ -137,7 +137,7 @@ releases:
   - releaseCycle: "2.10"
     releaseDate: 2012-12-19
     eoas: 2014-04-17
-    eol: 2015-09-18
+    eol: 2017-11-09
     latest: "2.10.7"
     latestReleaseDate: 2017-11-09
     link: https://github.com/scala/scala/releases/tag/v__LATEST__
