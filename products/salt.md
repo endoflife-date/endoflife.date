@@ -47,8 +47,8 @@ releases:
     releaseDate: 2026-05-27
     eoas: 2027-06-30
     eol: 2028-06-30
-    latest: "3008.6"
-    latestReleaseDate: 2026-10-26
+    latest: "3008.7"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "3007"
     releaseDate: 2024-03-06

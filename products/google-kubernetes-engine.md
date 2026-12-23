@@ -44,48 +44,48 @@ releases:
     eoas: 2027-10-31
     eol: 2027-12-22
     eoes: 2028-10-22
-    latest: "1.37.4-gke.1117000"
-    latestReleaseDate: 2026-12-16
+    latest: "1.37.4-gke.1264002"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1.36"
     releaseDate: 2026-06-09
     eoas: 2027-06-30
     eol: 2027-08-09
     eoes: 2028-06-09
-    latest: "1.36.8-gke.1088000"
-    latestReleaseDate: 2026-12-16
+    latest: "1.36.8-gke.1215000"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1.35"
     releaseDate: 2026-02-11
     eoas: 2027-02-28
     eol: 2027-04-11
     eoes: 2028-02-11
-    latest: "1.35.12-gke.1052000"
-    latestReleaseDate: 2026-12-16
+    latest: "1.35.12-gke.1158000"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1.34"
     releaseDate: 2025-11-26
     eoas: 2026-11-30
     eol: 2027-01-25
     eoes: 2027-11-25
-    latest: "1.34.13-gke.1419000"
-    latestReleaseDate: 2026-12-16
+    latest: "1.34.13-gke.1527000"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1.33"
     releaseDate: 2025-06-04
     eoas: 2026-06-30
     eol: 2026-08-12
     eoes: 2027-06-12
-    latest: "1.33.13-gke.2792000"
-    latestReleaseDate: 2026-12-16
+    latest: "1.33.13-gke.2873000"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1.32"
     releaseDate: 2025-02-11
     eoas: 2026-02-28
     eol: 2026-04-27
     eoes: 2027-02-11
-    latest: "1.32.13-gke.3519000"
-    latestReleaseDate: 2026-12-16
+    latest: "1.32.13-gke.3589000"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1.31"
     releaseDate: 2024-10-22

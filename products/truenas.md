@@ -33,8 +33,8 @@ releases:
     releaseDate: 2025-10-28
     eol: false
     link: https://www.truenas.com/docs/scale/25.10/gettingstarted/versionnotes/
-    latest: "25.10.9"
-    latestReleaseDate: 2026-12-15
+    latest: "25.10.10"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "25.04"
     releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
