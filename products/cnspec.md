@@ -26,8 +26,8 @@ releases:
     releaseDate: 2026-09-23
     eoas: false
     eol: false
-    latest: "14.23.0"
-    latestReleaseDate: 2026-12-21
+    latest: "14.24.0"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "13"
     releaseDate: 2026-03-10
