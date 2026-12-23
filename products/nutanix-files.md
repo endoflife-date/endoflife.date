@@ -11,10 +11,19 @@ eolColumn: End of Support Life
 
 auto:
   methods:
+    - json_releases: https://portal.nutanix.com/api/v1/eol/find?type=FILES
+      selector: "$.contents[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>(pc\.)?[1-9]\d*\.\d+)$'
+        releaseDate: "$.GENERAL_AVAILABILITY"
+        eoas: "$.END_OF_MAINTENANCE"
+        eol: "$.END_OF_SUPPORT_LIFE"
     - json_versions: https://portal.nutanix.com/api/v1/eol/find?type=FILES
-      selector: '$.contents[*]'
-      name: '$.version'
-      date: '$.GENERAL_AVAILABILITY'
+      selector: "$.contents[*]"
+      name: "$.version"
+      date: "$.GENERAL_AVAILABILITY"
 
 # Releases can be found on https://portal.nutanix.com/page/documents/eol/list?type=files.
 releases:
@@ -22,20 +31,20 @@ releases:
     releaseDate: 2026-08-10
     eoas: false # not yet documented on https://portal.nutanix.com/page/documents/eol/list?type=files
     eol: false # not yet documented on https://portal.nutanix.com/page/documents/eol/list?type=files
-    latest: "5.4.0"
-    latestReleaseDate: 2026-08-10
+    latest: "5.4.0.2"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "5.3"
     releaseDate: 2026-01-30
     eoas: 2026-11-30
     eol: 2027-08-31
-    latest: "5.3.0.3"
-    latestReleaseDate: 2026-07-17
+    latest: "5.3.0.4"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "5.2"
     releaseDate: 2025-07-30
     eoas: 2026-05-31
-    eol: 2027-01-31
+    eol: 2027-01-30
     latest: "5.2.1.2"
     latestReleaseDate: 2026-06-02
 

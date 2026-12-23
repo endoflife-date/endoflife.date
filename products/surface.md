@@ -21,6 +21,12 @@ auto:
         eol: "End-of-servicing date for firmware & drivers"
 
 releases:
+  - releaseCycle: "rtx-spark-dev-box"
+    releaseLabel: "Surface RTX Spark Dev Box"
+    releaseDate: 2026-11-24
+    eol: 2032-11-24
+    link: https://support.microsoft.com/en-us/surface/models/surface-rtx-spark-dev-box-features
+
   - releaseCycle: "laptop-ultra"
     releaseLabel: "Surface Laptop Ultra"
     releaseDate: 2026-10-16
@@ -114,13 +120,13 @@ releases:
   - releaseCycle: "pro-11th-edition-snapdragon"
     releaseLabel: "Surface Pro 11th Edition (Snapdragon)"
     releaseDate: 2024-06-18
-    eol: 2030-09-10
+    eol: 2031-06-30
     link: https://support.microsoft.com/surface/models/surface-pro-11th-edition-features
 
   - releaseCycle: "laptop-7th-edition-snapdragon"
     releaseLabel: "Surface Laptop 7th Edition (Snapdragon)"
     releaseDate: 2024-06-18
-    eol: 2030-09-10
+    eol: 2031-06-30
     link: https://support.microsoft.com/surface/models/surface-laptop-7th-edition-features
 
   - releaseCycle: "laptop-6-for-business"
@@ -398,6 +404,7 @@ releases:
     releaseDate: 2012-10-26
     eol: 2017-04-11
     link: https://support.microsoft.com/surface/surface-rt-specifications-dcc757dc-b4ab-c33f-d3b3-352cf5d2e637
+
 ---
 
 > Microsoft Surface is a series of touchscreen-based personal computers and interactive whiteboards

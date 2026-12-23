@@ -33,52 +33,52 @@ releases:
     releaseDate: 2026-12-03
     eoas: 2026-12-03
     eol: 2027-06-30
-    latest: "9.1.0"
-    latestReleaseDate: 2026-12-03
+    latest: "9.1.2"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "9.0"
     releaseDate: 2026-11-10
     eoas: 2026-11-10
     eol: 2027-05-31
-    latest: "9.0.1"
-    latestReleaseDate: 2026-12-04
+    latest: "9.0.2"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "8.9"
     lts: true
     releaseDate: 2026-10-05
     eoas: 2026-10-05
     eol: 2027-10-31
-    latest: "8.9.2"
-    latestReleaseDate: 2026-12-04
+    latest: "8.9.3"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "8.8"
     releaseDate: 2026-09-01
     eoas: 2026-09-01
     eol: 2027-03-31
-    latest: "8.8.3"
-    latestReleaseDate: 2026-12-04
+    latest: "8.8.4"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "8.7"
     releaseDate: 2026-08-07
     eoas: 2026-08-07
     eol: 2027-02-28
-    latest: "8.7.3"
-    latestReleaseDate: 2026-12-04
+    latest: "8.7.4"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "8.6"
     releaseDate: 2026-07-03
     eoas: 2026-07-03
     eol: 2027-01-31
-    latest: "8.6.5"
-    latestReleaseDate: 2026-12-04
+    latest: "8.6.6"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "8.5"
     lts: true
     releaseDate: 2026-06-10
     eoas: 2026-06-10
     eol: 2027-06-30
-    latest: "8.5.6"
-    latestReleaseDate: 2026-12-04
+    latest: "8.5.7"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "8.4"
     releaseDate: 2026-04-30

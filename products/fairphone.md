@@ -62,7 +62,7 @@ releases:
     releaseDate: 2020-09-30
     discontinued: 2022-11-01
     eoas: 2024-09-30
-    eol: 2026-09-30
+    eol: 2026-08-05 # https://support.fairphone.com/hc/articles/4402587214737
     link: https://support.fairphone.com/hc/articles/360048139032-Fairphone-3-Release-Notes
 
   - releaseCycle: "3"
@@ -71,7 +71,7 @@ releases:
     releaseDate: 2019-09-30
     discontinued: 2021-09-01
     eoas: 2024-09-30
-    eol: 2026-09-30
+    eol: 2026-08-05 # https://support.fairphone.com/hc/articles/4402587214737
     link: https://support.fairphone.com/hc/articles/360048139032-Fairphone-3-Release-Notes
 
   - releaseCycle: "2"

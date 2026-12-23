@@ -56,15 +56,14 @@ releases:
   - releaseCycle: "8.0"
     releaseDate: 2025-10-21
     eol: 2028-10-31
-    latest: "8.0.3"
-    latestReleaseDate: 2026-09-01
-    link: https://www.couchbase.com/blog/couchbase-8-hyperscale-ai/
+    latest: "8.0.4"
+    latestReleaseDate: 2026-11-01
 
   - releaseCycle: "7.6"
     releaseDate: 2024-03-25
     eol: 2027-03-31
-    latest: "7.6.12"
-    latestReleaseDate: 2026-07-01
+    latest: "7.6.13"
+    latestReleaseDate: 2026-11-01
 
   - releaseCycle: "7.2"
     releaseDate: 2023-06-01

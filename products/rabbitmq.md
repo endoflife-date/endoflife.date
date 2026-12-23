@@ -12,6 +12,7 @@ eolColumn: Community Support
 eoesColumn: Extended Commercial Support
 
 identifiers:
+  - purl: pkg:github/rabbitmq/rabbitmq-server
   - repology: rabbitmq-server
   - cpe: cpe:/a:pivotal_software:rabbitmq
   - cpe: cpe:2.3:a:pivotal_software:rabbitmq
@@ -30,15 +31,15 @@ releases:
     releaseDate: 2026-10-20
     eol: 2027-07-31
     eoes: 2028-10-31
-    latest: "4.4.1"
-    latestReleaseDate: 2026-11-16
+    latest: "4.4.2"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "4.3"
     releaseDate: 2026-04-23
     eol: 2027-01-31
     eoes: 2028-04-30
-    latest: "4.3.8"
-    latestReleaseDate: 2026-11-16
+    latest: "4.3.9"
+    latestReleaseDate: 2026-12-07
 
   - releaseCycle: "4.2"
     releaseDate: 2025-10-27

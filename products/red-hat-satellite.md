@@ -33,8 +33,8 @@ releases:
     releaseDate: 2026-05-06
     eoas: 2026-11-01 # Estimated
     eol: 2027-11-01 # Estimated
-    latest: "6.19.6"
-    latestReleaseDate: 2026-11-13
+    latest: "6.19.7"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "6.18"
     releaseDate: 2025-11-04

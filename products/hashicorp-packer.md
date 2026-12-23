@@ -13,6 +13,7 @@ eolColumn: Standard Maintenance
 versionCommand: packer --version
 
 identifiers:
+  - purl: pkg:github/hashicorp/packer
   - repology: packer
   - cpe: cpe:2.3:a:hashicorp:packer
 

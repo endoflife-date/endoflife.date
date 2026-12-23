@@ -160,7 +160,7 @@ releases:
     releaseDate: 2025-11-24
     eoas: 2026-11-23
     eol: 2027-01-22
-    recommendedReplacement: "claude-opus-5-5"
+    recommendedReplacement: "claude-opus-5-6 or claude-opus-5-5"
     link: https://www.anthropic.com/news/claude-opus-4-5
 
   - releaseCycle: "claude-haiku-4-5-20251001"
@@ -176,7 +176,7 @@ releases:
     releaseDate: 2025-09-29
     eoas: 2026-09-30
     eol: 2026-11-30
-    recommendedReplacement: "claude-sonnet-5-5"
+    recommendedReplacement: "claude-sonnet-5-6"
     link: https://platform.claude.com/docs/en/about-claude/model-deprecations
 
   - releaseCycle: "claude-opus-4-1-20250805"

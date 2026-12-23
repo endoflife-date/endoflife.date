@@ -14,6 +14,7 @@ auto:
       template: "{{version}}"
 
 identifiers:
+  - purl: pkg:github/graalvm/mandrel
   - repology: mandrel
 
 releases:

@@ -11,6 +11,7 @@ eolColumn: Supported
 eoesColumn: Premium support
 
 identifiers:
+  - purl: pkg:github/openssl/openssl
   - repology: openssl
   - cpe: cpe:/a:openssl:openssl
   - cpe: cpe:2.3:a:openssl:openssl

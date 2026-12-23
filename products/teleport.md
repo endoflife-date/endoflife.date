@@ -27,9 +27,16 @@ auto:
 # eoas(x) = releaseDate(x+1)
 # eol(x) = EOL month on https://goteleport.com/docs/upcoming-releases/#supported-releases (end of month)
 releases:
+  - releaseCycle: "19"
+    releaseDate: 2026-11-24
+    eoas: false
+    eol: 2028-11-30
+    latest: "19.0.2"
+    latestReleaseDate: 2026-11-30
+
   - releaseCycle: "18"
     releaseDate: 2025-07-04
-    eoas: false
+    eoas: 2026-11-24
     eol: 2027-11-30
     latest: "18.11.10"
     latestReleaseDate: 2026-11-13

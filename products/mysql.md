@@ -34,6 +34,7 @@ identifiers:
   - purl: pkg:deb/debian/mysql
   - purl: pkg:winget/Oracle.MySQL
   - purl: pkg:chocolatey/mysql
+  - purl: pkg:github/mysql/mysql-server
   - cpe: cpe:2.3:a:oracle:mysql
 
 # For LTS: see https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf

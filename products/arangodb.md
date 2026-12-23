@@ -8,6 +8,7 @@ releasePolicyLink: https://arango.ai/arangodb-product-support-end-of-life-announ
 changelogTemplate: "https://docs.arango.ai/arangodb/stable/release-notes/version-__RELEASE_CYCLE__/"
 
 identifiers:
+  - purl: pkg:github/arangodb/arangodb
   - repology: arangodb
   - cpe: cpe:/a:arangodb:arangodb
   - cpe: cpe:2.3:a:arangodb:arangodb
@@ -18,11 +19,17 @@ auto:
 
 # EOL dates can be found on https://arangodb.com/subscriptions/end-of-life-notice/.
 releases:
+  - releaseCycle: "4.0"
+    releaseDate: 2026-12-14
+    eol: false
+    latest: "4.0.0"
+    latestReleaseDate: 2026-12-14
+
   - releaseCycle: "3.12"
     releaseDate: 2024-03-21
     eol: false
-    latest: "3.12.14"
-    latestReleaseDate: 2026-11-19
+    latest: "3.12.15"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "3.11"
     releaseDate: 2023-05-23
@@ -102,7 +109,6 @@ releases:
     latest: "2.8.11"
     latestReleaseDate: 2016-07-13
     link: null
-
 ---
 
 > [ArangoDB](https://arangodb.com/) is a graph database system developed by ArangoDB Inc. ArangoDB

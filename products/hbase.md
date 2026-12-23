@@ -13,6 +13,7 @@ changelogTemplate: https://github.com/apache/hbase/blob/rel/__LATEST__/RELEASENO
 eolColumn: Service Status
 
 identifiers:
+  - purl: pkg:github/apache/hbase
   - repology: hbase
   - cpe: cpe:/a:apache:hbase
   - cpe: cpe:2.3:a:apache:hbase
@@ -27,8 +28,8 @@ releases:
   - releaseCycle: "3.0"
     releaseDate: 2026-08-05
     eol: false # still listed on https://hbase.apache.org/downloads
-    latestReleaseDate: 2026-08-05
-    latest: "3.0.0"
+    latestReleaseDate: 2026-12-21
+    latest: "3.0.1"
     link: https://github.com/apache/hbase/releases/tag/rel%2F3.0.0
 
   - releaseCycle: "2.6"

@@ -28,36 +28,36 @@ releases:
     releaseDate: 2026-11-19
     eoas: 2028-12-31
     eol: 2030-12-31
-    latest: "8.6.0"
-    latestReleaseDate: 2026-11-19
+    latest: "8.6.1"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "8.5"
     releaseDate: 2025-11-20
     eoas: 2027-12-31
     eol: 2029-12-31
-    latest: "8.5.13"
-    latestReleaseDate: 2026-11-19
+    latest: "8.5.14"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "8.4"
     releaseDate: 2024-11-21
     eoas: 2026-12-31
     eol: 2028-12-31
-    latest: "8.4.28"
-    latestReleaseDate: 2026-11-19
+    latest: "8.4.29"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "8.3"
     releaseDate: 2023-11-23
     eoas: 2025-12-31
     eol: 2027-12-31
-    latest: "8.3.37"
-    latestReleaseDate: 2026-11-19
+    latest: "8.3.38"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "8.2"
     releaseDate: 2022-12-08
     eoas: 2024-12-31
     eol: 2026-12-31
-    latest: "8.2.36"
-    latestReleaseDate: 2026-11-19
+    latest: "8.2.37"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "8.1"
     releaseDate: 2021-11-25

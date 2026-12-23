@@ -13,6 +13,7 @@ changelogTemplate: https://github.com/influxdata/influxdb/releases/tag/v__LATEST
 eoasColumn: false
 
 identifiers:
+  - purl: pkg:github/influxdata/influxdb
   - repology: influxdb
   - cpe: cpe:2.3:a:influxdata:influxdb
 
@@ -25,15 +26,15 @@ releases:
   - releaseCycle: "3.12"
     releaseDate: 2026-10-02
     eol: false
-    latest: "3.12.3"
-    latestReleaseDate: 2026-11-20
+    latest: "3.12.4"
+    latestReleaseDate: 2026-12-17
     link: https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v3120
 
   - releaseCycle: "3.11"
     releaseDate: 2026-07-30
     eol: false
-    latest: "3.11.10"
-    latestReleaseDate: 2026-11-20
+    latest: "3.11.11"
+    latestReleaseDate: 2026-12-17
     link: https://docs.influxdata.com/influxdb3/enterprise/release-notes/#v3110
 
   - releaseCycle: "3.10"

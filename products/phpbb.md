@@ -8,6 +8,7 @@ permalink: /phpbb
 eoasColumn: true
 
 identifiers:
+  - purl: pkg:github/phpbb/phpbb
   - repology: phpbb
   - cpe: cpe:/a:phpbb:phpbb
   - cpe: cpe:2.3:a:phpbb:phpbb
@@ -23,8 +24,8 @@ releases:
     staleReleaseThresholdDays: 500
     eoas: false
     eol: false
-    latest: "3.3.19"
-    latestReleaseDate: 2026-09-24
+    latest: "3.3.20"
+    latestReleaseDate: 2026-12-12
     link: https://www.phpbb.com/community/viewtopic.php?t=2661607
 
   - releaseCycle: "3.2"

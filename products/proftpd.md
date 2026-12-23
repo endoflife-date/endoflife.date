@@ -10,6 +10,7 @@ eolColumn: Maintenance Support
 eoasColumn: Stable Support
 
 identifiers:
+  - purl: pkg:github/proftpd/proftpd
   - repology: proftpd
   - cpe: cpe:2.3:a:proftpd:proftpd
 
@@ -27,8 +28,8 @@ releases:
     releaseDate: 2025-03-14
     eoas: false
     eol: false
-    latest: "1.3.9f"
-    latestReleaseDate: 2026-11-18
+    latest: "1.3.9g"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "1.3.8"
     staleReleaseThresholdDays: 600

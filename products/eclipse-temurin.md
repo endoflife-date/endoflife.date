@@ -12,6 +12,20 @@ releasePolicyLink: https://adoptium.net/support/
 changelogTemplate: https://github.com/adoptium/temurin__RELEASE_CYCLE__-binaries/releases/tag/jdk-__LATEST__
 
 identifiers:
+  - purl: pkg:github/adoptium/temurin8-binaries
+  - purl: pkg:github/adoptium/temurin11-binaries
+  - purl: pkg:github/adoptium/temurin16-binaries
+  - purl: pkg:github/adoptium/temurin17-binaries
+  - purl: pkg:github/adoptium/temurin18-binaries
+  - purl: pkg:github/adoptium/temurin19-binaries
+  - purl: pkg:github/adoptium/temurin20-binaries
+  - purl: pkg:github/adoptium/temurin21-binaries
+  - purl: pkg:github/adoptium/temurin22-binaries
+  - purl: pkg:github/adoptium/temurin23-binaries
+  - purl: pkg:github/adoptium/temurin24-binaries
+  - purl: pkg:github/adoptium/temurin25-binaries
+  - purl: pkg:github/adoptium/temurin26-binaries
+  - purl: pkg:github/adoptium/temurin27-binaries
   - repology: temurin-bin
   - repology: temurin-jre-bin
   - cpe: cpe:/a:eclipse:temurin
@@ -79,7 +93,7 @@ auto:
 releases:
   - releaseCycle: "27"
     releaseDate: 2026-09-22
-    eol: 2027-03-23 # expected 28 release date (see https://www.java.com/releases/)
+    eol: 2027-03-09 # expected JDK 28 GA (https://openjdk.org/projects/jdk/28/)
     latest: "27.0.1.1+4"
     latestReleaseDate: 2026-11-18
 

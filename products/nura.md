@@ -23,11 +23,15 @@ auto:
 
 # eol(x) = releaseDate(x+1) + 1 month
 releases:
+  - releaseCycle: "26.12"
+    releaseDate: 2026-12-18
+    eol: 2027-07-31
+    link: https://nura.eco/blog/2026/12/18/v26.12-release/
+
   - releaseCycle: "26.06"
     releaseDate: 2026-06-21
     eol: 2027-01-31
     link: https://nura.eco/blog/2026/06/21/v26.06-release/
-
 ---
 
 > [Nura](https://nura.eco/) extends Alpine Linux to run on smartphones and other mobile devices.

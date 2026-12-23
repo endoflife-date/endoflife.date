@@ -59,21 +59,21 @@ releases:
     eol: 2031-05-29
     eoes: 2036-04-23
     latest: "26.04.1"
-    latestReleaseDate: 2026-08-31
+    latestReleaseDate: 2026-08-27
 
   - releaseCycle: "25.10"
     codename: "Questing Quokka"
     releaseDate: 2025-10-09
-    eoas: 2026-07-01
-    eol: 2026-07-01
+    eoas: 2026-07-09
+    eol: 2026-07-09
     latest: "25.10"
     latestReleaseDate: 2025-10-09
 
   - releaseCycle: "25.04"
     codename: "Plucky Puffin"
     releaseDate: 2025-04-17
-    eoas: 2026-01-17
-    eol: 2026-01-17
+    eoas: 2026-01-15
+    eol: 2026-01-15
     latest: "25.04"
     latestReleaseDate: 2025-04-17
 
@@ -93,7 +93,7 @@ releases:
     eol: 2029-05-31
     eoes: 2034-04-25
     latest: "24.04.5"
-    latestReleaseDate: 2026-09-30
+    latestReleaseDate: 2026-09-10
 
   - releaseCycle: "23.10"
     codename: "Mantic Minotaur"

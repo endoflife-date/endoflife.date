@@ -39,6 +39,7 @@ customFields:
     link: https://docs.gradle.org/current/userguide/compatibility.html
 
 identifiers:
+  - purl: pkg:github/gradle/gradle
   - repology: gradle
   - cpe: cpe:/a:gradle:gradle
   - cpe: cpe:2.3:a:gradle:gradle

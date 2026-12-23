@@ -12,6 +12,7 @@ releasePolicyLink: https://help.puppet.com/core/8/Content/PuppetCore/platform_li
 eolColumn: Supported
 
 identifiers:
+  - purl: pkg:github/puppetlabs/puppet
   - repology: puppet
   - cpe: cpe:/a:puppet:puppet
   - cpe: cpe:2.3:a:puppet:puppet

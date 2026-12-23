@@ -249,6 +249,7 @@ identifiers:
   - purl: pkg:rpm/bellsoft-java8-lite?repository_url=https://yum.bell-sw.com
   - purl: pkg:rpm/bellsoft-java8-runtime?repository_url=https://yum.bell-sw.com
   - purl: pkg:rpm/bellsoft-java8-runtime-full?repository_url=https://yum.bell-sw.com
+  - purl: pkg:github/bell-sw/liberica
 
 # There is one repository for each major release (except for 15 and 16).
 auto:
@@ -265,7 +266,7 @@ auto:
 releases:
   - releaseCycle: "27"
     releaseDate: 2026-09-16
-    eol: 2027-03-23 # estimated
+    eol: 2027-03-09 # expected JDK 28 GA (https://openjdk.org/projects/jdk/28/)
     latest: "27.0.1.1+5"
     latestReleaseDate: 2026-11-18
 

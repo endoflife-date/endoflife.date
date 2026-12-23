@@ -15,6 +15,7 @@ identifiers:
   - cpe: cpe:/o:alpinelinux:alpine_linux
   - cpe: cpe:2.3:o:alpinelinux:alpine_linux
   - purl: pkg:swid/alpine?tag_id=alpine
+  - purl: pkg:github/alpinelinux/aports
 
 auto:
   methods:
@@ -33,8 +34,8 @@ releases:
   - releaseCycle: "3.25"
     releaseDate: 2026-12-03
     eol: 2028-11-01
-    latest: "3.25.0"
-    latestReleaseDate: 2026-12-03
+    latest: "3.25.1"
+    latestReleaseDate: 2026-12-15
     link: https://alpinelinux.org/posts/alpine-3.25.0-released/
 
   - releaseCycle: "3.24"

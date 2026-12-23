@@ -29,6 +29,7 @@ identifiers:
   - purl: pkg:rpm/fedora/ruby
   - purl: pkg:rpm/redhat/ruby
   - purl: pkg:rpm/centos/ruby
+  - purl: pkg:github/ruby/ruby
   - cpe: cpe:/a:ruby-lang:ruby
   - cpe: cpe:2.3:a:ruby-lang:ruby
 
@@ -54,7 +55,7 @@ releases:
 
   - releaseCycle: "3.2"
     releaseDate: 2022-12-25
-    eol: 2026-03-31
+    eol: 2026-04-01
     latest: "3.2.11"
     latestReleaseDate: 2026-03-27
 

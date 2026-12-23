@@ -18,6 +18,7 @@ auto:
       regex: '^yocto-(?P<major>[1-9]\d*)\.(?P<minor>\d+)\.?(?P<patch>\d+)?$'
 
 identifiers:
+  - purl: pkg:github/yoctoproject/meta-yocto
   - cpe: cpe:2.3:a:linuxfoundation:yocto
   - cpe: cpe:/a:linuxfoundation:yocto
 
@@ -28,8 +29,8 @@ releases:
     codename: "Blacksail"
     releaseDate: 2026-10-20
     eol: 2027-04-30
-    latest: "6.1.4"
-    latestReleaseDate: 2026-10-20
+    latest: "6.1.1"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "6.0"
     codename: "Wrynose"
@@ -65,8 +66,8 @@ releases:
     lts: true
     releaseDate: 2024-04-29
     eol: 2028-04-30
-    latest: "5.0.21"
-    latestReleaseDate: 2026-10-28
+    latest: "5.0.22"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "4.3"
     codename: "Nanbield"

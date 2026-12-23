@@ -14,6 +14,7 @@ auto:
   methods:
     - git: https://github.com/JuliaLang/julia.git
 identifiers:
+  - purl: pkg:github/julialang/julia
   - repology: julia
   - cpe: cpe:2.3:a:julialang:julia
 

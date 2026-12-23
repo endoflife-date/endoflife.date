@@ -7,6 +7,7 @@ permalink: /greenlight
 changelogTemplate: https://github.com/bigbluebutton/greenlight/releases/tag/release-__LATEST__
 
 identifiers:
+  - purl: pkg:github/bigbluebutton/greenlight
   - cpe: cpe:2.3:a:bigbluebutton:greenlight
 
 auto:
@@ -19,8 +20,8 @@ releases:
   - releaseCycle: "3"
     releaseDate: 2023-02-16
     eol: false
-    latest: "3.9.2.1"
-    latestReleaseDate: 2026-11-19
+    latest: "3.9.3"
+    latestReleaseDate: 2026-12-11
 
   - releaseCycle: "2"
     releaseDate: 2018-09-14

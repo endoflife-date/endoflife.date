@@ -16,6 +16,7 @@ identifiers:
   - purl: pkg:docker/renovate/renovate
   - purl: pkg:oci/renovate?repository_url=ghcr.io/renovatebot
   - purl: pkg:brew/renovate
+  - purl: pkg:github/renovatebot/renovate
   - repology: renovate
 
 auto:
@@ -27,8 +28,8 @@ releases:
   - releaseCycle: "45"
     releaseDate: 2026-11-26
     eol: false
-    latest: "45.28.4"
-    latestReleaseDate: 2026-12-10
+    latest: "45.49.3"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "44"
     releaseDate: 2026-07-29

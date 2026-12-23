@@ -16,6 +16,7 @@ changelogTemplate: "https://go2docs.graylog.org/current/changelogs/changelog.htm
 eolColumn: Support
 
 identifiers:
+  - purl: pkg:github/graylog2/graylog2-server
   - repology: graylog
   - cpe: cpe:/a:graylog:graylog
   - cpe: cpe:2.3:a:graylog:graylog

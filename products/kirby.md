@@ -16,6 +16,7 @@ customFields:
     link: https://getkirby.com/docs/reference/system/requirements#php-version-support-history
 
 identifiers:
+  - purl: pkg:github/getkirby/kirby
   - cpe: cpe:/a:getkirby:kirby
   - cpe: cpe:2.3:a:getkirby:kirby
 
@@ -32,8 +33,8 @@ releases:
     releaseDate: 2026-11-24
     eol: 2029-11-24
     supportedPhpVersions: 8.3 - 8.6
-    latest: "6.0.2"
-    latestReleaseDate: 2026-12-09
+    latest: "6.0.4"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "5"
     codename: ""

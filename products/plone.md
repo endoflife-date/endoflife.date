@@ -16,6 +16,7 @@ customFields:
     description: Supported Python versions range
 
 identifiers:
+  - purl: pkg:github/plone/products.cmfplone
   - repology: plone
   - cpe: cpe:2.3:a:plone:plone
 
@@ -37,24 +38,24 @@ releases:
     releaseDate: 2026-05-19
     eoas: false
     eol: 2028-06-30
-    latest: "6.2.3"
-    latestReleaseDate: 2026-11-10
+    latest: "6.2.4"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "6.1"
     pythonVersions: "3.10-3.13"
     releaseDate: 2025-02-07
     eoas: 2026-06-25
     eol: 2027-12-31
-    latest: "6.1.6"
-    latestReleaseDate: 2026-11-10
+    latest: "6.1.7"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "6.0"
     pythonVersions: "3.9-3.13"
     releaseDate: 2022-12-12
     eoas: 2025-03-27
     eol: 2027-12-31
-    latest: "6.0.16"
-    latestReleaseDate: 2026-11-10
+    latest: "6.0.17"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "5.2"
     pythonVersions: "2.7, 3.8"

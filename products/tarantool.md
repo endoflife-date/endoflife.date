@@ -9,6 +9,7 @@ changelogTemplate: https://github.com/tarantool/tarantool/releases/tag/__LATEST_
 eolColumn: Support Status
 
 identifiers:
+  - purl: pkg:github/tarantool/tarantool
   - repology: tarantool
   - cpe: cpe:/a:tarantool:tarantool
   - cpe: cpe:2.3:a:tarantool:tarantool

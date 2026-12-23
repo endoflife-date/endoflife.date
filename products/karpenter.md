@@ -32,16 +32,16 @@ releases:
   - releaseCycle: "1.15"
     releaseDate: 2026-10-10
     eol: false
-    latest: "1.15.2"
-    latestReleaseDate: 2026-12-04
+    latest: "1.15.3"
+    latestReleaseDate: 2026-12-15
     supportedKubernetesVersion: "1.37"
 
   - releaseCycle: "1.14"
     lts: true
     releaseDate: 2026-07-11
     eol: 2027-07-11
-    latest: "1.14.4"
-    latestReleaseDate: 2026-12-04
+    latest: "1.14.5"
+    latestReleaseDate: 2026-12-15
     supportedKubernetesVersion: "1.29 - 1.36"
 
   - releaseCycle: "1.13"
@@ -142,6 +142,8 @@ releases:
     latest: "1.0.9"
     latestReleaseDate: 2026-07-08
     supportedKubernetesVersion: "1.29 - 1.31"
+
+
 
 
 

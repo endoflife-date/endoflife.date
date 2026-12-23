@@ -13,6 +13,7 @@ eoasColumn: Support
 eolColumn: Security
 
 identifiers:
+  - purl: pkg:github/umbraco/umbraco-cms
   - cpe: cpe:/a:umbraco:umbraco_cms
   - cpe: cpe:2.3:a:umbraco:umbraco_cms
 
@@ -36,6 +37,13 @@ auto:
 #
 # Support and EOL dates are documented on https://umbraco.com/products/knowledge-center/long-term-support-and-end-of-life/.
 releases:
+  - releaseCycle: "19"
+    releaseDate: 2026-12-10
+    eoas: 2027-09-10
+    eol: 2027-12-10
+    latest: "19.0.0"
+    latestReleaseDate: 2026-12-10
+
   - releaseCycle: "18"
     releaseDate: 2026-06-25
     eoas: 2027-03-25

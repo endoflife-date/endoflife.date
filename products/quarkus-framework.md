@@ -18,6 +18,7 @@ identifiers:
   - cpe: cpe:/a:quarkus:quarkus
   - cpe: cpe:2.3:a:quarkus:quarkus
   - purl: pkg:maven/io.quarkus.platform/quarkus-bom
+  - purl: pkg:github/quarkusio/quarkus
 
 # The Quarkus team forgot to declare a GitHub release for 2.11.0.
 # Tag and Maven release of new minor versions are usually created
@@ -37,16 +38,16 @@ releases:
   - releaseCycle: "4.0"
     releaseDate: 2026-11-26
     eol: 2027-01-01 # estimated ( releaseDate(4.1) )
-    latest: "4.0.2"
-    latestReleaseDate: 2026-12-09
+    latest: "4.0.2.1"
+    latestReleaseDate: 2026-12-16
     link: https://quarkus.io/blog/quarkus-4-0-released/
 
   - releaseCycle: "3.40"
     releaseDate: 2026-09-30
     lts: true
     eol: 2027-09-30
-    latest: "3.40.2"
-    latestReleaseDate: 2026-12-02
+    latest: "3.40.2.1"
+    latestReleaseDate: 2026-12-15
     link: https://quarkus.io/blog/quarkus-3-40-released/
 
   - releaseCycle: "3.39"
@@ -96,8 +97,8 @@ releases:
     releaseDate: 2026-03-25
     eol: 2027-03-25
     eoes: false
-    latest: "3.33.5"
-    latestReleaseDate: 2026-12-02
+    latest: "3.33.5.1"
+    latestReleaseDate: 2026-12-15
     link: https://quarkus.io/blog/quarkus-3-33-released/
 
   - releaseCycle: "3.32"

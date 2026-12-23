@@ -36,8 +36,8 @@ releases:
     releaseDate: 2026-01-20
     eoas: false # releaseDate(10)
     eol: 2028-12-31
-    latest: "9.3.3"
-    latestReleaseDate: 2026-11-19
+    latest: "9.4.0"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "8"
     lts: true

@@ -25,28 +25,35 @@ auto:
           regex: '^(?P<value>\d+\-\d+-\d+).*$'
 
 identifiers:
+  - purl: pkg:github/mattermost/mattermost-server
   - repology: mattermost
   - cpe: cpe:2.3:a:mattermost:mattermost_server
 
 # releaseDate and eol see: https://docs.mattermost.com/about/mattermost-server-releases.html
 releases:
+  - releaseCycle: "12.2"
+    releaseDate: 2026-12-16
+    eol: 2027-03-15
+    latest: "12.2.1"
+    latestReleaseDate: 2026-12-16
+
   - releaseCycle: "12.1"
     releaseDate: 2026-11-16
     eol: 2027-02-15
-    latest: "12.1.1"
-    latestReleaseDate: 2026-12-01
+    latest: "12.1.2"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "12.0"
     releaseDate: 2026-10-16
     eol: 2027-01-15
-    latest: "12.0.3"
-    latestReleaseDate: 2026-12-01
+    latest: "12.0.4"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "11.11"
     releaseDate: 2026-09-16
     eol: 2026-12-15
-    latest: "11.11.5"
-    latestReleaseDate: 2026-11-27
+    latest: "11.11.6"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "11.10"
     releaseDate: 2026-08-14
@@ -69,8 +76,8 @@ releases:
   - releaseCycle: "11.7"
     releaseDate: 2026-05-15
     eol: 2027-05-15
-    latest: "11.7.16"
-    latestReleaseDate: 2026-12-01
+    latest: "11.7.17"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "11.6"
     releaseDate: 2026-04-16
@@ -123,8 +130,8 @@ releases:
   - releaseCycle: "10.11"
     releaseDate: 2025-08-15
     eol: 2026-08-15
-    latest: "10.11.26"
-    latestReleaseDate: 2026-11-05
+    latest: "10.11.27"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "10.10"
     releaseDate: 2025-07-16

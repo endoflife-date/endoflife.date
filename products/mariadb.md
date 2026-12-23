@@ -23,6 +23,7 @@ identifiers:
   - purl: pkg:rpm/redhat/mariadb-server
   - purl: pkg:rpm/centos/mariadb-server
   - purl: pkg:rpm/opensuse/mariadb
+  - purl: pkg:github/mariadb/server
   - cpe: cpe:2.3:a:mariadb:mariadb
 
 auto:

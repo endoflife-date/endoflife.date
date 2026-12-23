@@ -12,6 +12,7 @@ changelogTemplate: https://github.com/cert-manager/cert-manager/releases/tag/v__
 eolColumn: Support
 
 identifiers:
+  - purl: pkg:github/cert-manager/cert-manager
   - repology: cert-manager
 
 auto:
@@ -20,15 +21,21 @@ auto:
 
 # eol(x) = releaseDate(x+2)
 releases:
+  - releaseCycle: "1.22"
+    releaseDate: 2026-12-17
+    eol: false
+    latest: "1.22.0"
+    latestReleaseDate: 2026-12-17
+
   - releaseCycle: "1.21"
     releaseDate: 2026-07-08
     eol: false
-    latest: "1.21.3"
-    latestReleaseDate: 2026-10-23
+    latest: "1.21.4"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "1.20"
     releaseDate: 2026-03-10
-    eol: false
+    eol: 2026-12-17
     latest: "1.20.5"
     latestReleaseDate: 2026-10-28
 

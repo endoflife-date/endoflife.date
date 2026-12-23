@@ -24,14 +24,14 @@ releases:
   - releaseCycle: "1.13"
     releaseDate: 2026-09-30
     eol: 2027-08-01
-    latest: "1.13.11"
-    latestReleaseDate: 2026-11-30
+    latest: "1.13.13"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1.12"
     releaseDate: 2026-05-14
     eol: 2027-02-01
-    latest: "1.12.13"
-    latestReleaseDate: 2026-11-30
+    latest: "1.12.15"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1.11"
     releaseDate: 2025-12-09

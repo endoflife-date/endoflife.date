@@ -19,15 +19,15 @@ releases:
     releaseLabel: "9.21 (Development)"
     releaseDate: 2024-08-13
     eol: false
-    latest: "9.21.28"
-    latestReleaseDate: 2026-11-06
+    latest: "9.21.29"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "9.20"
     releaseLabel: "9.20 (Stable)"
     releaseDate: 2024-07-08
     eol: 2028-07-08
-    latest: "9.20.31"
-    latestReleaseDate: 2026-11-06
+    latest: "9.20.32"
+    latestReleaseDate: 2026-12-02
     lts: true
 
   - releaseCycle: "9.18"

@@ -21,6 +21,7 @@ identifiers:
   - purl: pkg:maven/org.apache.groovy/groovy
   - purl: pkg:maven/org.codehaus.groovy/groovy
   - purl: pkg:maven/org.codehaus.groovy/groovy-all
+  - purl: pkg:github/apache/groovy
 
 auto:
   methods:
@@ -34,15 +35,15 @@ releases:
     releaseDate: 2026-09-19
     eol: false
     eoas: false
-    latest: "6.0.1"
-    latestReleaseDate: 2026-11-27
+    latest: "6.0.2"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "5.1"
     releaseDate: 2026-08-15
     eol: false
     eoas: 2026-09-19
-    latest: "5.1.4"
-    latestReleaseDate: 2026-11-27
+    latest: "5.1.5"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "5.0"
     releaseDate: 2025-08-21
@@ -55,11 +56,11 @@ releases:
     releaseDate: 2022-01-25
     eoas: 2025-08-21
     eol: false
-    latest: "4.0.33"
-    latestReleaseDate: 2026-07-29
+    latest: "4.0.34"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "3.0"
-    staleReleaseThresholdDays: 500 # still listed on https://github.com/apache/groovy?tab=security-ov-file#readme
+    staleReleaseThresholdDays: 730 # still listed on https://groovy.apache.org/download.html
     releaseDate: 2020-02-10
     eoas: 2022-01-25
     eol: false

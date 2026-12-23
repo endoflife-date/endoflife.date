@@ -8,6 +8,7 @@ releasePolicyLink: https://docs.clamav.net/faq/faq-eol.html
 changelogTemplate: "https://github.com/Cisco-Talos/clamav/releases/tag/clamav-__LATEST__"
 
 identifiers:
+  - purl: pkg:github/cisco-talos/clamav
   - repology: clamav
   - cpe: cpe:2.3:a:clamav:clamav
   - cpe: cpe:/a:clamav:clamav

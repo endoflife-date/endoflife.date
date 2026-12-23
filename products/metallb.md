@@ -10,6 +10,7 @@ latestColumn: Latest
 releaseDateColumn: Released
 
 identifiers:
+  - purl: pkg:github/metallb/metallb
   - repology: metallb
 
 auto:

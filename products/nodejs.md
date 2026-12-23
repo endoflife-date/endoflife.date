@@ -21,6 +21,7 @@ identifiers:
   - purl: pkg:docker/bitnami/node
   - purl: pkg:rpm/redhat/nodejs
   - purl: pkg:rpm/redhat/nodejs24
+  - purl: pkg:github/nodejs/node
   - cpe: cpe:2.3:a:nodejs:node.js
   - repology: nodejs
 
@@ -35,8 +36,8 @@ releases:
     lts: 2026-10-28
     eoas: 2027-10-27
     eol: 2029-04-30
-    latest: "26.15.0"
-    latestReleaseDate: 2026-12-09
+    latest: "26.15.1"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "25"
     releaseDate: 2025-10-15

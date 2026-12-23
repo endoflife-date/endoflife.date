@@ -22,9 +22,20 @@ auto:
   methods:
     - git: https://github.com/kubernetes/kubernetes.git
       regex: ^v(?P<major>[1-9]\d*)\.(?P<minor>\d+)\.(?P<patch>\d+)$
+    - release_table: https://kubernetes.io/releases/patch-releases/#non-active-branch-history
+      fields:
+        releaseCycle: "Minor Version"
+        eol: "End Of Life Date"
 
 # Support and EOL dates can be found on https://kubernetes.io/releases/patch-releases/#detailed-release-history-for-active-branches
 releases:
+  - releaseCycle: "1.38"
+    releaseDate: 2026-12-16
+    eoas: 2027-12-28
+    eol: 2028-02-28
+    latest: "1.38.0"
+    latestReleaseDate: 2026-12-16
+
   - releaseCycle: "1.37"
     releaseDate: 2026-08-26
     eoas: 2027-08-28
@@ -91,14 +102,14 @@ releases:
   - releaseCycle: "1.28"
     releaseDate: 2023-08-15
     eoas: 2024-08-28
-    eol: 2024-10-28
+    eol: 2024-10-22
     latest: "1.28.15"
     latestReleaseDate: 2024-10-22
 
   - releaseCycle: "1.27"
     releaseDate: 2023-04-11
     eoas: 2024-04-28
-    eol: 2024-06-28
+    eol: 2024-07-16
     latest: "1.27.16"
     latestReleaseDate: 2024-07-17
 
@@ -112,7 +123,7 @@ releases:
   - releaseCycle: "1.25"
     releaseDate: 2022-08-23
     eoas: 2023-08-27
-    eol: 2023-10-27
+    eol: 2023-10-28
     latest: "1.25.16"
     latestReleaseDate: 2023-11-15
 
@@ -133,7 +144,7 @@ releases:
   - releaseCycle: "1.22"
     releaseDate: 2021-08-04
     eoas: 2022-08-28
-    eol: 2022-10-28
+    eol: 2022-12-08
     latest: "1.22.17"
     latestReleaseDate: 2022-12-08
 
@@ -168,16 +179,114 @@ releases:
   - releaseCycle: "1.17"
     releaseDate: 2019-12-07
     eoas: true
-    eol: 2020-12-25
+    eol: 2021-01-13
     latest: "1.17.17"
     latestReleaseDate: 2021-01-13
 
   - releaseCycle: "1.16"
     releaseDate: 2019-09-18
     eoas: true
-    eol: 2020-08-04
+    eol: 2020-09-02
     latest: "1.16.15"
     latestReleaseDate: 2020-09-02
+
+  - releaseCycle: "1.15"
+    releaseDate: 2019-06-19
+    eoas: true
+    eol: 2020-05-06
+    latest: "1.15.12"
+    latestReleaseDate: 2020-05-06
+
+  - releaseCycle: "1.14"
+    releaseDate: 2019-03-25
+    eoas: true
+    eol: 2019-12-11
+    latest: "1.14.10"
+    latestReleaseDate: 2019-12-11
+
+  - releaseCycle: "1.13"
+    releaseDate: 2018-12-03
+    eoas: true
+    eol: 2019-10-15
+    latest: "1.13.12"
+    latestReleaseDate: 2019-10-15
+
+  - releaseCycle: "1.12"
+    releaseDate: 2018-09-27
+    eoas: true
+    eol: 2019-07-08
+    latest: "1.12.10"
+    latestReleaseDate: 2019-07-08
+
+  - releaseCycle: "1.11"
+    releaseDate: 2018-06-27
+    eoas: true
+    eol: 2019-05-01
+    latest: "1.11.10"
+    latestReleaseDate: 2019-05-01
+
+  - releaseCycle: "1.10"
+    releaseDate: 2018-03-26
+    eoas: true
+    eol: 2019-02-13
+    latest: "1.10.13"
+    latestReleaseDate: 2019-02-13
+
+  - releaseCycle: "1.9"
+    releaseDate: 2017-12-15
+    eoas: true
+    eol: 2018-09-29
+    latest: "1.9.11"
+    latestReleaseDate: 2018-09-28
+
+  - releaseCycle: "1.8"
+    releaseDate: 2017-09-29
+    eoas: true
+    eol: 2018-07-12
+    latest: "1.8.15"
+    latestReleaseDate: 2018-07-11
+
+  - releaseCycle: "1.7"
+    releaseDate: 2017-06-30
+    eoas: true
+    eol: 2018-04-04
+    latest: "1.7.16"
+    latestReleaseDate: 2018-04-04
+
+  - releaseCycle: "1.6"
+    releaseDate: 2017-03-28
+    eoas: true
+    eol: 2017-11-23
+    latest: "1.6.13"
+    latestReleaseDate: 2017-11-22
+
+  - releaseCycle: "1.5"
+    releaseDate: 2016-12-13
+    eoas: true
+    eol: 2017-10-01
+    latest: "1.5.8"
+    latestReleaseDate: 2017-09-30
+
+  - releaseCycle: "1.4"
+    releaseDate: 2016-09-26
+    eoas: true
+    eol: 2017-04-21
+    latest: "1.4.12"
+    latestReleaseDate: 2017-04-20
+
+  - releaseCycle: "1.3"
+    releaseDate: 2016-07-01
+    eoas: true
+    eol: 2016-11-01
+    latest: "1.3.10"
+    latestReleaseDate: 2016-10-31
+
+  - releaseCycle: "1.2"
+    releaseDate: 2016-03-16
+    eoas: true
+    eol: 2016-10-23
+    latest: "1.2.7"
+    latestReleaseDate: 2016-10-22
 
 ---
 

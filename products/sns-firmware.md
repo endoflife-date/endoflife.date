@@ -30,6 +30,11 @@ auto:
         eoas: "End of Maintenance"
 
 releases:
+  - releaseCycle: "5.1"
+    releaseDate: 2026-08-13
+    eoas: false
+    eol: false
+
   - releaseCycle: "5.0"
     releaseDate: 2025-09-24
     eoas: 2026-12-08

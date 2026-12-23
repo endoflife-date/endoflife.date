@@ -44,8 +44,8 @@ releases:
     releaseDate: 2026-08-18
     eoas: 2029-08-17
     eol: 2029-08-17
-    latest: "2607"
-    latestReleaseDate: 2026-08-18
+    latest: "2607 CU1"
+    latestReleaseDate: 2026-12-16
     link: https://docs.citrix.com/en-us/citrix-virtual-apps-desktops/2607-ltsr/whats-new/whats-new-node
 
   - releaseCycle: "2603"

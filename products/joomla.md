@@ -10,6 +10,7 @@ changelogTemplate: "https://docs.joomla.org/Special:MyLanguage/Joomla_{{'__LATES
 eoasColumn: true
 
 identifiers:
+  - purl: pkg:github/joomla/joomla-cms
   - repology: joomla
   - cpe: cpe:2.3:a:joomla:joomla\!
 

@@ -22,8 +22,9 @@ customFields:
 
 auto:
   methods:
-    - release_table: https://docs.omnissa.com/Product-Lifecycle-Matrix/lifecyclematrix
-      selector: "details:has(> summary h3) > table"
+    - release_table: https://docs.omnissa.com/Product-Lifecycle-Matrix/lifecyclematrix/
+      user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0"
+      selector: "details .docs-table table"
       fields:
         releaseCycle:
           column: "Product Release"
@@ -40,23 +41,23 @@ releases:
     releaseDate: 2026-10-22
     eol: 2029-10-22
     technicalGuidance: 2030-10-22
-    latest: "8.2609"
-    latestReleaseDate: 2026-10-22
-    
+    latest: "8.2609.1"
+    latestReleaseDate: 2026-11-26
+
   - releaseCycle: "8.2606"
     releaseDate: 2026-08-24
     eol: 2029-08-24
     technicalGuidance: 2030-08-24
-    latest: "8.2606"
-    latestReleaseDate: 2026-08-24
+    latest: "8.2606.1"
+    latestReleaseDate: 2026-11-26
 
   - releaseCycle: "8.2603"
     releaseDate: 2026-04-14
     eol: 2029-04-14
     technicalGuidance: 2030-04-14
     lts: true
-    latest: "8.2603"
-    latestReleaseDate: 2026-04-14
+    latest: "8.2603.1"
+    latestReleaseDate: 2026-12-03
 
   - releaseCycle: "8.2512"
     releaseDate: 2025-12-16
@@ -78,8 +79,8 @@ releases:
     eol: 2028-04-15
     technicalGuidance: 2029-04-15
     lts: true
-    latest: "8.2503.2"
-    latestReleaseDate: 2026-07-09
+    latest: "8.2503.3"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "8.2412"
     releaseDate: 2025-01-28
@@ -97,11 +98,11 @@ releases:
 
   - releaseCycle: "8.2312"
     releaseDate: 2024-01-23
-    eol: 2027-01-23
-    technicalGuidance: 2028-01-23
+    eol: 2027-04-23
+    technicalGuidance: 2028-04-23
     lts: true
-    latest: "8.2312.2"
-    latestReleaseDate: 2025-11-02
+    latest: "8.2312.4"
+    latestReleaseDate: 2026-11-27
 
   - releaseCycle: "8.2309"
     releaseDate: 2023-10-26
@@ -223,6 +224,7 @@ releases:
     latest: "7.13.3"
     latestReleaseDate: 2023-03-21
     link: null
+
 ---
 
 > [Omnissa Horizon](https://www.omnissa.com/products/horizon-8/) (earlier VMWare Horizon)
@@ -233,7 +235,8 @@ releases:
 
 > After [Broadcom's acquisition of VMWare](https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware),
 > Broadcom [divested the End-User Computing Division (which includes Horizon) to KKR](https://media.kkr.com/news-details/?news_id=48701629-ae4d-4d88-b1a9-90a438c6bf6c)
-> and branded it as [Omnissa](https://www.omnissa.com/insights/blog/introducing-omnissa-the-former-vmware-end-user-computing-business/) as part of the restructuring — which is still in process.
+> and branded it as [Omnissa](https://www.omnissa.com/insights/blog/introducing-omnissa-the-former-vmware-end-user-computing-business/)
+> as part of the restructuring — which is still in process.
 > Omnissa and Broadcom have entered into [a reseller agreement enabling EUC to offer the "combined offering"](https://www.omnissa.com/insights/blog/setting-the-record-straight-euc-to-continue-to-offer-horizon-with-vsphere-and-vsan/)
 > versions of Horizon SaaS and Horizon Term SKUs with vSphere Foundation for VDI.
 > This [combined offering](https://kb.omnissa.com/s/article/14804) will be available in both Named User and Concurrent User license metrics

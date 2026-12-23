@@ -14,34 +14,38 @@ eoasColumn: Maintenance Support
 eolColumn: Assistance Support
 
 identifiers:
+  - purl: pkg:github/cockroachdb/cockroach
   - repology: cockroachdb
 
 auto:
   methods:
     - git: https://github.com/cockroachdb/cockroach.git
-    - release_table: https://www.cockroachlabs.com/docs/releases/release-support-policy#1
+    - release_table: https://docs.cockroachlabs.com/docs/releases
       render_javascript: true
       render_javascript_wait_until: networkidle
       fields:
         releaseCycle:
-          column: "Major Version"
-          regex: '^v?(?P<value>\d+\.\d+).*$'
+          column: "Patch Versions"
+          regex: '^v?(?P<value>\d+\.\d+)\.(?:0\+|0 - .+)$'
         releaseDate: "Initial Release"
         eoas: "Maintenance Support ends"
-        eol: "Assistance Support ends"
-    - release_table: https://www.cockroachlabs.com/docs/releases/release-support-policy#2
+        eol:
+          column: "Assistance Support ends"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+    - release_table: https://docs.cockroachlabs.com/docs/releases
       render_javascript: true
       render_javascript_wait_until: networkidle
       fields:
         releaseCycle:
-          column: "Major Version"
-          regex: '^v?(?P<value>\d+\.\d+).*$'
+          column: "Patch Versions"
+          regex: '^v?(?P<value>\d+\.\d+)\.(?:0\+|0 - .+)$'
         releaseDate: "Initial Release"
         eoas: "Maintenance Support ended"
-        eol: "Assistance Support ended"
-    # LTS rows (e.g. "24.1.6+") share their "Major Version" with the GA rows, so they are processed last to override
-    # eoas and eol, and to record when LTS started.
-    - release_table: https://www.cockroachlabs.com/docs/releases/release-support-policy#3
+        eol:
+          column: "Assistance Support ended"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+    # LTS rows are processed last so they override support dates for the GA row of the same major version.
+    - release_table: https://docs.cockroachlabs.com/docs/releases
       render_javascript: true
       render_javascript_wait_until: networkidle
       fields:
@@ -50,8 +54,10 @@ auto:
           regex: '^v?(?P<value>\d+\.\d+)\.[1-9]\d*\+$'
         lts: "Initial Release"
         eoas: "Maintenance Support ends"
-        eol: "Assistance Support ends"
-    - release_table: https://www.cockroachlabs.com/docs/releases/release-support-policy#4
+        eol:
+          column: "Assistance Support ends"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
+    - release_table: https://docs.cockroachlabs.com/docs/releases
       render_javascript: true
       render_javascript_wait_until: networkidle
       fields:
@@ -60,7 +66,9 @@ auto:
           regex: '^v?(?P<value>\d+\.\d+)\.[1-9]\d*\+$'
         lts: "Initial Release"
         eoas: "Maintenance Support ended"
-        eol: "Assistance Support ended"
+        eol:
+          column: "Assistance Support ended"
+          regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
 
 # For LTS Releases
 # eoas(x) = lts(x)+1y
@@ -93,8 +101,8 @@ releases:
     lts: 2026-09-23
     eoas: 2027-09-23
     eol: 2028-09-23
-    latest: "26.2.13"
-    latestReleaseDate: 2026-12-02
+    latest: "26.2.15"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "26.1"
     releaseDate: 2026-02-02
@@ -108,8 +116,8 @@ releases:
     lts: 2026-05-03
     eoas: 2027-05-03
     eol: 2028-05-03
-    latest: "25.4.22"
-    latestReleaseDate: 2026-12-02
+    latest: "25.4.24"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "25.3"
     releaseDate: 2025-08-04
@@ -123,8 +131,8 @@ releases:
     lts: 2025-12-17
     eoas: 2026-12-17
     eol: 2027-12-17
-    latest: "25.2.30"
-    latestReleaseDate: 2026-12-01
+    latest: "25.2.32"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "25.1"
     releaseDate: 2025-02-18
@@ -138,8 +146,8 @@ releases:
     lts: 2025-05-05
     eoas: 2026-05-05
     eol: 2027-05-05
-    latest: "24.3.38"
-    latestReleaseDate: 2026-12-02
+    latest: "24.3.39"
+    latestReleaseDate: 2026-12-11
 
   - releaseCycle: "24.2"
     releaseDate: 2024-08-12

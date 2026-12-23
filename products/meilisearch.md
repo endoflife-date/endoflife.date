@@ -9,6 +9,7 @@ releasePolicyLink: https://www.meilisearch.com/docs/learn/update_and_migration/v
 changelogTemplate: https://github.com/meilisearch/meilisearch/releases/tag/v__LATEST__
 
 identifiers:
+  - purl: pkg:github/meilisearch/meilisearch
   - repology: meilisearch
 
 auto:
@@ -20,8 +21,8 @@ releases:
   - releaseCycle: "1.60"
     releaseDate: 2026-12-07
     eol: false
-    latest: "1.60.1"
-    latestReleaseDate: 2026-12-10
+    latest: "1.60.2"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "1.59"
     releaseDate: 2026-11-30

@@ -8,6 +8,15 @@ releasePolicyLink: https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/
 latestColumn: false
 staleReleaseThresholdDays: 1460 # 4 years
 
+auto:
+  methods:
+    - release_table: https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html
+      fields:
+        releaseCycle:
+          column: "Apache ActiveMQ version"
+          regex: '^ActiveMQ (?P<value>\d+\.\d+).*$'
+        eol: "End of support on Amazon MQ"
+
 releases:
   - releaseCycle: "5.19"
     releaseDate: 2025-03-07
@@ -15,7 +24,7 @@ releases:
 
   - releaseCycle: "5.18"
     releaseDate: 2023-03-18
-    eol: false
+    eol: 2027-03-15
 
   - releaseCycle: "5.17"
     releaseDate: 2022-03-09

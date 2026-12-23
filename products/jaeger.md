@@ -9,6 +9,7 @@ changelogTemplate: https://github.com/jaegertracing/jaeger/releases/tag/v__LATES
 eolColumn: Security Support
 
 identifiers:
+  - purl: pkg:github/jaegertracing/jaeger
   - repology: jaeger
   - cpe: cpe:2.3:a:linuxfoundation:jaeger
 

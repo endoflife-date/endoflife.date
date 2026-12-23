@@ -21,6 +21,8 @@ customFields:
     link: https://github.com/cakephp/cakephp/wiki#version-map
 
 identifiers:
+  - purl: pkg:composer/cakephp/cakephp
+  - purl: pkg:github/cakephp/cakephp
   - repology: cakephp
   - cpe: cpe:/a:cakephp:cakephp
   - cpe: cpe:2.3:a:cakephp:cakephp
@@ -44,8 +46,8 @@ releases:
     supportedPhpVersions: 8.2 - 8.5
     eoas: false
     eol: false # releaseDate(5.7)
-    latest: "5.4.5"
-    latestReleaseDate: 2026-11-22
+    latest: "5.4.6"
+    latestReleaseDate: 2026-12-20
 
   - releaseCycle: "5.3"
     codename: "Chiffon"
@@ -53,8 +55,8 @@ releases:
     supportedPhpVersions: 8.2 - 8.5
     eoas: 2026-07-20
     eol: false # releaseDate(5.6)
-    latest: "5.3.9"
-    latestReleaseDate: 2026-11-22
+    latest: "5.3.10"
+    latestReleaseDate: 2026-12-20
 
   - releaseCycle: "5.2"
     codename: "Chiffon"
@@ -62,8 +64,8 @@ releases:
     supportedPhpVersions: 8.1 - 8.5
     eoas: 2026-01-10
     eol: false # releaseDate(5.5)
-    latest: "5.2.17"
-    latestReleaseDate: 2026-11-22
+    latest: "5.2.18"
+    latestReleaseDate: 2026-12-20
 
   - releaseCycle: "4.6"
     codename: "Strawberry"
@@ -71,8 +73,8 @@ releases:
     supportedPhpVersions: 7.4 - 8.3
     eoas: 2025-09-09
     eol: false # releaseDate(6.0)
-    latest: "4.6.7"
-    latestReleaseDate: 2026-11-22
+    latest: "4.6.8"
+    latestReleaseDate: 2026-12-20
 
   - releaseCycle: "5.1"
     codename: "Chiffon"

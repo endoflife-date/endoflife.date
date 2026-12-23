@@ -28,6 +28,7 @@ customFields:
     link: https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-community-changelogs
 
 identifiers:
+  - purl: pkg:github/ansible/ansible
   - repology: ansible-core
   - cpe: cpe:/a:redhat:ansible_engine
   - cpe: cpe:/a:ansible:ansible

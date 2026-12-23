@@ -19,20 +19,20 @@ releases:
   - releaseCycle: "2026.3"
     releaseDate: 2026-11-24
     eol: false
-    latest: "2026.3.21549"
-    latestReleaseDate: 2026-12-08
+    latest: "2026.3.22418"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "2026.2"
     releaseDate: 2026-06-23
     eol: false
-    latest: "2026.2.19912"
-    latestReleaseDate: 2026-12-09
+    latest: "2026.2.19938"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "2026.1"
     releaseDate: 2026-03-31
     eol: false
-    latest: "2026.1.14196"
-    latestReleaseDate: 2026-12-09
+    latest: "2026.1.14202"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "2025.3"
     releaseDate: 2025-10-28

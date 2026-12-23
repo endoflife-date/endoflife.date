@@ -29,11 +29,18 @@ identifiers:
 # LTS 2-year projected EOL see https://www.kernel.org/category/releases.html
 # non-LTS: releaseDate(x)+4 months
 releases:
+  - releaseCycle: "7.4"
+    releaseDate: 2026-12-20
+    eol: false
+    latest: "7.4"
+    latestReleaseDate: 2026-12-20
+
   - releaseCycle: "7.3"
     releaseDate: 2026-10-18
-    eol: false
-    latest: "7.3.8"
-    latestReleaseDate: 2026-12-06
+    lts: true
+    eol: 2028-10-31 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=5e27fae6ccecb8d85221c87e600e028eec755dcb
+    latest: "7.3.10"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "7.2"
     releaseDate: 2026-08-16
@@ -63,8 +70,8 @@ releases:
     lts: true
     releaseDate: 2025-11-30
     eol: 2028-12-31 # announced https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.18.67"
-    latestReleaseDate: 2026-12-06
+    latest: "6.18.70"
+    latestReleaseDate: 2026-12-20
 
   - releaseCycle: "6.17"
     releaseDate: 2025-09-28
@@ -100,8 +107,8 @@ releases:
     lts: true
     releaseDate: 2024-11-17
     eol: 2028-12-31 # Projected EOL from https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.12.121"
-    latestReleaseDate: 2026-12-06
+    latest: "6.12.123"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "6.11"
     releaseDate: 2024-09-15
@@ -137,8 +144,8 @@ releases:
     lts: true
     releaseDate: 2023-10-30
     eol: 2027-12-31 # Projected EOL from https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.6.164"
-    latestReleaseDate: 2026-12-06
+    latest: "6.6.166"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "6.5"
     releaseDate: 2023-08-27
@@ -168,8 +175,8 @@ releases:
     lts: true
     releaseDate: 2022-12-11
     eol: 2027-12-31 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=e6083565a79c3d711c1a76d9312b8c00e06b826b
-    latest: "6.1.194"
-    latestReleaseDate: 2026-12-06
+    latest: "6.1.196"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "6.0"
     releaseDate: 2022-10-02

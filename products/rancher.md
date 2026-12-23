@@ -15,6 +15,7 @@ eolColumn: Limited Support
 
 identifiers:
   - purl: pkg:docker/rancher/rancher
+  - purl: pkg:github/rancher/rancher
   - repology: rancher
   - cpe: cpe:2.3:a:suse:rancher
 
@@ -34,33 +35,40 @@ auto:
 
 # Support and EOL dates can be found on https://www.suse.com/lifecycle#suse-rancher-prime
 releases:
+  - releaseCycle: "2.16"
+    releaseDate: 2026-11-30
+    eoas: false # not announced yet
+    eol: false # not announced yet
+    latest: "2.16.0"
+    latestReleaseDate: 2026-11-30
+
   - releaseCycle: "2.15"
     releaseDate: 2026-08-27
     eoas: 2027-02-27
     eol: 2028-02-27
-    latest: "2.15.4"
-    latestReleaseDate: 2026-11-25
+    latest: "2.15.5"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "2.14"
     releaseDate: 2026-04-30
     eoas: 2026-10-30
     eol: 2027-10-10
-    latest: "2.14.8"
-    latestReleaseDate: 2026-11-25
+    latest: "2.14.9"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "2.13"
     releaseDate: 2025-12-17
     eoas: 2026-06-17
     eol: 2027-06-17
-    latest: "2.13.12"
-    latestReleaseDate: 2026-11-25
+    latest: "2.13.13"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "2.12"
     releaseDate: 2025-08-29
     eoas: 2026-02-28
     eol: 2027-02-28
-    latest: "2.12.16"
-    latestReleaseDate: 2026-11-25
+    latest: "2.12.17"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "2.11"
     releaseDate: 2025-04-24

@@ -39,55 +39,61 @@ auto:
           regex: '(?i)^(?P<value>true)$'
 
 releases:
+  - releaseCycle: "0.66"
+    releaseDate: 2026-12-01
+    eol: 2027-03-01
+    latest: "0.66.3.1"
+    latestReleaseDate: 2026-12-22
+
   - releaseCycle: "0.65"
     releaseDate: 2026-10-12
-    eol: 2027-01-01
-    latest: "0.65.9.3"
-    latestReleaseDate: 2026-12-10
+    eol: 2027-02-01
+    latest: "0.65.12.1"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "0.64"
     lts: true
     releaseDate: 2026-09-16
     eol: 2027-12-01
-    latest: "0.64.11.1"
-    latestReleaseDate: 2026-12-07
+    latest: "0.64.14"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "0.63"
     releaseDate: 2026-07-07
     eol: 2026-11-01
-    latest: "0.63.22.5"
-    latestReleaseDate: 2026-11-24
+    latest: "0.63.23"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "0.62"
     releaseDate: 2026-06-01
     eol: 2026-09-01
-    latest: "0.62.19.6"
-    latestReleaseDate: 2026-11-18
+    latest: "0.62.20"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "0.61"
     releaseDate: 2026-04-30
     eol: 2026-09-01
-    latest: "0.61.21.2"
-    latestReleaseDate: 2026-11-18
+    latest: "0.61.22"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "0.60"
     releaseDate: 2026-03-26
     eol: 2026-09-01
-    latest: "0.60.27"
-    latestReleaseDate: 2026-09-01
+    latest: "0.60.28"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "0.59"
     releaseDate: 2026-02-12
     eol: 2026-09-01
-    latest: "0.59.31.1"
-    latestReleaseDate: 2026-10-06
+    latest: "0.59.32"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "0.58"
     lts: true
     releaseDate: 2025-12-17
     eol: 2027-02-17
-    latest: "0.58.45"
-    latestReleaseDate: 2026-12-04
+    latest: "0.58.48"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "0.57"
     releaseDate: 2025-11-01

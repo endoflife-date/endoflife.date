@@ -10,6 +10,7 @@ releasePolicyLink: https://support.hashicorp.com/hc/en-us/articles/360021185113-
 changelogTemplate: https://github.com/hashicorp/boundary/blob/release/__RELEASE_CYCLE__.x/CHANGELOG.md
 
 identifiers:
+  - purl: pkg:github/hashicorp/boundary
   - repology: boundary
   - cpe: cpe:2.3:a:hashicorp:boundary
 

@@ -10,6 +10,8 @@ eolColumn: OSS Support
 eoesColumn: Commercial Support
 
 identifiers:
+  - purl: pkg:github/centreon/centreon
+  - purl: pkg:github/centreon/centreon-archived
   - cpe: cpe:2.3:a:centreon:centreon
 
 auto:
@@ -22,7 +24,7 @@ auto:
         releaseCycle:
           column: "Product"
           regex: '^Centreon\s+(?P<value>\d+\.\d+).*$'
-        eol: "End of support"
+        eoes: "End of support" # commercial support; OSS eol is set manually (releaseDate + 18 months)
 
 # eol(x) = releaseDate(x) + 18 months (rounded to the end of the month).
 # eoes(x) = releaseDate(x) + 18 months if x is odd, else + 36 months (rounded to the end of the month).
@@ -32,24 +34,24 @@ releases:
     releaseDate: 2026-10-20
     eol: 2029-10-31
     eoes: 2029-10-31
-    latest: "26.10.2"
-    latestReleaseDate: 2026-12-02
+    latest: "26.10.3"
+    latestReleaseDate: 2026-12-17
     link: https://docs.centreon.com/docs/releases/centreon-os/
 
   - releaseCycle: "25.10"
     releaseDate: 2025-11-04
     eol: 2027-04-30
     eoes: 2027-04-30
-    latest: "25.10.20"
-    latestReleaseDate: 2026-12-02
+    latest: "25.10.21"
+    latestReleaseDate: 2026-12-15
     link: https://docs.centreon.com/docs/releases/centreon-os/
 
   - releaseCycle: "24.10"
     releaseDate: 2024-10-31
     eol: 2027-10-31
     eoes: 2027-10-31
-    latest: "24.10.33"
-    latestReleaseDate: 2026-11-27
+    latest: "24.10.34"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "24.04"
     releaseDate: 2024-04-22

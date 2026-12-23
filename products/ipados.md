@@ -26,29 +26,29 @@ releases:
     releaseDate: 2026-09-14
     eoas: false
     eol: false
-    latest: "27.2.1"
-    latestReleaseDate: 2026-11-09
+    latest: "27.3.1"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "26"
     releaseDate: 2025-09-15
     eoas: 2026-09-14
     eol: false
-    latest: "26.7.3"
-    latestReleaseDate: 2026-11-09
+    latest: "26.7.5"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "18"
     releaseDate: 2024-09-16
     eoas: 2025-09-15
     eol: false
-    latest: "18.7.12"
-    latestReleaseDate: 2026-11-09
+    latest: "18.7.13"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "17"
     releaseDate: 2023-09-18
     eoas: 2024-08-19
     eol: false
-    latest: "17.7.11"
-    latestReleaseDate: 2026-05-11
+    latest: "17.7.12"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "16"
     releaseDate: 2022-10-24
@@ -83,7 +83,7 @@ releases:
   - releaseCycle: "12"
     releaseDate: 2018-09-17
     eoas: 2019-09-24 # releaseDate(13)
-    eol: 2019-09-24 # releaseDate(13)
+    eol: 2026-01-26
     latest: "12.5.8"
     latestReleaseDate: 2026-01-26
     link: https://developer.apple.com/documentation/ios-ipados-release-notes/ios-12-release-notes

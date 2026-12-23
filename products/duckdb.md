@@ -10,6 +10,7 @@ changelogTemplate: https://github.com/duckdb/duckdb/releases/tag/v__LATEST__
 eolColumn: Support Status
 
 identifiers:
+  - purl: pkg:github/duckdb/duckdb
   - repology: duckdb
   - cpe: cpe:2.3:a:duckdb:duckdb
 

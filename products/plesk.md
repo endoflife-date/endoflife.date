@@ -16,7 +16,14 @@ eolColumn: Support
 
 auto:
   methods:
-    - plesk: https://docs.plesk.com/release-notes/obsidian/change-log
+    - xml_versions: https://docs.plesk.com/en/release-notes/
+      features: html5lib
+      selector: 'h2[id^="plesk-obsidian-"], h2[id^="plesk-onyx-"]'
+      name:
+        selector: ':scope'
+        regex: '^Plesk (?:Obsidian|Onyx) (?P<value>\d+(?:\.\d+)+)(?: Update (?P<update>\d+))?\s*#?$'
+        template: "{{value}}{% if update %}.{{update}}{% endif %}"
+      date: ':scope + p'
 
 identifiers:
   - purl: pkg:docker/plesk/plesk
@@ -25,11 +32,17 @@ identifiers:
 
 # eol(x) = releaseDate(x) + 12 weeks
 releases:
+  - releaseCycle: "18.0.83"
+    releaseDate: 2026-12-08
+    eol: 2027-03-02
+    latest: "18.0.83.3"
+    latestReleaseDate: 2026-12-22
+
   - releaseCycle: "18.0.82"
     releaseDate: 2026-10-27
     eol: 2027-01-19
-    latest: "18.0.82.5"
-    latestReleaseDate: 2026-11-26
+    latest: "18.0.82.9"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "18.0.81"
     releaseDate: 2026-09-15

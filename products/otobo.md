@@ -20,14 +20,14 @@ releases:
   - releaseCycle: "11.1"
     releaseDate: 2026-10-26
     eol: false
-    latest: "11.1.2"
-    latestReleaseDate: 2026-12-10
+    latest: "11.1.3"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "11.0"
     releaseDate: 2024-05-13
     eol: false
-    latest: "11.0.19"
-    latestReleaseDate: 2026-12-10
+    latest: "11.0.20"
+    latestReleaseDate: 2026-12-15
 
   - releaseCycle: "10.1"
     releaseDate: 2022-03-02

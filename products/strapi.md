@@ -32,8 +32,8 @@ releases:
     lts: true
     eoas: false
     eol: false
-    latest: "5.66.0"
-    latestReleaseDate: 2026-12-09
+    latest: "5.67.0"
+    latestReleaseDate: 2026-12-16
 
   - releaseCycle: "4"
     releaseDate: 2021-11-30

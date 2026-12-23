@@ -26,14 +26,14 @@ releases:
   - releaseCycle: "2.5"
     releaseDate: 2026-04-28
     eol: 2028-04-28
-    latest: "2.5.0p22"
-    latestReleaseDate: 2026-11-30
+    latest: "2.5.0p24"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "2.4"
     releaseDate: 2025-05-06
     eol: 2027-05-06
-    latest: "2.4.0p42"
-    latestReleaseDate: 2026-11-24
+    latest: "2.4.0p44"
+    latestReleaseDate: 2026-12-14
     link: https://checkmk.com/company/newsroom/checkmk-24-integrates-opentelemetry-and-synthetic-testing
 
   - releaseCycle: "2.3"
