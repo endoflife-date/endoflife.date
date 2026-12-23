@@ -23,9 +23,16 @@ auto:
 # Active bugfix support ends when the next minor version is published.
 # Critical security patches are typically backported to active branches (~1 year).
 releases:
+  - releaseCycle: "2.98"
+    releaseDate: 2026-12-21
+    eoas: false
+    eol: false
+    latest: "2.98.0"
+    latestReleaseDate: 2026-12-21
+
   - releaseCycle: "2.56"
     releaseDate: 2026-09-28
-    eoas: false
+    eoas: 2026-12-21 # releaseDate(2.98)
     eol: false
     latest: "2.56.1"
     latestReleaseDate: 2026-10-26
