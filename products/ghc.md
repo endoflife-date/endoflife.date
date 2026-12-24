@@ -34,7 +34,7 @@ releases:
 
   - releaseCycle: "9.12"
     releaseDate: 2024-11-15
-    eoas: false
+    eoas: true
     eol: false
     latest: "9.12.5"
     latestReleaseDate: 2026-12-13

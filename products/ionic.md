@@ -72,8 +72,8 @@ releases:
     maxAngularVersion: v22.x
     supportedReactVersions: v18+
     supportedVueVersions: v3.5+
-    latest: "9.1.1"
-    latestReleaseDate: 2026-12-16
+    latest: "9.1.2"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "8"
     releaseDate: 2024-04-17
@@ -84,8 +84,8 @@ releases:
     maxAngularVersion: v20.x
     supportedReactVersions: v17+
     supportedVueVersions: v3.0.6+
-    latest: "8.8.21"
-    latestReleaseDate: 2026-11-20
+    latest: "8.8.22"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "7"
     releaseDate: 2023-03-29

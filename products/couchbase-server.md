@@ -56,14 +56,14 @@ releases:
   - releaseCycle: "8.0"
     releaseDate: 2025-10-21
     eol: 2028-10-31
-    latest: "8.0.4"
-    latestReleaseDate: 2026-11-01
+    latest: "8.0.5"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "7.6"
     releaseDate: 2024-03-25
     eol: 2027-03-31
-    latest: "7.6.13"
-    latestReleaseDate: 2026-11-01
+    latest: "7.6.14"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "7.2"
     releaseDate: 2023-06-01
