@@ -31,8 +31,16 @@ auto:
 
 # Only releases listed on https://flink.apache.org/downloads/ are supported.
 releases:
+
+  - releaseCycle: "2.4"
+    recommendedJavaVersion: "17" # https://nightlies.apache.org/flink/flink-docs-release-2.4/docs/deployment/java_compatibility/
+    releaseDate: 2026-12-20
+    eol: false
+    latest: "2.4.0"
+    latestReleaseDate: 2026-12-20
+
   - releaseCycle: "2.3"
-    recommendedJavaVersion: "17" # https://nightlies.apache.org/flink/flink-docs-release-2.2/docs/deployment/java_compatibility/
+    recommendedJavaVersion: "17" # https://nightlies.apache.org/flink/flink-docs-release-2.3/docs/deployment/java_compatibility/
     releaseDate: 2026-06-25
     eol: false
     latest: "2.3.1"
