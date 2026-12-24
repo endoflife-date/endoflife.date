@@ -43,7 +43,12 @@ auto:
       fields:
         releaseCycle:
           selector: "$.version"
-          regex: '^(?P<value>\d+)\.0$'
+          # Majors before 7 have one entry per minor version, use the last one.
+          regex:
+            - '^(?P<value>\d+)\.0$'
+            - '^(?P<value>6)\.2$'
+            - '^(?P<value>4)\.7$'
+          regex_exclude: '^[46]\.0$'
         eol:
           selector: "$.maintained_until"
           regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
@@ -130,16 +135,16 @@ releases:
   - releaseCycle: "6"
     releaseDate: 2012-11-27
     eoas: true
-    eol: 2013-04-30
-    eoes: 2016-04-30
+    eol: 2017-04-04
+    eoes: 2021-03-31
     latest: "6.2.57"
     latestReleaseDate: 2021-03-16
 
   - releaseCycle: "4"
     releaseDate: 2006-04-07
     eoas: true
-    eol: 2009-07-03
-    eoes: 2012-07-03
+    eol: 2012-11-27
+    eoes: 2015-11-27
     latest: "4.7.20"
     latestReleaseDate: 2014-10-22
 
