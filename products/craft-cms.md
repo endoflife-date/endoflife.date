@@ -14,6 +14,7 @@ changelogTemplate: https://craftcms.com/docs/{{__RELEASE_CYCLE__}}.x/
 eoasColumn: true
 
 identifiers:
+  - purl: pkg:github/craftcms/cms
   - cpe: cpe:2.3:a:craftcms:craft_cms
   - cpe: cpe:/a:craftcms:craft_cms
 
@@ -40,15 +41,15 @@ releases:
     releaseDate: 2024-03-26
     eoas: 2030-12-31
     eol: 2031-12-31
-    latest: "5.10.9"
-    latestReleaseDate: 2026-07-03
+    latest: "5.12.8"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "4"
     releaseDate: 2022-05-04
     eoas: 2025-04-30
     eol: 2026-04-30
-    latest: "4.18.4"
-    latestReleaseDate: 2026-07-03
+    latest: "4.18.10"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "3"
     releaseDate: 2018-04-04

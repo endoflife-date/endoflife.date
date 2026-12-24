@@ -33,6 +33,7 @@ customFields:
 identifiers:
   - repology: jetty
   - purl: pkg:maven/org.eclipse.jetty/jetty-server
+  - purl: pkg:github/jetty/jetty.project
   - cpe: cpe:2.3:a:eclipse:jetty
   - cpe: cpe:/a:eclipse:jetty
 
@@ -51,8 +52,8 @@ releases:
     eoas: false
     eol: false
     eoes: false
-    latest: "12.1.11"
-    latestReleaseDate: 2026-07-07
+    latest: "12.1.16"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "12.0"
     releaseDate: 2023-08-07
@@ -62,8 +63,8 @@ releases:
     eoas: false
     eol: false
     eoes: false
-    latest: "12.0.37"
-    latestReleaseDate: 2026-07-07
+    latest: "12.0.42"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "11"
     minJvmVersion: "11"

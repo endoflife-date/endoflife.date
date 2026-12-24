@@ -2,7 +2,7 @@
 title: Chef Infra Server
 addedAt: 2024-03-11
 category: server-app
-tags: erlang-runtime progress ruby-runtime
+tags: discontinued erlang-runtime progress ruby-runtime
 iconSlug: chef
 permalink: /chef-infra-server
 alternate_urls:
@@ -28,16 +28,15 @@ auto:
 releases:
   - releaseCycle: "15"
     releaseDate: 2022-06-13
-    eoas: false
-    eol: false
-    latest: "15.10.114"
-    latestReleaseDate: 2026-06-25
+    eoas: 2026-11-30
+    eol: 2026-11-30 # https://docs.chef.io/versions/
+    latest: "15.10.136"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "14"
-    staleReleaseThresholdDays: 1500 # deprecated, but no EOL on https://docs.chef.io/versions/
     releaseDate: 2020-06-08
     eoas: 2022-06-13
-    eol: false
+    eol: 2025-12-31 # https://web.archive.org/web/20260225151154/https://docs.chef.io/versions/
     latest: "14.16.19"
     latestReleaseDate: 2022-06-07
 
@@ -68,7 +67,6 @@ releases:
 > Chef Infra Client. It serves as a central hub for configuration data, providing scalable
 > infrastructure management.
 
-Supported releases of Chef Infra Server are documented on the [Chef Documentation website](https://docs.chef.io/versions/#supported-commercial-distributions).
-Looking at this document, it seems that Chef Infra Server follows an N-1 support strategy, with the
-latest release supported with bug and security fixes, and the previous release marked "deprecated"
-and only supported with security fixes.
+Chef Infra Server has reached end of life. Support for 14.x ended on December 31, 2025, and support
+for 15.x, the last release line, ended on November 30, 2026. The [Chef supported versions page](https://docs.chef.io/versions/#end-of-life-eol-products)
+lists [Chef 360 Platform](https://docs.chef.io/360/) as the replacement product.

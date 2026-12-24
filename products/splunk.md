@@ -14,41 +14,53 @@ identifiers:
   - cpe: cpe:2.3:a:splunk:splunk
 
 auto:
-  disabled: true # there are anti-bot protection measures on https://docs.splunk.com
   methods:
-    - splunk: https://docs.splunk.com/Documentation/Splunk
+    - splunk: https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes
+      user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0"
 
 # EOL dates can be found on https://www.splunk.com/en_us/legal/splunk-software-support-policy.html.
 releases:
+  - releaseCycle: "10.9"
+    releaseDate: 2026-12-18
+    eol: 2028-12-18
+    latest: "10.9.0"
+    latestReleaseDate: 2026-12-18
+
+  - releaseCycle: "10.6"
+    releaseDate: 2026-09-30
+    eol: 2028-09-30
+    latest: "10.6.2"
+    latestReleaseDate: 2026-11-19
+
   - releaseCycle: "10.4"
     releaseDate: 2026-05-18
     eol: 2028-05-18
-    latest: "10.4.0"
-    latestReleaseDate: 2026-05-18
+    latest: "10.4.7"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "10.2"
     releaseDate: 2026-01-15
     eol: 2028-01-15
-    latest: "10.2.4"
-    latestReleaseDate: 2026-05-29
+    latest: "10.2.12"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "10.0"
     releaseDate: 2025-07-28
     eol: 2027-07-28
-    latest: "10.0.7"
-    latestReleaseDate: 2026-05-29
+    latest: "10.0.14"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "9.4"
     releaseDate: 2024-12-16
     eol: 2026-12-16
-    latest: "9.4.12"
-    latestReleaseDate: 2026-05-29
+    latest: "9.4.19"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "9.3"
     releaseDate: 2024-07-24
     eol: 2026-07-24
-    latest: "9.3.13"
-    latestReleaseDate: 2026-05-29
+    latest: "9.3.14"
+    latestReleaseDate: 2026-06-30
 
   - releaseCycle: "9.2"
     releaseDate: 2024-01-31
@@ -70,13 +82,13 @@ releases:
 
   - releaseCycle: "8.2"
     releaseDate: 2021-05-12
-    eol: 2023-05-12
+    eol: 2023-09-30
     latest: "8.2.12"
     latestReleaseDate: 2023-08-30
     link: https://docs.splunk.com/Documentation/Splunk/__LATEST__/ReleaseNotes/MeetSplunk
 
   - releaseCycle: "8.1"
-    releaseDate: 2020-10-20
+    releaseDate: 2020-10-19
     eol: 2023-04-19
     latest: "8.1.14"
     latestReleaseDate: 2023-06-01
@@ -116,6 +128,7 @@ releases:
     latest: "7.0.13.1"
     latestReleaseDate: 2019-12-05
     link: https://docs.splunk.com/Documentation/Splunk/7.0.13/ReleaseNotes/MeetSplunk
+
 ---
 
 > [Splunk](https://www.splunk.com/) is a data platform built for expansive data access, powerful

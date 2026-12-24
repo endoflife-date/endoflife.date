@@ -11,6 +11,7 @@ versionCommand: |-
   # For Grafana < 13
   grafana-server -v
 
+releasePolicyLink: https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/
 changelogTemplate: https://github.com/grafana/grafana/releases/tag/v__LATEST__
 eoasColumn: true
 
@@ -38,33 +39,54 @@ auto:
 # - eoas(x) = releaseDate(x+1)
 # - eol(x) on https://grafana.com/docs/grafana/latest/upgrade-guide/when-to-upgrade/#what-to-know-about-version-support
 releases:
+  - releaseCycle: "13.4"
+    releaseDate: 2026-12-08
+    eoas: false # releaseDate(14.0)
+    eol: 2028-03-08
+    latest: "13.4.1"
+    latestReleaseDate: 2026-12-22
+
+  - releaseCycle: "13.3"
+    releaseDate: 2026-10-20
+    eoas: 2026-12-08
+    eol: 2027-07-20
+    latest: "13.3.4"
+    latestReleaseDate: 2026-12-22
+
+  - releaseCycle: "13.2"
+    releaseDate: 2026-08-18
+    eoas: 2026-10-20
+    eol: 2027-05-18
+    latest: "13.2.9"
+    latestReleaseDate: 2026-12-22
+
   - releaseCycle: "13.1"
-    releaseDate: 2026-06-22 # 13.0.1 was the first version
-    eoas: false
+    releaseDate: 2026-06-23 # 13.0.1 was the first version
+    eoas: 2026-08-18
     eol: 2027-03-20
-    latest: "13.1.0"
-    latestReleaseDate: 2026-06-23
+    latest: "13.1.13"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "13.0"
     releaseDate: 2026-04-14 # 13.0.1 was the first version
     eoas: 2026-06-22
     eol: 2027-01-09
-    latest: "13.0.3"
-    latestReleaseDate: 2026-06-23
+    latest: "13.0.16"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "12.4"
     releaseDate: 2026-02-24
     eoas: 2026-04-17
     eol: 2027-05-24
-    latest: "12.4.5"
-    latestReleaseDate: 2026-06-23
+    latest: "12.4.18"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "12.3"
     releaseDate: 2025-11-19
     eoas: 2026-02-24
     eol: 2026-08-19
-    latest: "12.3.8"
-    latestReleaseDate: 2026-06-23
+    latest: "12.3.11"
+    latestReleaseDate: 2026-08-18
 
   - releaseCycle: "12.2"
     releaseDate: 2025-09-23
@@ -244,13 +266,13 @@ releases:
 
 {: .warning }
 
-> Grafana Cloud, the hosted offering from Grafana Labs, has separate [support options](https://grafana.com/docs/grafana-cloud/account-management/support/).
+> Grafana Cloud, the hosted offering from Grafana Labs, has separate [support options](https://grafana.com/docs/grafana-cloud/platform/security-and-account-management/account-management/support/).
 
 - Only latest version sees active development.
 - The previous minor version and the last minor version of the previous major version get security
   and critical bug fixes.
 
-## [Release Schedule](https://grafana.com/blog/2022/12/13/grafana-releases-new-2023-release-schedule/)
+## [Release Schedule](https://grafana.com/blog/grafana-releases-new-2023-release-schedule/)
 
 - On even-numbered months (February, April, etc.) a minor version is released with new
   features, bug fixes, and security updates.

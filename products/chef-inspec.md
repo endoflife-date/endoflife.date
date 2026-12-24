@@ -28,28 +28,28 @@ releases:
     releaseDate: 2025-10-16 # first version was 7.0.95
     eoas: false
     eol: false
-    latest: "7.1.7"
-    latestReleaseDate: 2026-05-08
+    latest: "7.3.4"
+    latestReleaseDate: 2026-10-09
 
   - releaseCycle: "6"
     staleReleaseThresholdDays: 730 # still supported according to https://docs.chef.io/versions/
     releaseDate: 2023-11-14
     eoas: 2025-10-16
-    eol: false
+    eol: 2027-08-31 # https://docs.chef.io/versions/
     latest: "6.8.24"
     latestReleaseDate: 2025-01-23
 
   - releaseCycle: "5"
     releaseDate: 2022-03-17
     eoas: 2023-11-14
-    eol: 2025-10-16 # releaseDate(7)
+    eol: 2027-08-31 # https://docs.chef.io/versions/
     latest: "5.24.24"
     latestReleaseDate: 2026-06-24
 
   - releaseCycle: "4"
     releaseDate: 2019-04-30
     eoas: 2022-03-17
-    eol: 2023-11-14
+    eol: 2026-07-31 # https://docs.chef.io/versions/
     latest: "4.56.58"
     latestReleaseDate: 2023-10-24
 
@@ -79,10 +79,7 @@ releases:
 > [Chef InSpec](https://docs.chef.io/inspec/) is an open-source framework for
 > testing and auditing applications and infrastructure.
 
-{: .warning }
-
-> Supported commercial releases of Chef InSpec are documented on the [Chef Documentation website](https://docs.chef.io/versions/#supported-commercial-distributions).
-
-Looking at the published list of supported releases, it seems that Chef InSpec follows an N-1 support strategy, with the
-latest release supported with bug and security fixes, and the previous release marked "deprecated"
-and only supported with security fixes.
+The latest major version of Chef InSpec is Generally Available and receives bug and security fixes.
+Older major versions that are still listed are deprecated: they no longer get scheduled releases,
+but Chef may still ship a release for a critical defect or security vulnerability until their
+end-of-life date.

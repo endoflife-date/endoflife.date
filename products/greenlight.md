@@ -7,20 +7,21 @@ permalink: /greenlight
 changelogTemplate: https://github.com/bigbluebutton/greenlight/releases/tag/release-__LATEST__
 
 identifiers:
+  - purl: pkg:github/bigbluebutton/greenlight
   - cpe: cpe:2.3:a:bigbluebutton:greenlight
 
 auto:
   methods:
     - git: https://github.com/bigbluebutton/greenlight.git
-      regex: '^release-(?P<major>\d+)\.(?P<minor>\d+)(\.(?P<patch>\d+))?$'
+      regex: '^release-(?P<major>\d+)\.(?P<minor>\d+)(\.(?P<patch>\d+)(\.(?P<tiny>\d+))?)?$'
 
 # EOL dates can be found in SECURITY.md history (https://github.com/bigbluebutton/greenlight/commits/master/SECURITY.md)
 releases:
   - releaseCycle: "3"
     releaseDate: 2023-02-16
     eol: false
-    latest: "3.8.2"
-    latestReleaseDate: 2026-04-07
+    latest: "3.9.4"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "2"
     releaseDate: 2018-09-14

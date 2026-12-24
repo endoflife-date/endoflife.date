@@ -8,6 +8,7 @@ changelogTemplate: https://github.com/weechat/weechat/releases/tag/v__LATEST__
 eolColumn: Active Support
 
 identifiers:
+  - purl: pkg:github/weechat/weechat
   - repology: weechat
   - cpe: cpe:/a:weechat:weechat
   - cpe: cpe:2.3:a:weechat:weechat
@@ -18,11 +19,17 @@ auto:
 
 # eol(x) = releaseDate(x+1)
 releases:
+  - releaseCycle: "4.10"
+    releaseDate: 2026-08-02
+    eol: false
+    latest: "4.10.6"
+    latestReleaseDate: 2026-12-13
+
   - releaseCycle: "4.9"
     releaseDate: 2026-03-29
-    eol: false
-    latest: "4.9.3"
-    latestReleaseDate: 2026-07-05
+    eol: 2026-08-02
+    latest: "4.9.5"
+    latestReleaseDate: 2026-07-26
 
   - releaseCycle: "4.8"
     releaseDate: 2025-11-30

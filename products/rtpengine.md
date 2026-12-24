@@ -8,35 +8,55 @@ releaseLabel: "mr__RELEASE_CYCLE__"
 changelogTemplate: "https://www.sipwise.com/releases/{{'__RELEASE_DATE__'|split:'-'|first}}/mr__RELEASE_CYCLE__"
 
 identifiers:
+  - purl: pkg:github/sipwise/rtpengine
   - repology: rtpengine
 
 auto:
   methods:
     - git: https://github.com/sipwise/rtpengine.git
       regex: '^mr(?P<major>\d+)\.(?P<minor>\d+)\.(?P<patch>\d+)(\.(?P<tiny>\d+))?$'
-    - rtpengine-releases: https://www.sipwise.com/releases/releases.json
-      regex: '^mr(?P<major>\d+)\.(?P<minor>\d+)$'
+    - json_releases: https://www.sipwise.com/releases/releases.json
+      selector: '$[*]'
+      fields:
+        releaseCycle:
+          selector: id
+          regex: '^mr(?P<major>\d+)\.(?P<minor>\d+)$'
+          template: '{{major}}.{{minor}}'
+        releaseDate: start
+        eol: end
 
 # EOL dates can be found on https://www.sipwise.com/releases/releases.json.
 releases:
+  - releaseCycle: "26.3"
+    releaseDate: 2026-10-31
+    eol: 2027-02-28
+    latest: "26.3.1.8"
+    latestReleaseDate: 2026-12-18
+
+  - releaseCycle: "26.2"
+    releaseDate: 2026-08-31
+    eol: 2026-10-31
+    latest: "26.2.1.6"
+    latestReleaseDate: 2026-11-02
+
   - releaseCycle: "26.1"
     releaseDate: 2026-06-30
     eol: 2026-08-31
-    latest: "26.1.1.3"
-    latestReleaseDate: 2026-06-30
+    latest: "26.1.1.11"
+    latestReleaseDate: 2026-09-16
 
   - releaseCycle: "26.0"
     lts: true
     releaseDate: 2026-05-01
     eol: 2029-05-01
-    latest: "26.0.1.15"
-    latestReleaseDate: 2026-06-29
+    latest: "26.0.1.33"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "14.1"
     releaseDate: 2026-02-28
     eol: 2026-05-01
-    latest: "14.1.1.15"
-    latestReleaseDate: 2026-06-29
+    latest: "14.1.1.21"
+    latestReleaseDate: 2026-08-07
 
   - releaseCycle: "14.0"
     releaseDate: 2025-12-17
@@ -48,8 +68,8 @@ releases:
     lts: true
     releaseDate: 2025-09-26
     eol: 2028-09-28
-    latest: "13.5.1.18"
-    latestReleaseDate: 2026-06-29
+    latest: "13.5.1.35"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "13.4"
     releaseDate: 2025-06-27
@@ -85,8 +105,8 @@ releases:
     lts: true
     releaseDate: 2024-09-20
     eol: 2027-09-24
-    latest: "12.5.1.55"
-    latestReleaseDate: 2026-06-29
+    latest: "12.5.1.58"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "12.4"
     releaseDate: 2024-05-31
@@ -176,7 +196,7 @@ releases:
 
 ---
 
-> The [Sipwise NGCP rtpengine](https://www.sipwise.com/products/rtpengine/) is a proxy for RTP traffic and other UDP-based media traffic.
+> The [Sipwise NGCP rtpengine](https://www.sipwise.com/archives/products/rtpengine) is a proxy for RTP traffic and other UDP-based media traffic.
 > It’s meant to be used with the Kamailio SIP proxy and forms a drop-in replacement for any of the other available RTP and media proxies.
 
 rtpengine release, support and EOL policies are not documented, but support status for each release can be found on <https://www.sipwise.com/releases/>.

@@ -10,29 +10,50 @@ alternate_urls:
   - /prism
   - /prismcentral
 versionCommand: ncli cluster version
-releasePolicyLink: "https://www.nutanix.com/support-services/product-support/support-policies-and-faqs"
+releasePolicyLink: "https://www.nutanix.com/support-services/support-policies-and-faqs"
 eoasColumn: End of Maintenance
 eolColumn: End of Support Life
 
 auto:
   methods:
-    - nutanix: PC
+    - json_releases: https://portal.nutanix.com/api/v1/eol/find?type=PC
+      selector: "$.contents[*]"
+      fields:
+        releaseCycle:
+          selector: "$.version"
+          regex: '^(?P<value>(pc\.)?[1-9]\d*\.\d+)$'
+        releaseDate: "$.GENERAL_AVAILABILITY"
+        eoas: "$.END_OF_MAINTENANCE"
+        eol: "$.END_OF_SUPPORT_LIFE"
+    - json_versions: https://portal.nutanix.com/api/v1/eol/find?type=PC
+      selector: "$.contents[*]"
+      name:
+        selector: "$.version"
+        regex: '^(?P<value>(pc\.)?[1-9]\d*(\.\d+){0,3})$'
+      date: "$.GENERAL_AVAILABILITY"
 
 # Support and EOL dates can be found at https://portal.nutanix.com/page/documents/eol/list?type=pc.
 releases:
+  - releaseCycle: "pc.7.6"
+    releaseDate: 2026-07-27
+    eoas: 2027-10-31
+    eol: 2028-07-31
+    latest: "pc.7.6.1"
+    latestReleaseDate: 2026-12-08
+
   - releaseCycle: "pc.7.5"
     releaseDate: 2025-12-09
-    eoas: 2027-02-28
-    eol: 2027-11-30
-    latest: "pc.7.5.1.8"
-    latestReleaseDate: 2026-06-30
+    eoas: 2027-09-30
+    eol: 2028-06-30
+    latest: "pc.7.5.2.6"
+    latestReleaseDate: 2026-12-08
 
   - releaseCycle: "pc.7.3"
     releaseDate: 2025-06-24
     eoas: 2026-09-30
     eol: 2027-06-30
-    latest: "pc.7.3.1.12"
-    latestReleaseDate: 2026-07-01
+    latest: "pc.7.3.1.18"
+    latestReleaseDate: 2026-10-07
 
   - releaseCycle: "pc.2024.3"
     releaseDate: 2024-12-05
@@ -56,7 +77,7 @@ releases:
     latestReleaseDate: 2024-08-05
 
   - releaseCycle: "pc.2023.4"
-    releaseDate: 2023-08-28
+    releaseDate: 2023-12-20
     eoas: 2024-10-31
     eol: 2025-06-30
     latest: "pc.2023.4.0.5"
@@ -201,7 +222,6 @@ releases:
     eol: 2019-11-30
     latest: "5.10.6"
     latestReleaseDate: 2018-11-30
-
 ---
 
 > [Nutanix Prism](https://www.nutanix.com/uk/products/prism) is the control plane

@@ -12,6 +12,20 @@ releasePolicyLink: https://adoptium.net/support/
 changelogTemplate: https://github.com/adoptium/temurin__RELEASE_CYCLE__-binaries/releases/tag/jdk-__LATEST__
 
 identifiers:
+  - purl: pkg:github/adoptium/temurin8-binaries
+  - purl: pkg:github/adoptium/temurin11-binaries
+  - purl: pkg:github/adoptium/temurin16-binaries
+  - purl: pkg:github/adoptium/temurin17-binaries
+  - purl: pkg:github/adoptium/temurin18-binaries
+  - purl: pkg:github/adoptium/temurin19-binaries
+  - purl: pkg:github/adoptium/temurin20-binaries
+  - purl: pkg:github/adoptium/temurin21-binaries
+  - purl: pkg:github/adoptium/temurin22-binaries
+  - purl: pkg:github/adoptium/temurin23-binaries
+  - purl: pkg:github/adoptium/temurin24-binaries
+  - purl: pkg:github/adoptium/temurin25-binaries
+  - purl: pkg:github/adoptium/temurin26-binaries
+  - purl: pkg:github/adoptium/temurin27-binaries
   - repology: temurin-bin
   - repology: temurin-jre-bin
   - cpe: cpe:/a:eclipse:temurin
@@ -62,6 +76,9 @@ auto:
     - github_releases: adoptium/temurin26-binaries
       regex: '^jdk-(?P<version>[\d\.+]+)$'
       template: "{{version}}"
+    - github_releases: adoptium/temurin27-binaries
+      regex: '^jdk-(?P<version>[\d\.+]+)$'
+      template: "{{version}}"
     - release_table: https://adoptium.net/support/
       fields:
         releaseCycle:
@@ -74,23 +91,28 @@ auto:
 # Remember to update the "auto" configuration on each new major release.
 # EOL dates can be found on https://adoptium.net/support/.
 releases:
+  - releaseCycle: "27"
+    releaseDate: 2026-09-22
+    eol: 2027-03-09 # expected JDK 28 GA (https://openjdk.org/projects/jdk/28/)
+    latest: "27.0.1.1+4"
+    latestReleaseDate: 2026-11-18
+
   - releaseCycle: "26"
-    lts: false
     releaseDate: 2026-03-23
-    eol: 2026-09-15 # expected 27 release date (see https://www.java.com/releases/)
-    latest: "26.0.1+8"
-    latestReleaseDate: 2026-04-29
+    eol: 2026-09-22
+    latest: "26.0.2.1+1"
+    latestReleaseDate: 2026-08-25
 
   - releaseCycle: "25"
     lts: true
     releaseDate: 2025-09-22
-    eol: 2031-09-30 # expected 28 release date (see https://www.java.com/releases/)
-    latest: "25.0.3+9"
-    latestReleaseDate: 2026-04-22
+    eol: 2033-09-30
+    latest: "25.0.5.1+2"
+    latestReleaseDate: 2026-11-18
 
   - releaseCycle: "24"
     releaseDate: 2025-03-20
-    eol: 2025-09-16 # expected 25 release date (see https://www.java.com/releases/)
+    eol: 2025-09-22
     latest: "24.0.2+12"
     latestReleaseDate: 2025-07-17
 
@@ -109,9 +131,9 @@ releases:
   - releaseCycle: "21"
     lts: true
     releaseDate: 2023-10-10
-    eol: 2029-12-31
-    latest: "21.0.11+10"
-    latestReleaseDate: 2026-04-23
+    eol: 2031-09-30
+    latest: "21.0.13.1+2"
+    latestReleaseDate: 2026-11-18
 
   - releaseCycle: "20"
     releaseDate: 2023-03-23
@@ -134,17 +156,17 @@ releases:
   - releaseCycle: "17"
     lts: true
     releaseDate: 2021-09-22
-    eol: 2027-10-31
-    latest: "17.0.19+10"
-    latestReleaseDate: 2026-04-22
+    eol: 2029-01-31
+    latest: "17.0.21.1+2"
+    latestReleaseDate: 2026-11-18
 
     # Note that the first release was 11.0.12+7
   - releaseCycle: "11"
     lts: true
     releaseDate: 2021-08-01 # correct, see https://blog.adoptopenjdk.net/2021/08/goodbye-adoptopenjdk-hello-adoptium/
-    eol: 2027-10-31
-    latest: "11.0.31+11"
-    latestReleaseDate: 2026-04-28
+    eol: 2032-01-31
+    latest: "11.0.33.1+1"
+    latestReleaseDate: 2026-11-20
 
   # Note that the first and only 16 release is 16.0.2+7
   - releaseCycle: "16"
@@ -157,9 +179,9 @@ releases:
   - releaseCycle: "8"
     lts: true
     releaseDate: 2021-07-29
-    eol: 2030-12-31
-    latest: "8u492-b09"
-    latestReleaseDate: 2026-04-29
+    eol: 2032-12-31
+    latest: "8u514-b01"
+    latestReleaseDate: 2026-11-19
     link: https://github.com/adoptium/temurin__RELEASE_CYCLE__-binaries/releases/tag/jdk__LATEST__
 
 ---

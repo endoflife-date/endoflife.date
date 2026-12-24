@@ -25,6 +25,13 @@ auto:
           regex: '^.*supported until (?P<value>\w+ \d+).*$'
 
 releases:
+  - releaseCycle: "27"
+    codename: Adrien
+    lts: true
+    releaseDate: 2026-12-18
+    eol: 2031-04-30
+    link: https://blog.linuxmint.com/?p=5131
+
   - releaseCycle: "22.3"
     codename: Zena
     lts: true
@@ -35,6 +42,7 @@ releases:
   - releaseCycle: "lmde7"
     releaseLabel: "LMDE 7 '__CODENAME__'"
     codename: Gigi
+    staleReleaseThresholdDays: 730 # still listed on https://www.linuxmint.com/download_lmde.php
     releaseDate: 2025-10-14
     eol: false
     link: https://blog.linuxmint.com/?p=4924

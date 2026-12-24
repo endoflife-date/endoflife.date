@@ -19,7 +19,14 @@ identifiers:
 
 auto:
   methods:
-    - ibm-aix: https://www.ibm.com/support/pages/aix-support-lifecycle-information
+    - version_table: https://www.ibm.com/support/pages/aix-support-lifecycle-information
+      header_selector: "tbody tr:nth-of-type(1)"
+      name_column: "TL"
+      date_column: "Release date"
+      render_javascript: true
+      render_javascript_wait_for: "table"
+      regex: 'AIX (?P<major>\d+)\.(?P<minor>\d+) TL(?P<patch>\d+)'
+      template: "{{major}}.{{minor}}.{{patch}}"
     - release_table: https://www.ibm.com/support/pages/aix-support-lifecycle-information
       header_selector: "tbody tr:nth-of-type(1)"
       fields:
@@ -32,6 +39,12 @@ auto:
           regex: '(?P<value>\d+ \w+ \d+).*'
 
 releases:
+  - releaseCycle: "7.3.5"
+    releaseDate: 2026-12-04
+    eol: 2029-12-31
+    latest: "7.3.5"
+    latestReleaseDate: 2026-12-04
+
   - releaseCycle: "7.3.4"
     releaseDate: 2025-12-06
     eol: 2028-12-31
@@ -64,7 +77,7 @@ releases:
     link: https://www.ibm.com/docs/aix/7.3?topic=notes-aix-73-release
 
   - releaseCycle: "7.2.5"
-    staleReleaseThresholdDays: 2000 # see https://www.ibm.com/support/pages/aix-support-lifecycle-information
+    staleReleaseThresholdDays: 2365 # see https://www.ibm.com/support/pages/aix-support-lifecycle-information
     releaseDate: 2020-11-30
     eol: false
     latest: "7.2.5"

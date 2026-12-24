@@ -16,6 +16,7 @@ identifiers:
   - cpe: cpe:/a:apache:grails
   - cpe: cpe:2.3:a:apache:grails
   - purl: pkg:maven/org.apache.grails/grails
+  - purl: pkg:github/apache/grails-core
   - cpe: cpe:/a:grails:grails
   - cpe: cpe:2.3:a:grails:grails
 
@@ -24,12 +25,19 @@ auto:
     - git: https://github.com/apache/grails-core.git
 
 releases:
+  - releaseCycle: "8.0"
+    releaseDate: 2026-10-04
+    eoas: false
+    eol: false
+    latest: "8.0.2"
+    latestReleaseDate: 2026-12-17
+
   - releaseCycle: "7"
     releaseDate: 2025-10-19
     eoas: false
     eol: false
-    latest: "7.2.0"
-    latestReleaseDate: 2026-06-29
+    latest: "7.2.5"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "6"
     releaseDate: 2023-07-24

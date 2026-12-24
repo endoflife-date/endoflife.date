@@ -19,16 +19,24 @@ auto:
     - git: https://github.com/fluxcd/flux.git
 
 identifiers:
+  - purl: pkg:github/fluxcd/flux2
+  - purl: pkg:github/fluxcd/flux
   - repology: fluxcd
   - cpe: cpe:2.3:a:fluxcd:flux2
 
 # eol(X) = releaseDate(X+3)
 releases:
+  - releaseCycle: "2.10"
+    releaseDate: 2026-10-26
+    eol: false
+    latest: "2.10.2"
+    latestReleaseDate: 2026-12-10
+
   - releaseCycle: "2.9"
     releaseDate: 2026-06-30
     eol: false
-    latest: "2.9.1"
-    latestReleaseDate: 2026-07-07
+    latest: "2.9.6"
+    latestReleaseDate: 2026-10-01
 
   - releaseCycle: "2.8"
     releaseDate: 2026-02-24
@@ -38,7 +46,7 @@ releases:
 
   - releaseCycle: "2.7"
     releaseDate: 2025-09-30
-    eol: false
+    eol: 2026-10-26
     latest: "2.7.5"
     latestReleaseDate: 2025-11-27
 

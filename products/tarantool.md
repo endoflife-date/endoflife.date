@@ -9,6 +9,7 @@ changelogTemplate: https://github.com/tarantool/tarantool/releases/tag/__LATEST_
 eolColumn: Support Status
 
 identifiers:
+  - purl: pkg:github/tarantool/tarantool
   - repology: tarantool
   - cpe: cpe:/a:tarantool:tarantool
   - cpe: cpe:2.3:a:tarantool:tarantool
@@ -16,29 +17,48 @@ identifiers:
 auto:
   methods:
     - git: https://github.com/tarantool/tarantool.git
+    - release_table: https://www.tarantool.io/en/doc/latest/release/#release-table
+      fields:
+        releaseCycle: "Series"
+        releaseDate: "First release date"
+        eol:
+          column: "End of life"
+          regex: '^(?P<value>[A-Z][a-z]+ \d{1,2}, \d{4})$'
 
 # EOL dates can be found on https://www.tarantool.io/en/doc/latest/release/calendar/#release-table
 releases:
+  - releaseCycle: "3.9"
+    releaseDate: 2026-10-23
+    eol: false
+    latest: "3.9.1"
+    latestReleaseDate: 2026-12-23
+
+  - releaseCycle: "3.8"
+    releaseDate: 2026-07-10
+    eol: false
+    latest: "3.8.3"
+    latestReleaseDate: 2026-12-23
+
   - releaseCycle: "3.7"
     releaseDate: 2026-04-22
-    eol: false # pending update on https://www.tarantool.io/en/doc/latest/release/calendar/#release-table
-    latest: "3.7.0"
-    latestReleaseDate: 2026-04-22
+    eol: false
+    latest: "3.7.2"
+    latestReleaseDate: 2026-10-23
 
   - releaseCycle: "3.6"
     releaseDate: 2025-12-12
-    eol: false # pending update on https://www.tarantool.io/en/doc/latest/release/calendar/#release-table
-    latest: "3.6.3"
-    latestReleaseDate: 2026-05-25
+    eol: false
+    latest: "3.6.4"
+    latestReleaseDate: 2026-07-09
 
   - releaseCycle: "3.5"
     releaseDate: 2025-08-27
-    eol: false # pending update on https://www.tarantool.io/en/doc/latest/release/calendar/#release-table
+    eol: false
     latest: "3.5.2"
     latestReleaseDate: 2026-05-25
 
   - releaseCycle: "3.4"
-    releaseDate: 2025-04-15
+    releaseDate: 2025-04-14
     eol: 2027-04-14
     latest: "3.4.2"
     latestReleaseDate: 2025-11-21
@@ -71,12 +91,12 @@ releases:
     lts: true
     releaseDate: 2023-05-24
     eol: 2027-05-24
-    latest: "2.11.9"
-    latestReleaseDate: 2026-04-28
+    latest: "2.11.11"
+    latestReleaseDate: 2026-11-19
 
   - releaseCycle: "2.10"
     releaseDate: 2022-05-22
-    eol: 2023-05-24
+    eol: 2023-09-14
     latest: "2.10.8"
     latestReleaseDate: 2023-09-14
 
@@ -106,7 +126,7 @@ releases:
 
   - releaseCycle: "2.4"
     releaseDate: 2020-01-10
-    eol: 2020-10-22
+    eol: 2020-10-23
     latest: "2.4.3"
     latestReleaseDate: 2020-10-23
 

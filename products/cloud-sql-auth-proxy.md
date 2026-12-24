@@ -13,6 +13,9 @@ changelogTemplate: https://github.com/GoogleCloudPlatform/cloud-sql-proxy/releas
 eolColumn: Maintenance
 eoasColumn: Active Support
 
+identifiers:
+  - purl: pkg:github/googlecloudplatform/cloud-sql-proxy
+
 auto:
   methods:
     - git: https://github.com/GoogleCloudPlatform/cloud-sql-proxy.git
@@ -22,19 +25,19 @@ releases:
     releaseDate: 2023-01-17
     eoas: 2026-04-28
     eol: false
-    latest: "2.23.0"
-    latestReleaseDate: 2026-06-26
+    latest: "2.28.4"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "1"
     releaseDate: 2020-01-01
     eoas: 2023-08-22 # no specified date in any documentation, however commits slow down greatly on this date https://github.com/GoogleCloudPlatform/cloud-sql-proxy/commits/v1.37.9/?after=cbba97d111c5c42f65b8b5037dcdfa4e795b2194+34
     eol: false
-    latest: "1.38.1"
-    latestReleaseDate: 2026-06-26
+    latest: "1.38.9"
+    latestReleaseDate: 2026-12-22
 
 ---
 
-> [Cloud SQL Auth Proxy](https://cloud.google.com/sql/docs/mysql/sql-proxy) enables secure, short-lived connections to Cloud SQL databases without exposing them to the public internet.
+> [Cloud SQL Auth Proxy](https://docs.cloud.google.com/sql/docs/mysql/sql-proxy) enables secure, short-lived connections to Cloud SQL databases without exposing them to the public internet.
 
 Cloud SQL Auth Proxy follows [semantic versioning](https://semver.org/). Each major version has two support phases:
 

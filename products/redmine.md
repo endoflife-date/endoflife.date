@@ -9,6 +9,7 @@ releasePolicyLink: https://www.redmine.org/projects/redmine/news
 changelogTemplate: "https://www.redmine.org/projects/redmine/wiki/Changelog_{{'__RELEASE_CYCLE__'|replace:'.','_'}}"
 
 identifiers:
+  - purl: pkg:github/redmine/redmine
   - repology: redmine
   - cpe: cpe:/a:redmine:redmine
   - cpe: cpe:2.3:a:redmine:redmine
@@ -23,20 +24,20 @@ releases:
   - releaseCycle: "7.0"
     releaseDate: 2026-06-30
     eol: false
-    latest: "7.0.0"
-    latestReleaseDate: 2026-06-30
+    latest: "7.0.4"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "6.1"
     releaseDate: 2025-09-21
     eol: false
-    latest: "6.1.3"
-    latestReleaseDate: 2026-06-15
+    latest: "6.1.7"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "6.0"
     releaseDate: 2024-11-10
     eol: false
-    latest: "6.0.10"
-    latestReleaseDate: 2026-06-15
+    latest: "6.0.13"
+    latestReleaseDate: 2026-12-02
 
   - releaseCycle: "5.1"
     releaseDate: 2023-10-31
@@ -67,6 +68,18 @@ releases:
     eol: 2021-04-26
     latest: "4.0.9"
     latestReleaseDate: 2021-04-26
+
+  - releaseCycle: "3.4"
+    releaseDate: 2017-07-02
+    eol: 2020-04-06
+    latest: "3.4.13"
+    latestReleaseDate: 2019-12-20
+
+  - releaseCycle: "3.3"
+    releaseDate: 2016-06-19
+    eol: 2019-11-18
+    latest: "3.3.10"
+    latestReleaseDate: 2019-11-18
 
 ---
 

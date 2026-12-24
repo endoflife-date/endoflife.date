@@ -8,6 +8,7 @@ releasePolicyLink: https://docs.clamav.net/faq/faq-eol.html
 changelogTemplate: "https://github.com/Cisco-Talos/clamav/releases/tag/clamav-__LATEST__"
 
 identifiers:
+  - purl: pkg:github/cisco-talos/clamav
   - repology: clamav
   - cpe: cpe:2.3:a:clamav:clamav
   - cpe: cpe:/a:clamav:clamav
@@ -28,15 +29,15 @@ releases:
   - releaseCycle: "1.5"
     releaseDate: 2025-10-07
     eol: false # releaseCycle(1.7) + 4 months
-    latest: "1.5.3"
-    latestReleaseDate: 2026-07-01
+    latest: "1.5.5"
+    latestReleaseDate: 2026-11-18
 
   - releaseCycle: "1.4"
     releaseDate: 2024-08-15
     lts: true
     eol: 2027-08-15
-    latest: "1.4.5"
-    latestReleaseDate: 2026-07-01
+    latest: "1.4.7"
+    latestReleaseDate: 2026-11-18
 
   - releaseCycle: "1.3"
     releaseDate: 2024-02-07

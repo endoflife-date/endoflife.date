@@ -9,6 +9,7 @@ changelogTemplate: https://github.com/contao/contao/blob/__LATEST__/CHANGELOG.md
 eoasColumn: true
 
 identifiers:
+  - purl: pkg:github/contao/contao
   - repology: contao
   - cpe: cpe:/a:contao:contao
   - cpe: cpe:2.3:a:contao:contao
@@ -17,15 +18,23 @@ auto:
   methods:
     - git: https://github.com/contao/contao.git
 
+# releaseDate is the tag date, the date on https://contao.org/release-plan is not (yet ?) used.
 # eoas and eol available on https://contao.org/release-plan.
 releases:
+  - releaseCycle: "6.0"
+    releaseDate: 2026-08-26
+    eoas: 2027-02-14
+    eol: 2027-02-14
+    latest: "6.0.10"
+    latestReleaseDate: 2026-12-23
+
   - releaseCycle: "5.7"
     lts: true
     releaseDate: 2026-02-18
     eoas: 2029-02-14
     eol: 2030-02-14
-    latest: "5.7.8"
-    latestReleaseDate: 2026-07-01
+    latest: "5.7.20"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "5.6"
     releaseDate: 2025-08-18
@@ -53,8 +62,8 @@ releases:
     releaseDate: 2024-02-16
     eoas: 2027-02-14
     eol: 2028-02-14
-    latest: "5.3.47"
-    latestReleaseDate: 2026-06-18
+    latest: "5.3.57"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "5.2"
     releaseDate: 2023-08-15

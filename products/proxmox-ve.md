@@ -2,6 +2,7 @@
 title: Proxmox VE
 addedAt: 2022-12-26
 category: os
+tags: proxmox
 iconSlug: proxmox
 permalink: /proxmox-ve
 alternate_urls:
@@ -32,8 +33,8 @@ releases:
   - releaseCycle: "9"
     releaseDate: 2025-08-05
     eol: false # no date yet available on https://pve.proxmox.com/wiki/FAQ
-    latest: "9.2"
-    latestReleaseDate: 2026-05-21
+    latest: "9.3"
+    latestReleaseDate: 2026-11-25
 
   - releaseCycle: "8"
     releaseDate: 2023-06-22
@@ -78,7 +79,7 @@ releases:
     latestReleaseDate: 2013-03-04
 
   - releaseCycle: "1"
-    releaseDate: 2011-09-13
+    releaseDate: 2008-10-29
     eol: 2013-01-31
     latest: "1.9"
     latestReleaseDate: 2011-09-13

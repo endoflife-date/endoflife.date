@@ -13,6 +13,7 @@ eoasColumn: true
 eolColumn: Critical bug fixes
 
 identifiers:
+  - purl: pkg:github/kde/plasma-desktop
   - cpe: cpe:/a:kde:plasma
   - cpe: cpe:2.3:a:kde:plasma
 
@@ -26,19 +27,27 @@ auto:
 
 # non-LTS: eol(x)/eoas(x) = releaseDate(x+1)
 releases:
-  - releaseCycle: "6.7"
-    releaseDate: 2026-06-16
+  - releaseCycle: "6.8"
+    releaseDate: 2026-10-14
     eoas: false
     eol: false
-    latest: "6.7.2"
-    latestReleaseDate: 2026-06-30
+    latest: "6.8.4"
+    latestReleaseDate: 2026-12-01
+
+  - releaseCycle: "6.7"
+    releaseDate: 2026-06-16
+    eoas: 2026-10-14
+    eol: 2026-10-14
+    latest: "6.7.6"
+    latestReleaseDate: 2026-11-03
 
   - releaseCycle: "6.6"
+    lts: true
     releaseDate: 2026-02-17
     eoas: 2026-06-16
-    eol: 2026-06-16
-    latest: "6.6.6"
-    latestReleaseDate: 2026-07-07
+    eol: 2029-02-17
+    latest: "6.6.7"
+    latestReleaseDate: 2026-10-16
 
   - releaseCycle: "6.5"
     releaseDate: 2025-10-21

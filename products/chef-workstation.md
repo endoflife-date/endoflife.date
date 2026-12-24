@@ -6,6 +6,7 @@ tags: progress ruby-runtime
 iconSlug: chef
 permalink: /chef-workstation
 versionCommand: chef --version
+releasePolicyLink: https://docs.chef.io/versions/
 changelogTemplate: "https://docs.chef.io/release_notes_workstation/#__LATEST__"
 eoasColumn: true
 
@@ -20,11 +21,19 @@ auto:
       repository: https://github.com/chef/chef-workstation.git
 
 releases:
+  - releaseCycle: "26"
+    releaseLabel: "2026"
+    releaseDate: 2026-04-13 # https://docs.chef.io/release_notes/workstation/
+    eoas: false
+    eol: false
+    latest: "26.2.0"
+    latestReleaseDate: 2026-11-19
+
   - releaseCycle: "25"
     releaseLabel: "2025"
     releaseDate: 2025-02-03
-    eoas: false
-    eol: false
+    eoas: 2026-04-13
+    eol: 2027-08-31 # https://docs.chef.io/versions/
     latest: "25.14.2"
     latestReleaseDate: 2026-05-18
 
@@ -45,7 +54,7 @@ releases:
     latestReleaseDate: 2023-12-04
 
   - releaseCycle: "22"
-    releaseLabel: "2021"
+    releaseLabel: "2022"
     releaseDate: 2022-01-06
     eoas: 2024-12-31
     eol: 2024-12-31
@@ -73,6 +82,7 @@ releases:
 > [Chef Workstation](https://docs.chef.io/workstation/) provides a single installation that includes tools for
 > writing, testing, and managing infrastructure code with the Chef Infra suite.
 
-Supported releases of Chef Workstation are documented on the [Chef Documentation website](https://docs.chef.io/versions/#supported-commercial-distributions).
-Looking at this document, it seems that Chef Workstation follows an N-1 support strategy,
-with the last two release supported with bug and security fixes.
+Chef Workstation major versions are named after the year they were first released. The latest major
+version is Generally Available and receives bug and security fixes. The previous major version is
+deprecated: it no longer gets scheduled releases, but Chef may still ship a release for a critical
+defect or security vulnerability until its end-of-life date.

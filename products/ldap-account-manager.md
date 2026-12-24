@@ -9,6 +9,7 @@ alternate_urls:
 changelogTemplate: https://github.com/LDAPAccountManager/lam/releases/tag/__LATEST__
 
 identifiers:
+  - purl: pkg:github/ldapaccountmanager/lam
   - repology: ldap-account-manager
   - cpe: cpe:2.3:a:ldap-account-manager:ldap_account_manager
 
@@ -21,9 +22,27 @@ auto:
 
 # eol(x) = releaseDate(x+1)
 releases:
+  - releaseCycle: "9.8"
+    releaseDate: 2026-12-09
+    eol: false
+    latest: "9.8"
+    latestReleaseDate: 2026-12-09
+
+  - releaseCycle: "9.7"
+    releaseDate: 2026-10-02
+    eol: 2026-12-09
+    latest: "9.7"
+    latestReleaseDate: 2026-10-02
+
+  - releaseCycle: "9.6"
+    releaseDate: 2026-06-12
+    eol: 2026-10-02
+    latest: "9.6.1"
+    latestReleaseDate: 2026-06-17
+
   - releaseCycle: "9.5"
     releaseDate: 2026-03-17
-    eol: false
+    eol: 2026-06-12
     latest: "9.5.2"
     latestReleaseDate: 2026-04-01
 

@@ -31,15 +31,15 @@ releases:
     releaseDate: 2026-02-05 # https://discourse.chef.io/t/chef-infra-client-19-1-164-released/24481
     eoas: false
     eol: false
-    latest: "19.3.15"
-    latestReleaseDate: 2026-05-19
+    latest: "19.4.46"
+    latestReleaseDate: 2026-10-14
 
   - releaseCycle: "18"
     releaseDate: 2022-09-28 # https://discourse.chef.io/t/chef-infra-client-18-0-169-released/21570
     eoas: 2026-02-05
-    eol: false
-    latest: "18.10.17"
-    latestReleaseDate: 2026-02-25
+    eol: 2027-08-31 # https://docs.chef.io/versions/
+    latest: "18.11.11"
+    latestReleaseDate: 2026-07-10
 
   - releaseCycle: "17"
     releaseDate: 2021-04-27 # https://www.chef.io/blog/product-announcement-chef-infra-client-17-now-available
@@ -102,5 +102,7 @@ releases:
 > [Chef Infra Client](https://docs.chef.io/client/) is an open-source software provisioning, configuration
 > management and application-deployment tool enabling infrastructure as code.
 
-Chef Infra Client generally follows an N-1 support strategy
-(meaning that the two most recent major versions receive security and bug fixes).
+Chef Infra Client follows a [Long-Term Support (LTS) model](https://www.chef.io/blog/long-term-support-progress-chef-providing-stability).
+The current LTS major version is Generally Available and receives bug and security fixes. The
+previous major version is deprecated: it no longer gets scheduled releases, but Chef may still ship
+a release for a critical defect or security vulnerability until its end-of-life date.

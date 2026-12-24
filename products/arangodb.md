@@ -4,10 +4,11 @@ addedAt: 2024-01-05
 category: database
 iconSlug: arangodb
 permalink: /arangodb
-releasePolicyLink: https://arangodb.com/master-services-agreement-inc-may-2023-cs/#eolpolicy
-changelogTemplate: "https://docs.arangodb.com/stable/release-notes/version-__RELEASE_CYCLE__/"
+releasePolicyLink: https://arango.ai/arangodb-product-support-end-of-life-announcements/
+changelogTemplate: "https://docs.arango.ai/arangodb/stable/release-notes/version-__RELEASE_CYCLE__/"
 
 identifiers:
+  - purl: pkg:github/arangodb/arangodb
   - repology: arangodb
   - cpe: cpe:/a:arangodb:arangodb
   - cpe: cpe:2.3:a:arangodb:arangodb
@@ -18,17 +19,23 @@ auto:
 
 # EOL dates can be found on https://arangodb.com/subscriptions/end-of-life-notice/.
 releases:
+  - releaseCycle: "4.0"
+    releaseDate: 2026-12-14
+    eol: false
+    latest: "4.0.0"
+    latestReleaseDate: 2026-12-14
+
   - releaseCycle: "3.12"
     releaseDate: 2024-03-21
     eol: false
-    latest: "3.12.9.4"
-    latestReleaseDate: 2026-06-24
+    latest: "3.12.15"
+    latestReleaseDate: 2026-12-14
 
   - releaseCycle: "3.11"
     releaseDate: 2023-05-23
-    eol: false
-    latest: "3.11.14.4"
-    latestReleaseDate: 2026-05-20
+    eol: 2025-05-30 # https://arango.ai/arangodb-product-support-end-of-life-announcements/
+    latest: "3.11.14.7"
+    latestReleaseDate: 2026-12-04
 
   - releaseCycle: "3.10"
     releaseDate: 2022-09-29
@@ -102,7 +109,6 @@ releases:
     latest: "2.8.11"
     latestReleaseDate: 2016-07-13
     link: null
-
 ---
 
 > [ArangoDB](https://arangodb.com/) is a graph database system developed by ArangoDB Inc. ArangoDB
@@ -110,4 +116,4 @@ releases:
 > key/value) with one database core and a unified query language AQL (ArangoDB Query Language).
 
 Major releases are supported for at least 18 months. Minor releases for at least 12 months from
-their general availability. End-of-life notices are announced on <https://arangodb.com/subscriptions/end-of-life-notice/>.
+their general availability. End-of-life notices are announced on <https://arango.ai/arangodb-product-support-end-of-life-announcements/>.

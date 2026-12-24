@@ -8,6 +8,7 @@ releasePolicyLink: https://backdropcms.org/releases
 changelogTemplate: https://github.com/backdrop/backdrop/releases/tag/__LATEST__
 
 identifiers:
+  - purl: pkg:github/backdrop/backdrop
   - cpe: cpe:2.3:a:backdropcms:backdrop_cms
 
 auto:
@@ -16,15 +17,21 @@ auto:
 
 # eol(x) = releaseDate(x+2)
 releases:
+  - releaseCycle: "1.35"
+    releaseDate: 2026-09-15
+    eol: false
+    latest: "1.35.2"
+    latestReleaseDate: 2026-10-14
+
   - releaseCycle: "1.34"
     releaseDate: 2026-05-16
     eol: false
-    latest: "1.34.2"
-    latestReleaseDate: 2026-06-10
+    latest: "1.34.6"
+    latestReleaseDate: 2026-10-14
 
   - releaseCycle: "1.33"
     releaseDate: 2026-01-16
-    eol: false
+    eol: 2026-09-15
     latest: "1.33.3"
     latestReleaseDate: 2026-05-16
 

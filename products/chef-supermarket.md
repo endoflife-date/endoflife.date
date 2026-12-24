@@ -2,7 +2,7 @@
 title: Chef Supermarket
 addedAt: 2025-07-14
 category: server-app
-tags: progress ruby-runtime
+tags: discontinued progress ruby-runtime
 iconSlug: chef
 permalink: /chef-supermarket
 versionCommand: supermarket-ctl version
@@ -20,9 +20,9 @@ auto:
 releases:
   - releaseCycle: "5"
     releaseDate: 2022-02-28
-    eol: false
-    latest: "5.3.0"
-    latestReleaseDate: 2025-11-11
+    eol: 2027-05-31 # https://docs.chef.io/versions/
+    latest: "5.3.7"
+    latestReleaseDate: 2026-07-28
 
   - releaseCycle: "4"
     releaseDate: 2021-09-23
@@ -49,7 +49,10 @@ releases:
 > It allows sourcing both internal and community cookbooks during Policyfile and Berkshelf depsolving without
 > reliance on the Public Chef Supermarket site.
 
-The [Chef Supported versions page](https://docs.chef.io/versions/) only lists the latest release as supported.
-Chef historically has not supported earlier major versions of Supermarket, opting instead to apply all bug
-and security fixes to the latest release. While there is no formal end-of-life announcement for older
-versions, the absence of backported fixes indicates they are no longer supported.
+Chef Supermarket 5.x is deprecated, according to the [Chef supported versions page](https://docs.chef.io/versions/#deprecated-products-and-versions).
+It no longer gets scheduled releases, but Chef may still ship a release for a critical defect or
+security vulnerability until its end-of-life date on May 31, 2027. Chef lists
+[Chef 360 Platform](https://docs.chef.io/360/) as the replacement product.
+
+Chef did not backport fixes to earlier major versions of Supermarket. Each of them stopped being
+supported when the next major version was released.

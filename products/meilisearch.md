@@ -9,6 +9,7 @@ releasePolicyLink: https://www.meilisearch.com/docs/learn/update_and_migration/v
 changelogTemplate: https://github.com/meilisearch/meilisearch/releases/tag/v__LATEST__
 
 identifiers:
+  - purl: pkg:github/meilisearch/meilisearch
   - repology: meilisearch
 
 auto:
@@ -17,9 +18,81 @@ auto:
 
 # eol(x) = releaseDate(x+1)
 releases:
+  - releaseCycle: "1.60"
+    releaseDate: 2026-12-07
+    eol: false
+    latest: "1.60.2"
+    latestReleaseDate: 2026-12-17
+
+  - releaseCycle: "1.59"
+    releaseDate: 2026-11-30
+    eol: 2026-12-07
+    latest: "1.59.0"
+    latestReleaseDate: 2026-11-30
+
+  - releaseCycle: "1.58"
+    releaseDate: 2026-11-23
+    eol: 2026-11-30
+    latest: "1.58.0"
+    latestReleaseDate: 2026-11-23
+
+  - releaseCycle: "1.57"
+    releaseDate: 2026-11-16
+    eol: 2026-11-23
+    latest: "1.57.0"
+    latestReleaseDate: 2026-11-16
+
+  - releaseCycle: "1.56"
+    releaseDate: 2026-10-26
+    eol: 2026-11-16
+    latest: "1.56.2"
+    latestReleaseDate: 2026-11-09
+
+  - releaseCycle: "1.55"
+    releaseDate: 2026-10-12
+    eol: 2026-10-26
+    latest: "1.55.1"
+    latestReleaseDate: 2026-11-02
+
+  - releaseCycle: "1.54"
+    releaseDate: 2026-09-21
+    eol: 2026-10-12
+    latest: "1.54.3"
+    latestReleaseDate: 2026-10-01
+
+  - releaseCycle: "1.53"
+    releaseDate: 2026-08-10
+    eol: 2026-09-21
+    latest: "1.53.3"
+    latestReleaseDate: 2026-10-01
+
+  - releaseCycle: "1.52"
+    releaseDate: 2026-08-03
+    eol: 2026-08-10
+    latest: "1.52.4"
+    latestReleaseDate: 2026-10-01
+
+  - releaseCycle: "1.51"
+    releaseDate: 2026-07-27
+    eol: 2026-08-03
+    latest: "1.51.0"
+    latestReleaseDate: 2026-07-27
+
+  - releaseCycle: "1.50"
+    releaseDate: 2026-07-20
+    eol: 2026-07-27
+    latest: "1.50.0"
+    latestReleaseDate: 2026-07-20
+
+  - releaseCycle: "1.49"
+    releaseDate: 2026-07-06
+    eol: 2026-07-20
+    latest: "1.49.0"
+    latestReleaseDate: 2026-07-06
+
   - releaseCycle: "1.48"
     releaseDate: 2026-06-22
-    eol: false
+    eol: 2026-07-06
     latest: "1.48.3"
     latestReleaseDate: 2026-06-29
 

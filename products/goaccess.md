@@ -14,13 +14,14 @@ auto:
 identifiers:
   - repology: goaccess
   - purl: pkg:docker/allinurl/goaccess
+  - purl: pkg:github/allinurl/goaccess
 # eol(x) = releaseDate(x+1)
 releases:
   - releaseCycle: "1"
     releaseDate: 2016-06-09
     eol: false
-    latest: "1.10.2"
-    latestReleaseDate: 2026-03-31
+    latest: "1.13.1"
+    latestReleaseDate: 2026-12-07
 
 ---
 

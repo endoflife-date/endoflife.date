@@ -5,7 +5,7 @@ category: database
 iconSlug: clickhouse
 permalink: /clickhouse
 versionCommand: clickhouse-client --version
-releasePolicyLink: https://clickhouse.com/docs/faq/operations/production#how-to-choose-between-clickhouse-releases
+releasePolicyLink: https://clickhouse.com/docs/resources/support-center/knowledge-base/setup-installation/production#how-to-choose-between-clickhouse-releases
 changelogTemplate: https://github.com/ClickHouse/ClickHouse/blob/master/CHANGELOG.md
 eolColumn: Support
 
@@ -16,36 +16,73 @@ identifiers:
 
 auto:
   methods:
-    - git: https://github.com/ClickHouse/ClickHouse.git
+    - github_releases: ClickHouse/ClickHouse
       regex: ^v(?P<major>\d+)\.(?P<minor>\d+)\.(?P<patch>\d+)\.(?P<tiny>\d+)-(stable|lts)$
 
 # Non-LTS : eol(x) = releaseDate(x+3)
 # LTS : eol(x) = releaseDate(x) + 1 year
 releases:
+  - releaseCycle: "26.12"
+    releaseDate: 2026-12-19
+    eol: false
+    latest: "26.12.5.12"
+    latestReleaseDate: 2026-12-23
+
+  - releaseCycle: "26.11"
+    releaseDate: 2026-11-24
+    eol: false
+    latest: "26.11.29.11"
+    latestReleaseDate: 2026-12-23
+
+  - releaseCycle: "26.10"
+    releaseDate: 2026-10-24
+    eol: false
+    latest: "26.10.39.10"
+    latestReleaseDate: 2026-12-23
+
+  - releaseCycle: "26.9"
+    releaseDate: 2026-09-21
+    eol: 2026-12-19
+    latest: "26.9.59.12"
+    latestReleaseDate: 2026-12-17
+
+  - releaseCycle: "26.8"
+    lts: true
+    releaseDate: 2026-08-27
+    eol: 2027-08-27
+    latest: "26.8.74.6"
+    latestReleaseDate: 2026-12-23
+
+  - releaseCycle: "26.7"
+    releaseDate: 2026-07-22
+    eol: 2026-10-24
+    latest: "26.7.37.6"
+    latestReleaseDate: 2026-10-22
+
   - releaseCycle: "26.6"
     releaseDate: 2026-06-25
-    eol: false
-    latest: "26.6.1.1193"
-    latestReleaseDate: 2026-06-25
+    eol: 2026-09-21
+    latest: "26.6.8.7"
+    latestReleaseDate: 2026-09-16
 
   - releaseCycle: "26.5"
     releaseDate: 2026-05-21
-    eol: false
-    latest: "26.5.5.8"
-    latestReleaseDate: 2026-07-01
+    eol: 2026-08-27
+    latest: "26.5.7.64"
+    latestReleaseDate: 2026-08-19
 
   - releaseCycle: "26.4"
     releaseDate: 2026-05-05
-    eol: false
-    latest: "26.4.4.38"
-    latestReleaseDate: 2026-06-08
+    eol: 2026-07-22
+    latest: "26.4.5.143"
+    latestReleaseDate: 2026-07-22
 
   - releaseCycle: "26.3"
     lts: true
     releaseDate: 2026-03-26
     eol: 2027-03-26
-    latest: "26.3.17.4"
-    latestReleaseDate: 2026-06-29
+    latest: "26.3.84.3"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "26.2"
     releaseDate: 2026-02-27
@@ -87,8 +124,8 @@ releases:
     lts: true
     releaseDate: 2025-08-29
     eol: 2026-08-29
-    latest: "25.8.28.1"
-    latestReleaseDate: 2026-07-05
+    latest: "25.8.33.6"
+    latestReleaseDate: 2026-08-26
 
   - releaseCycle: "25.7"
     releaseDate: 2025-07-29

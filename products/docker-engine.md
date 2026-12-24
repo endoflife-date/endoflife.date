@@ -10,6 +10,7 @@ changelogTemplate: |
   https://docs.docker.com/engine/release-notes/{% assign MajorReleaseCycle = "__RELEASE_CYCLE__" | split:"." |first| plus:0 %}{% if MajorReleaseCycle >= 27 %}{{MajorReleaseCycle}}{%else%}__RELEASE_CYCLE__{%endif%}/#{{"__LATEST__"|replace:".",""}}
 
 identifiers:
+  - purl: pkg:github/moby/moby
   - repology: docker-ce
   - repology: docker-containers
   - repology: moby
@@ -27,8 +28,8 @@ releases:
   - releaseCycle: "29"
     releaseDate: 2025-11-10
     eol: false # not announced on https://github.com/moby/moby/blob/master/project/BRANCHES-AND-TAGS.md
-    latest: "29.6.1"
-    latestReleaseDate: 2026-06-26
+    latest: "29.10.2"
+    latestReleaseDate: 2026-12-10
 
   - releaseCycle: "28"
     releaseDate: 2025-02-20
@@ -56,9 +57,9 @@ releases:
 
   - releaseCycle: "25.0"
     releaseDate: 2024-01-19
-    eol: false # not announced on https://github.com/moby/moby/blob/master/project/BRANCHES-AND-TAGS.md
-    latest: "25.0.16"
-    latestReleaseDate: 2026-05-13
+    eol: 2026-12-04
+    latest: "25.0.18"
+    latestReleaseDate: 2026-09-30
 
   - releaseCycle: "24.0"
     releaseDate: 2023-05-16

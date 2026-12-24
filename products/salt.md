@@ -35,6 +35,7 @@ identifiers:
   - repology: salt
   - purl: pkg:oci/docker-salt-master?repository_url=ghcr.io/cdalvaro
   - purl: pkg:docker/saltstack/salt
+  - purl: pkg:github/saltstack/salt
   - cpe: cpe:2.3:a:saltstack:salt
 
 # link(x) =
@@ -46,15 +47,15 @@ releases:
     releaseDate: 2026-05-27
     eoas: 2027-06-30
     eol: 2028-06-30
-    latest: "3008.2"
-    latestReleaseDate: 2026-07-01
+    latest: "3008.7"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "3007"
     releaseDate: 2024-03-06
     eoas: 2026-06-30
     eol: 2026-07-31
-    latest: "3007.14"
-    latestReleaseDate: 2026-04-29
+    latest: "3007.18"
+    latestReleaseDate: 2026-12-01
     link: https://github.com/saltstack/salt/blob/3007.x/CHANGELOG.md
 
   - releaseCycle: "3006"
@@ -62,8 +63,8 @@ releases:
     releaseDate: 2023-04-18
     eoas: 2026-07-31
     eol: 2027-06-30
-    latest: "3006.27"
-    latestReleaseDate: 2026-07-01
+    latest: "3006.31"
+    latestReleaseDate: 2026-12-01
 
   - releaseCycle: "3005"
     releaseDate: 2022-08-22

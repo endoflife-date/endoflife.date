@@ -5,10 +5,28 @@ category: server-app
 tags: cncf
 iconSlug: harbor
 permalink: /vmware-harbor-registry
-changelogTemplate: https://docs.vmware.com/en/VMware-Harbor-Registry/services/vmware-harbor-registry/GUID-release-notes.html#v__LATEST__
+changelogTemplate: https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html#v__LATEST__
 eolColumn: End of general support
 
 releases:
+  - releaseCycle: "2.16"
+    releaseDate: 2026-12-15
+    eol: false
+    latest: "2.16.0"
+    latestReleaseDate: 2026-12-15
+
+  - releaseCycle: "2.15"
+    releaseDate: 2026-04-23
+    eol: false
+    latest: "2.15.8"
+    latestReleaseDate: 2026-12-15
+
+  - releaseCycle: "2.14"
+    releaseDate: 2026-01-20
+    eol: false
+    latest: "2.14.4"
+    latestReleaseDate: 2026-11-18
+
   - releaseCycle: "2.10"
     releaseDate: 2024-01-17
     eol: 2025-01-31
@@ -88,7 +106,7 @@ releases:
     latestReleaseDate: 2020-01-08
 ---
 
-> [VMware Harbor Registry](https://docs.vmware.com/en/VMware-Harbor-Registry/services/vmware-harbor-registry/GUID-index.html)
+> [VMware Harbor Registry](https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/index.html)
 > is an enterprise-class registry server that stores and distributes container images. Harbor
 > allows you to store and manage images for use with VMware Tanzu Kubernetes Grid Integrated
 > Edition (TKGI).
@@ -98,4 +116,4 @@ releases:
 > This page tracks the VMWare Harbor Registry, which is a VMWare product based on the [open-source Harbor project](/harbor).
 
 New major versions are usually maintained for approximately 1 year.
-More information about releases is available on the [VMWare website](https://network.pivotal.io/products/harbor-container-registry/releases).
+More information about supported releases is available in the [release notes](https://techdocs.broadcom.com/us/en/vmware-tanzu/platform/harbor-registry/services/harbor/release-notes.html).

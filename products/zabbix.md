@@ -23,12 +23,20 @@ auto:
 
 # See https://www.zabbix.com/life_cycle_and_release_policy for EOAS/EOL dates.
 releases:
+  - releaseCycle: "8.0"
+    lts: true
+    releaseDate: 2026-11-05
+    eoas: 2029-11-30
+    eol: 2031-11-30
+    latest: "8.0.1"
+    latestReleaseDate: 2026-12-22
+
   - releaseCycle: "7.4"
     releaseDate: 2025-06-30
-    eoas: false # until 8.0 LTS
-    eol: 2026-09-30 # Q3 2026
-    latest: "7.4.12"
-    latestReleaseDate: 2026-07-08
+    eoas: 2026-11-12
+    eol: 2027-05-31
+    latest: "7.4.17"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "7.2"
     releaseDate: 2024-12-10
@@ -42,8 +50,8 @@ releases:
     releaseDate: 2024-06-04
     eoas: 2027-06-30
     eol: 2029-06-30
-    latest: "7.0.28"
-    latestReleaseDate: 2026-07-07
+    latest: "7.0.33"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "6.4"
     releaseDate: 2023-03-06
@@ -64,8 +72,8 @@ releases:
     releaseDate: 2022-02-08
     eoas: 2025-02-28
     eol: 2027-02-28
-    latest: "6.0.47"
-    latestReleaseDate: 2026-07-07
+    latest: "6.0.49"
+    latestReleaseDate: 2026-10-20
 
   - releaseCycle: "5.4"
     releaseDate: 2021-05-17

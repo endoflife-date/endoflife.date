@@ -6,7 +6,7 @@ tags: java-runtime vmware
 iconSlug: spring
 permalink: /spring-cloud
 releasePolicyLink: https://spring.io/projects/spring-cloud#support
-changelogTemplate: https://github.com/spring-cloud/spring-cloud-release/releases/tag/__LATEST__
+changelogTemplate: https://github.com/spring-cloud/spring-cloud-release/releases/tag/v__LATEST__
 eolColumn: OSS support
 eoesColumn: Commercial Support
 releaseLabel: "__RELEASE_CYCLE__ (__CODENAME__)"
@@ -40,14 +40,23 @@ auto:
         eoes: "End Enterprise Support *"
 
 releases:
+  - releaseCycle: "2026.0"
+    codename: Paddington
+    supportedSpringBootVersions: "4.2.x"
+    releaseDate: 2026-11-19
+    eol: 2027-12-31
+    eoes: 2028-12-31
+    latest: "2026.0.1"
+    latestReleaseDate: 2026-12-17
+
   - releaseCycle: "2025.1"
     codename: Oakwood
     supportedSpringBootVersions: "4.0.x"
     releaseDate: 2025-11-24
     eol: 2027-07-31
     eoes: 2028-07-31
-    latest: "2025.1.2"
-    latestReleaseDate: 2026-06-11
+    latest: "2025.1.6"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "2025.0"
     codename: Northfields

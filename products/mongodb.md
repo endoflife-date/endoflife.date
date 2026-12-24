@@ -23,6 +23,7 @@ identifiers:
   - purl: pkg:rpm/amzn/mongodb-enterprise-server
   - purl: pkg:rpm/redhat/mongodb-enterprise-server
   - purl: pkg:rpm/centos/mongodb-enterprise-server
+  - purl: pkg:github/mongodb/mongo
   - repology: mongodb
   - cpe: cpe:2.3:a:mongodb:mongodb
   - cpe: cpe:2.3:a:mongodb-org-server:mongodb-org-server
@@ -34,6 +35,7 @@ auto:
     - release_table: https://www.mongodb.com/legal/support-policy/lifecycles
       render_javascript: true
       render_javascript_wait_for: "table"
+      selector: "table:not(#controllers-for-kubernetes ~ div:not(#controllers-for-kubernetes ~ h2 ~ div) table)"
       header_selector: "tr:nth-of-type(1)"
       fields:
         releaseCycle:
@@ -45,19 +47,24 @@ auto:
 # EOL dates can be found at https://www.mongodb.com/legal/support-policy/lifecycles
 # End of month dates must be used for EOL dates as per https://github.com/endoflife-date/endoflife.date/pull/4234.
 releases:
+  - releaseCycle: "9.0"
+    releaseDate: 2026-09-30
+    eol: 2031-10-31
+    latest: "9.0.9"
+    latestReleaseDate: 2026-12-09
+
   - releaseCycle: "8.3"
     releaseDate: 2026-05-31
     eol: 2029-10-31
-    latest: "8.3.4"
-    latestReleaseDate: 2026-06-15
-    link: https://www.mongodb.com/docs/manual/release-notes/8.3/ # todo: check if this can be removed after 8.4 release
+    latest: "8.3.18"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "8.2"
     releaseLabel: "8.2 (Rapid Release)"
     releaseDate: 2025-09-30
     eol: 2026-07-31
-    latest: "8.2.11"
-    latestReleaseDate: 2026-06-16
+    latest: "8.2.12"
+    latestReleaseDate: 2026-07-28
 
   - releaseCycle: "8.1"
     releaseLabel: "8.1 (Rapid Release)"
@@ -70,8 +77,8 @@ releases:
   - releaseCycle: "8.0"
     releaseDate: 2024-10-31
     eol: 2029-10-31
-    latest: "8.0.26"
-    latestReleaseDate: 2026-06-16
+    latest: "8.0.40"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "7.3"
     releaseLabel: "7.3 (Rapid Release)"
@@ -79,6 +86,7 @@ releases:
     eol: 2024-10-02
     latest: "7.3.4"
     latestReleaseDate: 2024-08-14
+    link: https://web.archive.org/web/20250113235154/https://www.mongodb.com/docs/v7.3/release-notes/7.3/
 
   - releaseCycle: "7.2"
     releaseLabel: "7.2 (Rapid Release)"
@@ -86,6 +94,7 @@ releases:
     eol: 2024-03-27
     latest: "7.2.2"
     latestReleaseDate: 2024-02-28
+    link: https://web.archive.org/web/20241213063317/https://www.mongodb.com/docs/v7.2/release-notes/7.2/
 
   - releaseCycle: "7.1"
     releaseLabel: "7.1 (Rapid Release)"
@@ -93,12 +102,13 @@ releases:
     eol: 2024-01-23
     latest: "7.1.1"
     latestReleaseDate: 2023-11-16
+    link: https://web.archive.org/web/20241103085639/https://www.mongodb.com/docs/v7.1/release-notes/7.1/
 
   - releaseCycle: "7.0"
     releaseDate: 2023-08-31
     eol: 2027-08-31
-    latest: "7.0.37"
-    latestReleaseDate: 2026-06-16
+    latest: "7.0.50"
+    latestReleaseDate: 2026-12-09
 
   - releaseCycle: "6.3"
     releaseLabel: "6.3 (Rapid Release)"
@@ -127,8 +137,8 @@ releases:
   - releaseCycle: "6.0"
     releaseDate: 2022-07-31
     eol: 2025-07-31
-    latest: "6.0.29"
-    latestReleaseDate: 2026-06-16
+    latest: "6.0.30"
+    latestReleaseDate: 2026-11-10
 
   - releaseCycle: "5.3"
     releaseLabel: "5.3 (Rapid Release)"
@@ -157,14 +167,14 @@ releases:
   - releaseCycle: "5.0"
     releaseDate: 2021-07-31
     eol: 2024-10-31
-    latest: "5.0.34"
-    latestReleaseDate: 2026-06-16
+    latest: "5.0.35"
+    latestReleaseDate: 2026-11-10
 
   - releaseCycle: "4.4"
     releaseDate: 2020-07-31
     eol: 2024-02-29
-    latest: "4.4.31"
-    latestReleaseDate: 2026-06-24
+    latest: "4.4.32"
+    latestReleaseDate: 2026-11-10
 
   - releaseCycle: "4.2"
     releaseDate: 2019-08-31

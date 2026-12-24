@@ -9,6 +9,13 @@ releasePolicyLink: https://numpy.org/neps/nep-0029-deprecation_policy.html
 versionCommand: python -c "import numpy; print(numpy.__version__)"
 changelogTemplate: https://github.com/numpy/numpy/releases/tag/v__LATEST__
 
+customFields:
+  - name: supportedPythonVersions
+    display: after-release-column
+    label: Python
+    description: Supported Python versions
+    link: https://scientific-python.org/specs/spec-0000/
+
 identifiers:
   - purl: pkg:pypi/numpy
   - purl: pkg:github/numpy/numpy
@@ -22,36 +29,42 @@ auto:
 # But at no point should any of the last 3 releases become unsupported.
 releases:
   - releaseCycle: "2.5"
+    supportedPythonVersions: "3.12 - 3.14"
     releaseDate: 2026-06-21
     eol: 2028-06-22
-    latest: "2.5.1"
-    latestReleaseDate: 2026-07-04
+    latest: "2.5.5"
+    latestReleaseDate: 2026-11-15
 
   - releaseCycle: "2.4"
+    supportedPythonVersions: "3.11 - 3.14"
     releaseDate: 2025-12-20
     eol: 2027-12-21
     latest: "2.4.6"
     latestReleaseDate: 2026-05-18
 
   - releaseCycle: "2.3"
+    supportedPythonVersions: "3.11 - 3.14"
     releaseDate: 2025-06-07
     eol: 2027-06-08
     latest: "2.3.5"
     latestReleaseDate: 2025-11-16
 
   - releaseCycle: "2.2"
+    supportedPythonVersions: "3.10 - 3.13"
     releaseDate: 2024-12-08
     eol: 2026-12-09
     latest: "2.2.6"
     latestReleaseDate: 2025-05-17
 
   - releaseCycle: "2.1"
+    supportedPythonVersions: "3.10 - 3.13"
     releaseDate: 2024-08-18
     eol: 2026-08-19
     latest: "2.1.3"
     latestReleaseDate: 2024-11-02
 
   - releaseCycle: "2.0"
+    supportedPythonVersions: "3.9 - 3.12"
     releaseDate: 2024-06-16
     eol: 2026-06-17
     latest: "2.0.2"
@@ -146,16 +159,5 @@ versions are supported. NumPy follows SemVer.
 NumPy's support policy is defined via [SPEC 0](https://scientific-python.org/specs/spec-0000/),
 which is also followed by other tooling in the Scientific Python Ecosystem.
 
-## Python Support
-
 All minor versions of Python released 42 months prior, and at minimum the two latest minor versions
 are supported. Python support is only dropped in a major/minor version, and never on a patch release.
-
-| NumPy | Python      |
-| ----- | ----------- |
-| 2.5   | 3.12 - 3.14 |
-| 2.4   | 3.11 - 3.14 |
-| 2.3   | 3.11 - 3.14 |
-| 2.2   | 3.10 - 3.13 |
-| 2.1   | 3.10 - 3.13 |
-| 2.0   | 3.9  - 3.12 |

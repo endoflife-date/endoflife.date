@@ -12,6 +12,16 @@ auto:
   methods:
     - distrowatch: devuan
       regex: '^Distribution Release: Devuan GNU\+Linux (?P<major>\d)\.(?P<minor>\d)(?:\.(?P<patch>\d))?$'
+    - release_table: https://www.devuan.org/os/releases
+      header_selector: "table:nth-of-type(1) tr:nth-of-type(1)"
+      fields:
+        releaseCycle:
+          column: "Devuan release"
+          regex: '^\w+ (?P<value>\d+)$'
+        codename:
+          column: "Devuan release"
+          regex: '^(?P<value>\w+) \d+$'
+        releaseDate: Released
 
 # lts(x) = eol(corresponding Debian version)
 # eol(x) = eoes(corresponding Debian version)
@@ -21,15 +31,15 @@ releases:
     releaseDate: 2025-11-02
     lts: 2028-08-09
     eol: 2030-06-30
-    latest: "6.0.0"
-    latestReleaseDate: 2025-11-03
+    latest: "6.1.1"
+    latestReleaseDate: 2026-04-25
     link: https://www.devuan.org/os/announce/excalibur-release-announce-2025-11-02
 
   - releaseCycle: "5"
     codename: "Daedalus"
-    releaseDate: 2023-08-15
+    releaseDate: 2023-08-14
     lts: 2026-06-10
-    eol: 2028-06-10
+    eol: 2028-06-30
     latest: "5.0.0"
     latestReleaseDate: 2023-08-15
     link: https://www.devuan.org/os/announce/daedalus-release-announce-2023-08-14
@@ -38,23 +48,23 @@ releases:
     codename: "Chimaera"
     releaseDate: 2021-10-14
     lts: 2024-07-01
-    eol: 2026-08-15
+    eol: 2026-08-31
     latest: "4.0.0"
     latestReleaseDate: 2021-10-14
     link: https://www.devuan.org/os/announce/chimaera-release-announce-2021-10-14
 
   - releaseCycle: "3"
     codename: "Beowulf"
-    releaseDate: 2020-06-02
+    releaseDate: 2020-06-01
     lts: 2022-07-01
-    eol: 2024-06-01
+    eol: 2024-06-30
     latest: "3.1.0"
     latestReleaseDate: 2021-02-15
     link: https://www.devuan.org/os/announce/beowulf-point-release-announce-021421
 
   - releaseCycle: "2"
     codename: "ASCII"
-    releaseDate: 2018-06-09
+    releaseDate: 2018-06-08
     lts: 2020-06-06
     eol: 2022-06-30
     latest: "2.1"

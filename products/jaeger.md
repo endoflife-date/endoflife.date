@@ -9,6 +9,7 @@ changelogTemplate: https://github.com/jaegertracing/jaeger/releases/tag/v__LATES
 eolColumn: Security Support
 
 identifiers:
+  - purl: pkg:github/jaegertracing/jaeger
   - repology: jaeger
   - cpe: cpe:2.3:a:linuxfoundation:jaeger
 
@@ -20,8 +21,8 @@ releases:
   - releaseCycle: "2"
     releaseDate: 2024-11-04
     eol: false
-    latest: "2.19.0"
-    latestReleaseDate: 2026-06-03
+    latest: "2.23.0"
+    latestReleaseDate: 2026-11-04
 
   - releaseCycle: "1"
     releaseDate: 2017-12-06
