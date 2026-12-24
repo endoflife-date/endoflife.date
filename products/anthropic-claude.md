@@ -41,6 +41,22 @@ auto:
           regex: "^(Not sooner than )?(?P<value>.+)$"
 
 releases:
+  - releaseCycle: "claude-opus-5-6"
+    releaseLabel: Claude Opus 5.6
+    releaseDate: 2026-12-21
+    eoas: false
+    eol: 2027-12-21
+    recommendedReplacement: "N/A"
+    link: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+  - releaseCycle: "claude-sonnet-5-6"
+    releaseLabel: Claude Sonnet 5.6
+    releaseDate: 2026-12-21
+    eoas: false
+    eol: 2027-12-21
+    recommendedReplacement: "N/A"
+    link: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
   - releaseCycle: "claude-mythos-5-2"
     releaseLabel: Claude Mythos 5.2
     releaseDate: 2026-11-09
