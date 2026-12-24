@@ -25,8 +25,8 @@ releases:
     releaseDate: 2026-08-26
     eoas: 2027-02-14
     eol: 2027-02-14
-    latest: "6.0.9"
-    latestReleaseDate: 2026-12-15
+    latest: "6.0.10"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "5.7"
     lts: true

@@ -33,15 +33,15 @@ releases:
     eoas: false # releaseDate(2.42)
     eol: false # releaseDate(2.43)
     eoes: 2027-12-01
-    latest: "2.40.3"
-    latestReleaseDate: 2026-12-22
+    latest: "2.40.4"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "2.39"
     releaseDate: 2026-11-03
     eoas: false # releaseDate(2.41)
     eol: false # releaseDate(2.42)
-    latest: "2.39.8"
-    latestReleaseDate: 2026-12-22
+    latest: "2.39.9"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "2.38"
     releaseDate: 2026-10-06

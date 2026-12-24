@@ -30,14 +30,14 @@ releases:
   - releaseCycle: "3.9"
     releaseDate: 2026-10-23
     eol: false
-    latest: "3.9.0"
-    latestReleaseDate: 2026-10-23
+    latest: "3.9.1"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "3.8"
     releaseDate: 2026-07-10
     eol: false
-    latest: "3.8.2"
-    latestReleaseDate: 2026-10-23
+    latest: "3.8.3"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "3.7"
     releaseDate: 2026-04-22
