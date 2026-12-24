@@ -176,7 +176,7 @@ releases:
     releaseDate: 2025-11-24
     eoas: 2026-11-23
     eol: 2027-01-22
-    recommendedReplacement: "claude-opus-5-6"
+    recommendedReplacement: "claude-opus-5-6 or claude-opus-5-5"
     link: https://www.anthropic.com/news/claude-opus-4-5
 
   - releaseCycle: "claude-haiku-4-5-20251001"

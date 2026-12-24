@@ -32,20 +32,20 @@ releases:
     lts: true
     releaseDate: 2026-11-30
     eol: 2029-11-30
-    latest: "1.47.1"
-    latestReleaseDate: 2026-12-15
+    latest: "1.47.2"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "1.46"
     releaseDate: 2026-06-30
     eol: 2027-07-31
-    latest: "1.46.5"
-    latestReleaseDate: 2026-12-15
+    latest: "1.46.6"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "1.45"
     releaseDate: 2025-12-04
     eol: 2026-12-31
-    latest: "1.45.9"
-    latestReleaseDate: 2026-12-15
+    latest: "1.45.10"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "1.44"
     releaseDate: 2025-07-02
@@ -57,8 +57,8 @@ releases:
     releaseDate: 2024-12-21
     lts: true
     eol: 2027-12-31
-    latest: "1.43.14"
-    latestReleaseDate: 2026-12-15
+    latest: "1.43.15"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "1.42"
     releaseDate: 2024-06-27

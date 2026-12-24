@@ -41,22 +41,22 @@ releases:
     codename: "Umbrella"
     releaseDate: 2026-10-28
     eol: 2028-06-01
-    latest: "21.2.1"
-    latestReleaseDate: 2026-12-14
+    latest: "21.2.2"
+    latestReleaseDate: 2026-12-17
 
   - releaseCycle: "20"
     codename: "Tentacle"
     releaseDate: 2025-11-18
     eol: 2027-06-01
-    latest: "20.2.5"
-    latestReleaseDate: 2026-10-27
+    latest: "20.2.6"
+    latestReleaseDate: 2026-12-18
 
   - releaseCycle: "19"
     codename: "Squid"
     releaseDate: 2024-09-26
     eol: 2026-12-02
-    latest: "19.2.7"
-    latestReleaseDate: 2026-10-08
+    latest: "19.2.8"
+    latestReleaseDate: 2026-12-19
 
   - releaseCycle: "18"
     codename: "Reef"

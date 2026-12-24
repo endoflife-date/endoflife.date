@@ -29,29 +29,29 @@ releases:
     codename: "Golden Gate"
     releaseDate: 2026-09-14
     eol: false
-    latest: "27.3"
-    latestReleaseDate: 2026-12-14
+    latest: "27.3.1"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "26"
     codename: "Tahoe"
     releaseDate: 2025-09-15
     eol: false
-    latest: "26.7.4"
-    latestReleaseDate: 2026-12-14
+    latest: "26.7.5"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "15"
     codename: "Sequoia"
     releaseDate: 2024-09-16
     eol: false
-    latest: "15.8.4"
-    latestReleaseDate: 2026-12-14
+    latest: "15.8.5"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "14"
     codename: "Sonoma"
     releaseDate: 2023-09-26
     eol: 2026-09-14
-    latest: "14.8.9"
-    latestReleaseDate: 2026-08-06
+    latest: "14.8.10"
+    latestReleaseDate: 2026-12-21
 
   - releaseCycle: "13"
     codename: "Ventura"

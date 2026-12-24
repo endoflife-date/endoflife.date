@@ -22,9 +22,15 @@ auto:
 
 # eol(X) = releaseDate(X+1) since 2026-05-29 (https://github.com/projectcontour/contour/pull/7567), releaseDate(X+3) before
 releases:
+  - releaseCycle: "1.34"
+    releaseDate: 2026-12-20
+    eol: false
+    latest: "1.34.0"
+    latestReleaseDate: 2026-12-20
+
   - releaseCycle: "1.33"
     releaseDate: 2025-09-08
-    eol: false
+    eol: 2026-12-20
     latest: "1.33.8"
     latestReleaseDate: 2026-10-31
 

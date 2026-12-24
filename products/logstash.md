@@ -31,8 +31,8 @@ releases:
   - releaseCycle: "9.5"
     releaseDate: 2026-08-04
     eol: false # releaseDate(9.7) until 10.0 is released
-    latest: "9.5.8"
-    latestReleaseDate: 2026-12-15
+    latest: "9.5.9"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "9.4"
     releaseDate: 2026-05-05
@@ -61,8 +61,8 @@ releases:
   - releaseCycle: "8.19"
     releaseDate: 2025-07-29
     eol: 2027-07-15
-    latest: "8.19.26"
-    latestReleaseDate: 2026-11-23
+    latest: "8.19.27"
+    latestReleaseDate: 2026-12-22
     link: https://www.elastic.co/guide/en/logstash/8.19/logstash-{{'__LATEST__'|replace:'.','-'}}.html
 
   - releaseCycle: "8.18"

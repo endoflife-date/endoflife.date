@@ -46,7 +46,7 @@ releases:
   - releaseCycle: "4.3"
     releaseDate: 2026-03-13
     eoas: 2026-09-16
-    eol: false
+    eol: 2026-12-19
     latest: "4.3.23"
     latestReleaseDate: 2026-12-11
 

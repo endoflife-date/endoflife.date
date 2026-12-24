@@ -35,26 +35,26 @@ releases:
   - releaseCycle: "10.4"
     releaseDate: 2026-05-18
     eol: 2028-05-18
-    latest: "10.4.6"
-    latestReleaseDate: 2026-11-24
+    latest: "10.4.7"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "10.2"
     releaseDate: 2026-01-15
     eol: 2028-01-15
-    latest: "10.2.11"
-    latestReleaseDate: 2026-11-30
+    latest: "10.2.12"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "10.0"
     releaseDate: 2025-07-28
     eol: 2027-07-28
-    latest: "10.0.13"
-    latestReleaseDate: 2026-11-24
+    latest: "10.0.14"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "9.4"
     releaseDate: 2024-12-16
     eol: 2026-12-16
-    latest: "9.4.18"
-    latestReleaseDate: 2026-11-24
+    latest: "9.4.19"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "9.3"
     releaseDate: 2024-07-24
@@ -128,6 +128,7 @@ releases:
     latest: "7.0.13.1"
     latestReleaseDate: 2019-12-05
     link: https://docs.splunk.com/Documentation/Splunk/7.0.13/ReleaseNotes/MeetSplunk
+
 ---
 
 > [Splunk](https://www.splunk.com/) is a data platform built for expansive data access, powerful

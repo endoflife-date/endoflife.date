@@ -29,11 +29,18 @@ identifiers:
 # LTS 2-year projected EOL see https://www.kernel.org/category/releases.html
 # non-LTS: releaseDate(x)+4 months
 releases:
+  - releaseCycle: "7.4"
+    releaseDate: 2026-12-20
+    eol: false
+    latest: "7.4"
+    latestReleaseDate: 2026-12-20
+
   - releaseCycle: "7.3"
     releaseDate: 2026-10-18
-    eol: false
-    latest: "7.3.10"
-    latestReleaseDate: 2026-12-19
+    lts: true
+    eol: 2028-10-31 # https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=5e27fae6ccecb8d85221c87e600e028eec755dcb
+    latest: "7.3.11"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "7.2"
     releaseDate: 2026-08-16
@@ -63,8 +70,8 @@ releases:
     lts: true
     releaseDate: 2025-11-30
     eol: 2028-12-31 # announced https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=d04587da86a3464881e0c97aabddd2c271105698
-    latest: "6.18.69"
-    latestReleaseDate: 2026-12-19
+    latest: "6.18.71"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "6.17"
     releaseDate: 2025-09-28

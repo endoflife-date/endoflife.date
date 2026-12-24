@@ -20,8 +20,8 @@ releases:
   - releaseCycle: "5.0"
     releaseDate: 2025-09-16
     eol: false
-    latest: "5.0.2"
-    latestReleaseDate: 2026-05-31
+    latest: "5.0.3"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "4.0"
     releaseDate: 2023-03-30
