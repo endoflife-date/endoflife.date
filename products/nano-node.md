@@ -21,7 +21,11 @@ auto:
 
 # Only the latest major release is supported by the Nano Foundation, so:
 # eoas(x) = releaseDate(x+1)
-# eol(x) = true once the release is listed as inactive (no longer peered with) on the release policy page.
+# eol(x) = releaseDate of the first release whose protocol_version_min is above x's protocol_version,
+#          i.e. the release that stops peering with x (see protocol_version / protocol_version_min in
+#          nano/lib/config.hpp or nano/lib/constants.hpp at each tag):
+#   - V27.0 raised the minimum to 0x14, dropping protocol 0x12 (V21-V23) and 0x13 (V24-V25);
+#   - V22.0 set the minimum to 0x12 unconditionally, dropping protocol 0x11 (V19-V20).
 releases:
   - releaseCycle: "28"
     releaseDate: 2025-05-03
@@ -47,49 +51,49 @@ releases:
   - releaseCycle: "25"
     releaseDate: 2023-05-24
     eoas: 2024-01-16
-    eol: true
+    eol: 2024-09-02
     latest: "25.1"
     latestReleaseDate: 2023-06-08
 
   - releaseCycle: "24"
     releaseDate: 2023-01-20
     eoas: 2023-05-24
-    eol: true
+    eol: 2024-09-02
     latest: "24.0"
     latestReleaseDate: 2023-01-20
 
   - releaseCycle: "23"
     releaseDate: 2022-01-17
     eoas: 2023-01-20
-    eol: true
+    eol: 2024-09-02
     latest: "23.3"
     latestReleaseDate: 2022-06-13
 
   - releaseCycle: "22"
     releaseDate: 2021-05-14
     eoas: 2022-01-17
-    eol: true
+    eol: 2024-09-02
     latest: "22.1"
     latestReleaseDate: 2021-06-11
 
   - releaseCycle: "21"
     releaseDate: 2020-06-16
     eoas: 2021-05-14
-    eol: true
+    eol: 2024-09-02
     latest: "21.3"
     latestReleaseDate: 2021-03-18
 
   - releaseCycle: "20"
     releaseDate: 2019-11-12
     eoas: 2020-06-16
-    eol: true
+    eol: 2021-05-14
     latest: "20.0"
     latestReleaseDate: 2019-11-12
 
   - releaseCycle: "19"
     releaseDate: 2019-07-11
     eoas: 2019-11-12
-    eol: true
+    eol: 2021-05-14
     latest: "19.0"
     latestReleaseDate: 2019-07-11
 
