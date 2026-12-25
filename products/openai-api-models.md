@@ -30,6 +30,14 @@ auto:
     - openai_deprecations: https://developers.openai.com/api/docs/deprecations
 
 releases:
+  - releaseCycle: "gpt-6.2-cyber"
+    releaseLabel: "GPT-6.2 Cyber"
+    aliases: []
+    releaseDate: 2026-12-21 # https://developers.openai.com/api/docs/changelog
+    eoas: false
+    eol: false
+    link: "https://developers.openai.com/api/docs/models/gpt-6.2-cyber"
+
   - releaseCycle: "gpt-live-1.2"
     releaseLabel: "GPT-Live-1.2"
     aliases: []
