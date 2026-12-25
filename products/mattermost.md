@@ -76,8 +76,8 @@ releases:
   - releaseCycle: "11.7"
     releaseDate: 2026-05-15
     eol: 2027-05-15
-    latest: "11.7.17"
-    latestReleaseDate: 2026-12-17
+    latest: "11.7.18"
+    latestReleaseDate: 2026-12-24
 
   - releaseCycle: "11.6"
     releaseDate: 2026-04-16
