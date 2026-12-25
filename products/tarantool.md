@@ -27,6 +27,12 @@ auto:
 
 # EOL dates can be found on https://www.tarantool.io/en/doc/latest/release/calendar/#release-table
 releases:
+  - releaseCycle: "3.10"
+    releaseDate: 2026-12-23
+    eol: false
+    latest: "3.10.0"
+    latestReleaseDate: 2026-12-23
+
   - releaseCycle: "3.9"
     releaseDate: 2026-10-23
     eol: false
