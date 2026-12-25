@@ -29,9 +29,16 @@ customFields:
 # eol(x) = releaseDate(x+1)
 # eol(LTS x) = releaseDate(x) + 12 months, see https://karpenter.sh/docs/upgrading/compatibility/#support-policy
 releases:
+  - releaseCycle: "1.16"
+    releaseDate: 2026-12-24
+    eol: false
+    latest: "1.16.0"
+    latestReleaseDate: 2026-12-24
+    supportedKubernetesVersion: "1.32 - 1.37"
+
   - releaseCycle: "1.15"
     releaseDate: 2026-10-10
-    eol: false
+    eol: 2026-12-24
     latest: "1.15.3"
     latestReleaseDate: 2026-12-15
     supportedKubernetesVersion: "1.37"
