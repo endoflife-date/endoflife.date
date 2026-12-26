@@ -34,6 +34,13 @@ identifiers:
   - cpe: cpe:2.3:a:ruby-lang:ruby
 
 releases:
+  - releaseCycle: "4.1"
+    releaseDate: 2026-12-25
+    eol: 2030-03-31
+    latest: "4.1.0"
+    latestReleaseDate: 2026-12-25
+    link: https://github.com/ruby/ruby/releases/tag/v__LATEST__
+
   - releaseCycle: "4.0"
     releaseDate: 2025-12-25
     eol: 2029-03-31
