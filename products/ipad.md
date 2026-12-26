@@ -21,6 +21,14 @@ customFields:
 # All links can be found on https://support.apple.com/HT201471.
 # All supported iPadOS versions can be found on https://en.wikipedia.org/wiki/List_of_iPad_models#iPad.
 releases:
+  - releaseCycle: "mini-8"
+    releaseLabel: "iPad Mini (A20 Pro)"
+    releaseDate: 2026-11-06
+    discontinued: false
+    eol: false
+    link: https://support.apple.com/149482
+    supportedIpadOsVersions: "27"
+
   - releaseCycle: "air-8-11"
     releaseLabel: "iPad Air 11-inch (M4)"
     releaseDate: 2026-03-11
