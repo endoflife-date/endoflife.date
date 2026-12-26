@@ -15,7 +15,13 @@ auto:
   methods:
     - github_releases: danbyte-net/danbyte
       regex: ^v(?P<major>\d+)\.(?P<minor>\d+)\.(?P<patch>\d+)$
-
+    - release_table: https://danbyte.net/releases
+      selector: "#danbyte-versions"
+      fields:
+        releaseCycle: Version
+        releaseDate: Released
+        eol: End of fixes
+        
 # eol(x) = releaseDate(x+1)
 releases:
   - releaseCycle: "0.21"
