@@ -23,35 +23,12 @@ auto:
 
 # eol(x) = releaseDate(x+1)
 releases:
-  - releaseCycle: "0.10"
-    releaseDate: 2026-11-20
+  - releaseCycle: "0"
+    releaseDate: 2026-07-19
     eol: false
     latest: "0.10.1"
     latestReleaseDate: 2026-11-26
 
-  - releaseCycle: "0.9"
-    releaseDate: 2026-10-03
-    eol: 2026-11-20
-    latest: "0.9.0"
-    latestReleaseDate: 2026-10-03
-
-  - releaseCycle: "0.8"
-    releaseDate: 2026-09-13
-    eol: 2026-10-03
-    latest: "0.8.0"
-    latestReleaseDate: 2026-09-13
-
-  - releaseCycle: "0.7"
-    releaseDate: 2026-08-20
-    eol: 2026-09-13
-    latest: "0.7.0"
-    latestReleaseDate: 2026-08-20
-
-  - releaseCycle: "0.6"
-    releaseDate: 2026-07-19
-    eol: 2026-08-20
-    latest: "0.6.0"
-    latestReleaseDate: 2026-07-19
 ---
 
 > [Danbyte Outpost](https://docs.danbyte.net/monitoring/outposts/) is a small program for
