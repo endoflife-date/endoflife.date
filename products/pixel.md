@@ -225,8 +225,8 @@ releases:
   - releaseCycle: "6a"
     releaseLabel: "Pixel 6a"
     releaseDate: 2022-07-28
-    eoas: 2027-07-01
-    eol: 2027-07-01
+    eoas: 2027-08-01
+    eol: 2027-08-01
     discontinued: true
     link: https://en.wikipedia.org/wiki/Pixel_6a
     supportedAndroidVersions: "12 - 17" # https://www.gsmarena.com/google_pixel_6a-11229.php
@@ -234,8 +234,8 @@ releases:
   - releaseCycle: "6pro"
     releaseLabel: "Pixel 6 Pro"
     releaseDate: 2021-10-28
-    eoas: 2026-10-01
-    eol: 2026-10-01
+    eoas: 2026-11-01
+    eol: 2026-11-01
     discontinued: 2022-10-06
     link: https://en.wikipedia.org/wiki/Pixel_6_Pro
     supportedAndroidVersions: "12 - 17" # https://www.gsmarena.com/google_pixel_6_pro-10918.php
@@ -243,8 +243,8 @@ releases:
   - releaseCycle: "6"
     releaseLabel: "Pixel 6"
     releaseDate: 2021-10-28
-    eoas: 2026-10-01
-    eol: 2026-10-01
+    eoas: 2026-11-01
+    eol: 2026-11-01
     discontinued: 2022-10-06
     link: https://en.wikipedia.org/wiki/Pixel_6
     supportedAndroidVersions: "12 - 17" # https://www.gsmarena.com/google_pixel_6-11037.php
