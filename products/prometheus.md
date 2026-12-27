@@ -13,7 +13,6 @@ identifiers:
   - repology: prometheus
   - purl: pkg:docker/prom/prometheus
   - purl: pkg:docker/bitnami/prometheus
-  - purl: pkg:docker/rapidfort/prometheus-official
   - purl: pkg:oci/prometheus?repository_url=quay.io/repository/prometheus
   - purl: pkg:oci/prometheus?repository_url=cgr.dev/chainguard
   - purl: pkg:github/prometheus/prometheus
