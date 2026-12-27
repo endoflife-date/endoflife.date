@@ -37,12 +37,21 @@ auto:
         releaseCycle:
           column: "Drush Version"
           regex: '^Drush (?P<value>\d+).*$'
+          regex_exclude: "^Drush 14.*$" # abandoned, never released
         supportedPhpVersions: "PHP Version" # release_table does not support the retrieval of Drupal versions
         eol: "End Of Life"
 
 # Think about updating the regex_exclude above when a new major version is added.
 # Supported PHP / Drupal versions can be found on https://www.drush.org/latest/install/.
 releases:
+  - releaseCycle: "15"
+    releaseDate: 2026-12-23
+    eol: false
+    supportedPhpVersions: "8.3+"
+    supportedDrupalVersions: "11.5 - 12"
+    latest: "15.0.1"
+    latestReleaseDate: 2026-12-25
+
   - releaseCycle: "13"
     releaseDate: 2024-08-02
     eol: false
