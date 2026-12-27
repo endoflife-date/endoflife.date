@@ -30,11 +30,19 @@ customFields:
 # Supported releases documented on https://github.com/jcmoraisjr/haproxy-ingress/blob/master/README.md#use-haproxy-ingress.
 # See history for EOL dates.
 releases:
+  - releaseCycle: "0.17"
+    embeddedHAProxy: "3.0"
+    supportedKubernetesVersion: "1.21+"
+    releaseDate: 2026-11-30
+    eol: 2027-12-31
+    latest: "0.17.1"
+    latestReleaseDate: 2026-12-27
+
   - releaseCycle: "0.16"
     embeddedHAProxy: "2.8"
     supportedKubernetesVersion: "1.21+"
     releaseDate: 2026-03-23
-    eol: false
+    eol: 2028-12-31
     latest: "0.16.4"
     latestReleaseDate: 2026-11-25
 
@@ -42,7 +50,7 @@ releases:
     embeddedHAProxy: "2.6"
     supportedKubernetesVersion: "1.21+"
     releaseDate: 2025-10-15
-    eol: false
+    eol: 2027-12-31
     latest: "0.15.7"
     latestReleaseDate: 2026-11-25
 
@@ -50,7 +58,7 @@ releases:
     embeddedHAProxy: "2.4"
     supportedKubernetesVersion: "1.19+"
     releaseDate: 2022-12-26
-    eol: false
+    eol: 2027-12-31
     latest: "0.14.15"
     latestReleaseDate: 2026-11-25
 
@@ -58,7 +66,7 @@ releases:
     embeddedHAProxy: "2.4"
     supportedKubernetesVersion: "1.19+"
     releaseDate: 2021-08-13
-    eol: false
+    eol: 2026-12-31
     latest: "0.13.22"
     latestReleaseDate: 2026-11-25
 
