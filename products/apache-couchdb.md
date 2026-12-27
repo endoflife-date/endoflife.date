@@ -17,7 +17,6 @@ identifiers:
   - purl: pkg:docker/apache/couchdb
   - purl: pkg:docker/library/couchdb
   - purl: pkg:docker/bitnami/couchdb
-  - purl: pkg:docker/rapidfort/couchdb-official
   - repology: couchdb
   - cpe: cpe:2.3:a:apache:couchdb
 
