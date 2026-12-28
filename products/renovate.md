@@ -28,8 +28,8 @@ releases:
   - releaseCycle: "45"
     releaseDate: 2026-11-26
     eol: false
-    latest: "45.55.0"
-    latestReleaseDate: 2026-12-26
+    latest: "45.56.2"
+    latestReleaseDate: 2026-12-27
 
   - releaseCycle: "44"
     releaseDate: 2026-07-29
