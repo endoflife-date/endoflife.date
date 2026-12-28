@@ -25,8 +25,8 @@ releases:
   - releaseCycle: "26.12"
     releaseDate: 2026-12-19
     eol: false
-    latest: "26.12.8.12"
-    latestReleaseDate: 2026-12-26
+    latest: "26.12.9.19"
+    latestReleaseDate: 2026-12-27
 
   - releaseCycle: "26.11"
     releaseDate: 2026-11-24
@@ -50,8 +50,8 @@ releases:
     lts: true
     releaseDate: 2026-08-27
     eol: 2027-08-27
-    latest: "26.8.77.10"
-    latestReleaseDate: 2026-12-26
+    latest: "26.8.78.4"
+    latestReleaseDate: 2026-12-27
 
   - releaseCycle: "26.7"
     releaseDate: 2026-07-22
