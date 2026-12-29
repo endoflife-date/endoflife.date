@@ -22,8 +22,8 @@ releases:
   - releaseCycle: "1.13"
     releaseDate: 2026-09-10 # announcementLink: https://julialang.org/blog/2026/09/julia-1.13-highlights/
     eol: false
-    latest: "1.13.5"
-    latestReleaseDate: 2026-12-10
+    latest: "1.13.6"
+    latestReleaseDate: 2026-12-28
 
   - releaseCycle: "1.12"
     releaseDate: 2025-10-08 # announcementLink: https://julialang.org/blog/2025/10/julia-1.12-highlights/
@@ -58,6 +58,7 @@ releases:
     latest: "1.0.5"
     latestReleaseDate: 2019-09-09
 # Please leave a new line both above and below the triple-dashes.
+
 
 
 
