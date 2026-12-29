@@ -22,8 +22,8 @@ releases:
   - releaseCycle: "4.100"
     releaseDate: 2026-08-20
     eol: false
-    latest: "4.100.3"
-    latestReleaseDate: 2026-11-28
+    latest: "4.100.4"
+    latestReleaseDate: 2026-12-20
 
   - releaseCycle: "4.99"
     releaseDate: 2025-10-28

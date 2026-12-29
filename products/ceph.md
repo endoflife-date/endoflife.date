@@ -55,8 +55,8 @@ releases:
     codename: "Squid"
     releaseDate: 2024-09-26
     eol: 2026-12-02
-    latest: "19.2.8"
-    latestReleaseDate: 2026-12-19
+    latest: "19.2.9"
+    latestReleaseDate: 2026-12-23
 
   - releaseCycle: "18"
     codename: "Reef"

@@ -26,22 +26,22 @@ releases:
     releaseDate: 2026-12-19
     eoas: false
     eol: false
-    latest: "5.1.0"
-    latestReleaseDate: 2026-12-19
+    latest: "5.1.1"
+    latestReleaseDate: 2026-12-28
 
   - releaseCycle: "5.0"
     releaseDate: 2026-09-16
     eoas: 2026-12-19
     eol: false
-    latest: "5.0.15"
-    latestReleaseDate: 2026-12-18
+    latest: "5.0.16"
+    latestReleaseDate: 2026-12-28
 
   - releaseCycle: "4.4"
     releaseDate: 2026-09-16
     eoas: 2026-09-16
     eol: false
-    latest: "4.4.12"
-    latestReleaseDate: 2026-12-14
+    latest: "4.4.13"
+    latestReleaseDate: 2026-12-28
 
   - releaseCycle: "4.3"
     releaseDate: 2026-03-13
