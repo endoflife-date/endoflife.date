@@ -7,7 +7,7 @@ iconSlug: hp
 permalink: /zerto
 alternate_urls:
   - /hpe-zerto
-releasePolicyLink: https://help.zerto.com/bundle/Lifecycle.Matrix.HTML/page/product_version_lifecycle_matrix_for_zerto.html
+releasePolicyLink: https://support.hpe.com/hpesc/public/docDisplay?docId=Lifecycle.Matrix.HTML_en_us&page=product_version_lifecycle_matrix_for_zerto.html
 latestColumn: false
 eoasColumn: General Support
 eolColumn: Critical Support
@@ -33,12 +33,19 @@ auto:
         eol: "End of Support Life (EOSL)"
 
 releases:
+  - releaseCycle: "10.10"
+    releaseLabel: "10.10"
+    releaseDate: 2026-12-08
+    eoas: 2027-12-08
+    eol: 2028-12-08
+    link: "https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.10_en_us&docLocale=en_US"
+
   - releaseCycle: "10.9"
     releaseLabel: "10.9"
     releaseDate: 2026-05-13
     eoas: 2027-05-13
     eol: 2028-05-13
-    link: "https://help.zerto.com/bundle/RN.HTML.10.9/page/release_notes_for_zerto_10_9.html"
+    link: "https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.9_en_us&docLocale=en_US"
 
   - releaseCycle: "10.8.11"
     releaseLabel: "10.8.11"
@@ -52,21 +59,21 @@ releases:
     releaseDate: 2025-10-28
     eoas: 2026-10-28
     eol: 2027-10-28
-    link: "https://help.zerto.com/bundle/RN.HTML.10.8/page/release_notes_for_zerto_10_8.html"
+    link: "https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.8_en_us&docLocale=en_US"
 
   - releaseCycle: "10.0_u7"
     releaseLabel: "10.0 Update 7"
     releaseDate: 2025-05-06
     eoas: 2026-05-06
     eol: 2027-05-06
-    link: "https://help.zerto.com/bundle/RN.HTML.10.0_U7/page/release_notes_for_zerto_10_0_update_7.html"
+    link: "https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.0_U7_en_us&docLocale=en_US"
 
   - releaseCycle: "10.0_u6"
     releaseLabel: "10.0 Update 6"
     releaseDate: 2024-12-03
     eoas: 2026-12-03
     eol: 2027-12-03
-    link: "https://help.zerto.com/bundle/RN.HTML.10.0_U6/page/release_notes_for_zerto_10_0_update_6.html"
+    link: "https://support.hpe.com/hpesc/public/docDisplay?docId=RN.HTML.10.0_U6_en_us&page=index.html"
 
   - releaseCycle: "10.0_u5"
     releaseLabel: "10.0 Update 5"
