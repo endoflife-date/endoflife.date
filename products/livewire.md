@@ -37,8 +37,8 @@ releases:
     eol: false
     supportedPhpVersions: "8.1 - 8.6"
     supportedLaravelVersions: "10 - 13"
-    latest: "4.4.13"
-    latestReleaseDate: 2026-12-14
+    latest: "4.4.14"
+    latestReleaseDate: 2026-12-29
 
   - releaseCycle: "3"
     releaseDate: 2023-08-20

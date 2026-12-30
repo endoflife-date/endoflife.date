@@ -42,8 +42,8 @@ releases:
   - releaseCycle: "0.66"
     releaseDate: 2026-12-01
     eol: 2027-03-01
-    latest: "0.66.3.5"
-    latestReleaseDate: 2026-12-28
+    latest: "0.66.4"
+    latestReleaseDate: 2026-12-29
 
   - releaseCycle: "0.65"
     releaseDate: 2026-10-12
@@ -55,8 +55,8 @@ releases:
     lts: true
     releaseDate: 2026-09-16
     eol: 2027-12-01
-    latest: "0.64.14"
-    latestReleaseDate: 2026-12-21
+    latest: "0.64.15"
+    latestReleaseDate: 2026-12-29
 
   - releaseCycle: "0.63"
     releaseDate: 2026-07-07
@@ -92,8 +92,8 @@ releases:
     lts: true
     releaseDate: 2025-12-17
     eol: 2027-02-17
-    latest: "0.58.48"
-    latestReleaseDate: 2026-12-18
+    latest: "0.58.49"
+    latestReleaseDate: 2026-12-22
 
   - releaseCycle: "0.57"
     releaseDate: 2025-11-01
