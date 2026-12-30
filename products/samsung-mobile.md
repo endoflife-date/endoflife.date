@@ -332,7 +332,7 @@ releases:
     releaseLabel: "Galaxy A56 5G"
     releaseDate: 2025-03-28 # https://news.samsung.com/global/samsung-galaxy-a56-5g-galaxy-a36-5g-and-galaxy-a26-5g-are-now-available-worldwide
     eoas: 2031-03-28 # 6 android upgrade - https://news.samsung.com/global/samsung-galaxy-a56-5g-galaxy-a36-5g-and-galaxy-a26-5g-are-now-available-worldwide
-    eol: 2031-03-28 # 7 years of security updates - https://news.samsung.com/global/samsung-galaxy-a56-5g-galaxy-a36-5g-and-galaxy-a26-5g-are-now-available-worldwide
+    eol: 2032-03-31 # Security Update Period (Valid until) - https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-256gb-sm-a566bzkceub/
     link: https://doc.samsungmobile.com/SM-A5660/TGY/doc.html
 
   - releaseCycle: "galaxy-a36-5g"
@@ -373,8 +373,8 @@ releases:
   - releaseCycle: "galaxy-a06-5g"
     releaseLabel: "Galaxy A06 5G"
     releaseDate: 2025-02-19 # https://www.gsmarena.com/samsung_galaxy_a06_5g-13662.php
-    eoas: 2031-02-19 # 6 android upgrade - https://www.sammobile.com/news/samsung-galaxy-devices-six-years-android-one-ui-updates-eligibility/
-    eol: 2031-02-19      # 6 years of security updates - https://www.sammobile.com/news/samsung-galaxy-devices-six-years-android-one-ui-updates-eligibility/
+    eoas: 2029-02-19 # 4 generations of OS upgrades - https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a06-5g-black-128gb-sm-a066bzkgins/
+    eol: 2030-03-31 # Security Update Period (Valid until) - https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a06-5g-black-128gb-sm-a066bzkgins/
     link: https://doc.samsungmobile.com/SM-A065M/TCE/doc.html
 
   - releaseCycle: "galaxy-f06-5g"
@@ -409,7 +409,7 @@ releases:
     releaseLabel: "Galaxy A16"
     releaseDate: 2024-11-20
     eoas: 2030-11-20 # "6 generations of OS updates" (https://news.samsung.com/uk/samsung-introduces-the-galaxy-a16-series-featuring-two-new-devices)
-    eol: 2030-11-20      # "6 years of security updates"
+    eol: 2031-08-31 # Security Update Period (Valid until) - https://www.samsung.com/uk/business/smartphones/galaxy-a/galaxy-a16-black-128gb-sm-a165fzkbeub/
     link: https://doc.samsungmobile.com/SM-A165F/XFA/doc.html
 
   - releaseCycle: "w25-flip" # only for China: https://www.androidauthority.com/samsung-w25-w25-flip-3496756/
