@@ -51,8 +51,8 @@ releases:
     releaseDate: 2026-05-05
     eoas: 2029-05-05
     eol: 2029-05-05
-    latest: "21.1.0"
-    latestReleaseDate: 2026-05-05
+    latest: "21.1.1"
+    latestReleaseDate: 2026-12-24
 
   - releaseCycle: "21.0"
     releaseDate: 2025-11-06
