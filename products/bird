@@ -1,0 +1,82 @@
+---
+title: BIRD Internet Routing Daemon
+addedAt: 2026-12-11
+category: server-app
+#tags: router
+permalink: /bird
+versionCommand: bird --version
+latestColumn: true
+releaseDateColumn: true
+
+identifiers:
+  - repology: bird
+  - repology: bird2
+  - repology: bird3
+
+releases:
+  - releaseCycle: "3.4"
+    releaseDate: 2026-10-15
+    lts: false
+    eol: false
+    latest: "3.4.1"
+    latestReleaseDate: 2026-11-30
+  - releaseCycle: "2.20"
+    releaseDate: 2026-10-15
+    lts: false
+    eol: false
+    latest: "2.20.1"
+    latestReleaseDate: 2026-11-30
+  - releaseCycle: "3.3"
+    releaseDate: 2026-05-25
+    lts: false
+    eol: 2027-04-30
+    latest: "3.3.4"
+    latestReleaseDate: 2026-11-30
+  - releaseCycle: "2.19"
+    releaseDate: 2026-05-25
+    lts: false
+    eol: 2027-04-30
+    latest: "2.19.4"
+    latestReleaseDate: 2026-11-30
+  - releaseCycle: "3.2"
+    releaseDate: 2025-12-26
+    lts: false
+    eol: 2026-11-30
+    latest: "3.2.5"
+    latestReleaseDate: 2026-11-30
+  - releaseCycle: "2.18"
+    releaseDate: 2025-12-26
+    lts: false
+    eol: 2026-11-30
+    latest: "2.18.5"
+    latestReleaseDate: 2026-11-30
+  - releaseCycle: "2.17"
+    releaseDate: 2025-04-01
+    lts: true
+    eol: false
+    latest: "2.17.8"
+    latestReleaseDate: 2026-11-30
+  - releaseCycle: "3.0"
+    releaseDate: 2024-12-17
+    lts: false
+    eol: true
+    latest: "3.0.2"
+  - releaseCycle: "2.16"
+    releaseDate: 2024-12-04
+    lts: false
+    eol: true
+    latest: "2.16.1"
+  - releaseCycle: "1.6"
+    releaseDate: 2019-09-10
+    lts: true
+    eol: 2023-12-31
+    latest: "1.6.8"
+
+---
+
+[BIRD Internet Routing Daemon](https://bird.nic.cz/) is a dynamic routing daemon for Linux and BSD.
+
+BIRD minor versions are released approximately three times a year, patch versions almost every month.
+Every minor version is supported for six months after the next minor version is released.
+Long term versions are released approximately once every two years, and the maintainer tries to align them with Debian stable.
+The end of life for LTS versions is at least five years.
