@@ -33,8 +33,8 @@ releases:
   - releaseCycle: "11"
     releaseDate: 2026-04-28
     eol: 2027-04-30
-    latest: "11.29.1"
-    latestReleaseDate: 2026-12-10
+    latest: "11.29.2"
+    latestReleaseDate: 2026-12-30
 
   - releaseCycle: "10"
     releaseDate: 2025-01-07
