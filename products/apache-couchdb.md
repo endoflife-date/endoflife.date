@@ -92,6 +92,7 @@ releases:
     eol: 2018-08-07 # https://blog.couchdb.org/2018/08/08/2-2/
     latest: "1.7.2"
     latestReleaseDate: 2018-07-10
+    link: https://docs.couchdb.org/en/stable/whatsnew/1.7.html
 
 ---
 
