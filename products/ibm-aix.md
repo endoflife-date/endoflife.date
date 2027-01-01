@@ -43,7 +43,7 @@ releases:
     releaseDate: 2026-12-04
     eol: 2029-12-31
     latest: "7.3.5"
-    latestReleaseDate: 2026-12-04
+    latestReleaseDate: 2026-12-31
 
   - releaseCycle: "7.3.4"
     releaseDate: 2025-12-06

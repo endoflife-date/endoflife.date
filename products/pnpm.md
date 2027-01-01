@@ -39,8 +39,8 @@ releases:
   - releaseCycle: "10"
     releaseDate: 2025-01-07
     eol: 2027-04-30
-    latest: "10.34.10"
-    latestReleaseDate: 2026-12-10
+    latest: "10.34.11"
+    latestReleaseDate: 2026-12-30
 
   - releaseCycle: "9"
     releaseDate: 2024-04-16

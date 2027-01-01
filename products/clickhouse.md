@@ -25,20 +25,20 @@ releases:
   - releaseCycle: "26.12"
     releaseDate: 2026-12-19
     eol: false
-    latest: "26.12.12.6"
-    latestReleaseDate: 2026-12-30
+    latest: "26.12.13.5"
+    latestReleaseDate: 2026-12-31
 
   - releaseCycle: "26.11"
     releaseDate: 2026-11-24
     eol: false
-    latest: "26.11.35.6"
-    latestReleaseDate: 2026-12-30
+    latest: "26.11.36.6"
+    latestReleaseDate: 2026-12-31
 
   - releaseCycle: "26.10"
     releaseDate: 2026-10-24
     eol: false
-    latest: "26.10.43.7"
-    latestReleaseDate: 2026-12-30
+    latest: "26.10.44.6"
+    latestReleaseDate: 2026-12-31
 
   - releaseCycle: "26.9"
     releaseDate: 2026-09-21
@@ -50,8 +50,8 @@ releases:
     lts: true
     releaseDate: 2026-08-27
     eol: 2027-08-27
-    latest: "26.8.81.5"
-    latestReleaseDate: 2026-12-30
+    latest: "26.8.82.12"
+    latestReleaseDate: 2026-12-31
 
   - releaseCycle: "26.7"
     releaseDate: 2026-07-22
@@ -81,8 +81,8 @@ releases:
     lts: true
     releaseDate: 2026-03-26
     eol: 2027-03-26
-    latest: "26.3.88.4"
-    latestReleaseDate: 2026-12-30
+    latest: "26.3.89.7"
+    latestReleaseDate: 2026-12-31
 
   - releaseCycle: "26.2"
     releaseDate: 2026-02-27
