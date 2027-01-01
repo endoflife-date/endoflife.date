@@ -27,7 +27,15 @@ auto:
 
 # EOL(x) = releaseDate(x) + 2 year + 1 day
 # But at no point should any of the last 3 releases become unsupported.
+# supportedPythonVersions can be found in announcements on https://numpy.org/news/
 releases:
+  - releaseCycle: "2.6"
+    supportedPythonVersions: "3.12 - 3.15"
+    releaseDate: 2026-12-28
+    eol: 2028-12-29
+    latest: "2.6.0"
+    latestReleaseDate: 2026-12-28
+
   - releaseCycle: "2.5"
     supportedPythonVersions: "3.12 - 3.14"
     releaseDate: 2026-06-21
