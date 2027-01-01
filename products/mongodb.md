@@ -227,7 +227,7 @@ releases:
 
   - releaseCycle: "2.4"
     releaseDate: 2013-03-18
-    eol: 2013-03-31
+    eol: 2016-03-31
     latest: "2.4.14"
     latestReleaseDate: 2015-04-27
     link: https://web.archive.org/web/20220625104036/https://www.mongodb.com/docs/v4.0/release-notes/2.4/
