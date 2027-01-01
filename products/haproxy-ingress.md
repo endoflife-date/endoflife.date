@@ -92,9 +92,9 @@ releases:
 > The project was [renamed from HAProxy Ingress](https://joaomora.is/articles/2026/introducing-n42-gateway/)
 > in 2026.
 
-N42 Gateway follows HAProxy releases, so about two new minor versions are released per year.
-All new controller’s minor version uses a new HAProxy branch as its embedded HAProxy,
-so v0.12 uses HAProxy 2.2, v0.13 uses HAProxy 2.3 and so on.
+N42 Gateway generally updates its embedded HAProxy branch as controller versions advance, though
+the HAProxy version can change within a controller release cycle. For example, v0.13 used HAProxy
+2.3 through v0.13.10 and 2.4 starting with v0.13.11.
 
 ## [Release Cadence](https://github.com/n42-gateway/n42-gateway/discussions/1538):
 
