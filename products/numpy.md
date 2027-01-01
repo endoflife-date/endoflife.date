@@ -32,7 +32,7 @@ releases:
   - releaseCycle: "2.6"
     supportedPythonVersions: "3.12 - 3.15"
     releaseDate: 2026-12-28
-    eol: 2029-01-01
+    eol: 2028-12-29
     latest: "2.6.0"
     latestReleaseDate: 2026-12-28
 
