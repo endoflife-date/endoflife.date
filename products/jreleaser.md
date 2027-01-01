@@ -20,6 +20,7 @@ identifiers:
   - purl: pkg:docker/jreleaser/jreleaser-slim
   - purl: pkg:docker/jreleaser/jreleaser-ubi
   - purl: pkg:maven/org.jreleaser/jreleaser
+  - purl: pkg:winget/JReleaser.jreleaser
 
 auto:
   methods:
