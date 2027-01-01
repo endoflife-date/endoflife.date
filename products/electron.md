@@ -56,8 +56,8 @@ releases:
   - releaseCycle: "44"
     releaseDate: 2026-08-24
     eol: 2027-03-02
-    latest: "44.13.3"
-    latestReleaseDate: 2026-12-18
+    latest: "44.13.4"
+    latestReleaseDate: 2026-12-30
     chromeVersion: "M152"
     nodeVersion: "24"
 
@@ -396,6 +396,7 @@ releases:
     latestReleaseDate: 2019-03-08
     chromeVersion: "M61"
     nodeVersion: "8"
+
 
 
 

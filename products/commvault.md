@@ -32,8 +32,8 @@ releases:
   - releaseCycle: "11.46"
     releaseDate: 2026-07-15
     eol: false # not announced on https://documentation.commvault.com/11.46/software/commvault_software_releases_release_types_and_release_tracks.html yet
-    latest: "11.46.40"
-    latestReleaseDate: 2026-10-15
+    latest: "11.46.60"
+    latestReleaseDate: 2026-12-31
     link: https://documentation.commvault.com/11.46/software/innovation_update_release_in_11_46.html
 
   - releaseCycle: "11.44"
