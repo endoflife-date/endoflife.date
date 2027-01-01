@@ -43,12 +43,11 @@ auto:
       fields:
         releaseCycle:
           selector: "$.version"
-          # Majors before 7 have one entry per minor version, use the last one.
+          # Only include .0 entries from major 7 onward; older majors use their final minor entry below.
           regex:
-            - '^(?P<value>\d+)\.0$'
+            - '^(?P<value>(?:[7-9]|[1-9]\d+))\.0$'
             - '^(?P<value>6)\.2$'
             - '^(?P<value>4)\.7$'
-          regex_exclude: '^[46]\.0$'
         eol:
           selector: "$.maintained_until"
           regex: '^(?P<value>\d{4}-\d{2}-\d{2})'
