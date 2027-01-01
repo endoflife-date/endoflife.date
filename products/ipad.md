@@ -89,7 +89,7 @@ releases:
   - releaseCycle: "mini-7"
     releaseLabel: "iPad Mini (A17 Pro)"
     releaseDate: 2024-10-23
-    discontinued: false
+    discontinued: true # https://en.wikipedia.org/wiki/IPad_Mini_(A17_Pro)
     eol: false
     link: https://support.apple.com/121456
     supportedIpadOsVersions: "18 - 27"
