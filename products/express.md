@@ -7,6 +7,7 @@ iconSlug: express
 permalink: /express
 releasePolicyLink: https://expressjs.com/en/support/
 changelogTemplate: https://github.com/expressjs/express/releases/tag/v__LATEST__
+eoasColumn: true
 eolColumn: Security Support
 eoesColumn: Commercial Support
 
@@ -24,18 +25,22 @@ identifiers:
 releases:
   - releaseCycle: "5"
     releaseDate: 2024-09-09
+    eoas: false
     eol: false
     latest: "5.3.0"
     latestReleaseDate: 2026-10-09
 
   - releaseCycle: "4"
     releaseDate: 2014-04-09
-    eol: false
+    eoas: 2025-04-01
+    eol: 2027-12-31
+    eoes: false
     latest: "4.22.3"
     latestReleaseDate: 2026-09-14
 
   - releaseCycle: "3"
     releaseDate: 2012-10-23
+    eoas: true
     eol: 2015-07-05
     eoes: false
     latest: "3.21.2"
@@ -44,6 +49,7 @@ releases:
 
   - releaseCycle: "2"
     releaseDate: 2011-03-17
+    eoas: true
     eol: 2012-07-01
     latest: "2.5.11"
     latestReleaseDate: 2012-06-29
@@ -51,6 +57,7 @@ releases:
 
   - releaseCycle: "1"
     releaseDate: 2010-11-16
+    eoas: true
     eol: 2011-03-01
     latest: "1.0.9"
     latestReleaseDate: 2011-03-23
@@ -61,13 +68,15 @@ releases:
 > [Express.js](https://expressjs.com) is a minimal and flexible Node.js
 > web application framework used for building web servers and APIs.
 
-Express follows [semver](https://semver.org). Major versions marked as
-supported on <https://expressjs.com/en/support/> receive non-breaking
-updates, as well as bug and security fixes.
+Express follows [semver](https://semver.org).
 
-Releases that are EOL (end-of-life) may receive updates for critical
-security vulnerabilities, but the Express team offers no guarantee and
-does not plan to address or release fixes for any issues found.
+Major versions marked as
+`CURRENT` or `ACTIVE` on <https://expressjs.com/en/support/> receive bug fixes,
+security patches, new features, and deprecation notices.
+
+Major versions marked as `MAINTENANCE` only receive security patches or high priority bug fixes.
+
+Releases that are EOL (end-of-life) no longer receive security fixes or releases.
 
 The Express team has indicated that they will be participating in the
 [OpenJS Foundation’s Ecosystem Sustainability Program](https://openjsf.org/ecosystem-sustainability-program)
