@@ -41,8 +41,8 @@ releases:
     supportedKubernetesVersion: "1.21+"
     releaseDate: 2026-11-30
     eol: 2027-12-31
-    latest: "0.17.0"
-    latestReleaseDate: 2026-11-30
+    latest: "0.17.1"
+    latestReleaseDate: 2026-12-27
 
   - releaseCycle: "0.16"
     embeddedHAProxy: "2.8"
